@@ -1,0 +1,13 @@
+echo   O Windows vai pedir permissao de administrador. Escolha Sim para continuar.
+"%PS%" -NoProfile -Command ^
+ "$ErrorActionPreference = 'Stop';" ^
+ "if ($ExecutionContext.SessionState.LanguageMode -ne 'FullLanguage') { exit 21 };" ^
+ "foreach ($e in 'MachinePolicy', 'UserPolicy') { if ((Get-ExecutionPolicy -Scope $e) -in 'Restricted', 'AllSigned') { exit 22 } };" ^
+ "if ((Get-FileHash -LiteralPath $env:PW_ARQ -Algorithm SHA256).Hash -ne $env:PW_HASH) { exit 24 };" ^
+ "$q = [Management.Automation.Language.CodeGeneration];" ^
+ "$a = $q::EscapeSingleQuotedStringContent($env:PW_ARQ);" ^
+ "$d = $q::EscapeSingleQuotedStringContent($env:PW_DADOS);" ^
+ "$sid = [Security.Principal.WindowsIdentity]::GetCurrent().User.Value;" ^
+ "$c = 'try { $b = [IO.File]::ReadAllBytes(''' + $a + '''); $h = [BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($b)).Replace(''-'', ''''); if ($h -ne ''' + $env:PW_HASH + ''') { throw ''O arquivo mudou depois da conferencia. Nada foi executado.'' }; & ([scriptblock]::Create([Text.Encoding]::UTF8.GetString($b, 3, $b.Length - 3))) -Pasta ''' + $d + ''' -Sid ''' + $sid + ''' } catch { Write-Host $_.Exception.Message; [void](Read-Host ''Enter para fechar'') }';" ^
+ "if ($env:PW_SO_MOSTRAR) { $c; exit 0 };" ^
+ "try { Start-Process -FilePath (Join-Path $PSHOME 'powershell.exe') -Verb RunAs -ArgumentList ('-NoProfile -Command ' + [char]34 + $c + [char]34) } catch { exit 23 }"

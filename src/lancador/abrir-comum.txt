@@ -1,0 +1,9 @@
+"%PS%" -NoProfile -Command ^
+ "$ErrorActionPreference = 'Stop';" ^
+ "if ($ExecutionContext.SessionState.LanguageMode -ne 'FullLanguage') { exit 21 };" ^
+ "foreach ($e in 'MachinePolicy', 'UserPolicy') { if ((Get-ExecutionPolicy -Scope $e) -in 'Restricted', 'AllSigned') { exit 22 } };" ^
+ "if ((Get-FileHash -LiteralPath $env:PW_ARQ -Algorithm SHA256).Hash -ne $env:PW_HASH) { exit 24 };" ^
+ "exit 0"
+if errorlevel 1 goto checado
+"%PS%" -NoProfile -ExecutionPolicy Bypass -File "%PW_ARQ%" -Pasta "%PW_DADOS%"
+:checado

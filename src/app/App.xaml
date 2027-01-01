@@ -1,0 +1,166 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pack Windows" Width="1360" Height="790"
+        WindowStyle="None" ResizeMode="CanMinimize" AllowsTransparency="True" Background="Transparent"
+        WindowStartupLocation="CenterScreen" FontFamily="Segoe UI" UseLayoutRounding="True"
+        TextOptions.TextFormattingMode="Ideal">
+  <Window.Resources>
+    <Style x:Key="foco">
+      <Setter Property="Control.Template">
+        <Setter.Value>
+          <ControlTemplate>
+            <Rectangle Margin="-3" Stroke="#8B8D94" StrokeThickness="2" RadiusX="12" RadiusY="12"/>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <!-- Botão base: cor vem de Background/Foreground; a borda, de BorderBrush. -->
+    <Style x:Key="botao" TargetType="Button">
+      <Setter Property="MinHeight" Value="44"/>
+      <Setter Property="Padding" Value="20,0"/>
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="FontWeight" Value="Bold"/>
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="FocusVisualStyle" Value="{StaticResource foco}"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="fundo" CornerRadius="10" Background="{TemplateBinding Background}"
+                    BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
+              <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="fundo" Property="Opacity" Value="0.85"/></Trigger>
+              <Trigger Property="IsPressed" Value="True"><Setter TargetName="fundo" Property="Opacity" Value="0.7"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <!-- Opção de marcar várias: o mesmo bloco, com borda forte e um sinal quando marcada. -->
+    <Style x:Key="blocoMarca" TargetType="CheckBox">
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="FocusVisualStyle" Value="{StaticResource foco}"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="CheckBox">
+            <Grid>
+              <Border x:Name="fundo" CornerRadius="10" Background="{DynamicResource card}" BorderBrush="{DynamicResource linha}" BorderThickness="2"/>
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+              <Border x:Name="caixa" Width="20" Height="20" CornerRadius="4" BorderThickness="2" Margin="9,9,0,0"
+                      HorizontalAlignment="Left" VerticalAlignment="Top" Background="{DynamicResource card}" BorderBrush="{DynamicResource sub}">
+                <TextBlock x:Name="sinal" Text="{Binding Uid, RelativeSource={RelativeSource TemplatedParent}}" FontSize="12" FontWeight="Bold"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="{DynamicResource sforte}" Visibility="Collapsed"/>
+              </Border>
+            </Grid>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="fundo" Property="Opacity" Value="0.85"/></Trigger>
+              <Trigger Property="IsChecked" Value="True">
+                <Setter TargetName="fundo" Property="BorderBrush" Value="{DynamicResource forte}"/>
+                <Setter TargetName="sinal" Property="Visibility" Value="Visible"/>
+                <Setter TargetName="caixa" Property="Background" Value="{DynamicResource forte}"/>
+                <Setter TargetName="caixa" Property="BorderBrush" Value="{DynamicResource forte}"/>
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style TargetType="ScrollBar">
+      <Setter Property="Width" Value="10"/>
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="ScrollBar">
+            <Track x:Name="PART_Track" IsDirectionReversed="True" Width="10">
+              <Track.Thumb>
+                <Thumb MinHeight="44">
+                  <Thumb.Template>
+                    <ControlTemplate TargetType="Thumb">
+                      <Border Margin="2,0" CornerRadius="3" Background="{DynamicResource linha}"/>
+                    </ControlTemplate>
+                  </Thumb.Template>
+                </Thumb>
+              </Track.Thumb>
+            </Track>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+  </Window.Resources>
+
+  <Viewbox Stretch="Uniform" StretchDirection="DownOnly">
+    <Grid x:Name="Raiz" Width="1360" Height="790">
+      <!-- barra lateral solta. A borda direita fica presa: recolher não move a janela ao lado. -->
+      <Grid Width="220" HorizontalAlignment="Left" VerticalAlignment="Top">
+        <Grid x:Name="Barra" Width="200" Height="750" Margin="0,20,0,0" HorizontalAlignment="Right">
+          <!-- a sombra fica separada para a animação não redesenhar o desfoque -->
+          <Border CornerRadius="24" Background="{DynamicResource barra}">
+            <Border.Effect><DropShadowEffect BlurRadius="28" ShadowDepth="10" Direction="270" Opacity="0.28"/></Border.Effect>
+          </Border>
+          <DockPanel Margin="12,18,12,16" ClipToBounds="True">
+            <StackPanel x:Name="Marca" DockPanel.Dock="Top" Orientation="Horizontal" Margin="10,0,0,22">
+              <Viewbox x:Name="LogoCaixa" Width="30" Height="30"><Canvas x:Name="Logo" Width="256" Height="256"/></Viewbox>
+              <TextBlock x:Name="NomeApp" Text="Pack Windows" Foreground="White" FontWeight="Bold" FontSize="15" VerticalAlignment="Center" Margin="8,0,0,0"/>
+            </StackPanel>
+            <StackPanel DockPanel.Dock="Bottom">
+              <Border Height="1" Background="#2A2B30" Margin="8,0,8,8"/>
+              <StackPanel x:Name="Temas"/>
+              <Button x:Name="Recolher" Style="{StaticResource botao}" Background="Transparent" Padding="20,0,0,0" HorizontalContentAlignment="Left">
+                <StackPanel Orientation="Horizontal">
+                  <Path x:Name="Seta" Fill="#B9BAC0" Width="14" Height="14" Stretch="Uniform" VerticalAlignment="Center"/>
+                  <TextBlock x:Name="RotuloRecolher" Text="Recolher menu" Foreground="#B9BAC0" FontSize="12" FontWeight="Normal" Margin="14,0,0,0" VerticalAlignment="Center"/>
+                </StackPanel>
+              </Button>
+            </StackPanel>
+            <StackPanel x:Name="Nav" VerticalAlignment="Top"/>
+          </DockPanel>
+        </Grid>
+      </Grid>
+
+      <!-- janela -->
+      <Grid x:Name="Painel" Width="1104" Height="750" Margin="236,20,0,0" HorizontalAlignment="Left" VerticalAlignment="Top">
+        <Border CornerRadius="28" Background="{DynamicResource win}">
+          <Border.Effect><DropShadowEffect BlurRadius="36" ShadowDepth="10" Direction="270" Opacity="0.28"/></Border.Effect>
+        </Border>
+        <Grid x:Name="Conteudo">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="72"/>
+            <RowDefinition/>
+            <RowDefinition Height="12"/>
+          </Grid.RowDefinitions>
+          <Border x:Name="Topo" Background="Transparent">
+            <DockPanel Margin="24,0,20,0">
+              <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                <Button x:Name="Efeitos" Style="{StaticResource botao}" Padding="12,0" Margin="0,0,8,0" FontSize="12" FontWeight="Normal"
+                        Background="Transparent" Foreground="{DynamicResource sub}" HorizontalContentAlignment="Center"/>
+                <Button x:Name="Minimizar" Style="{StaticResource botao}" Width="44" Padding="0" HorizontalContentAlignment="Center"
+                        Background="Transparent" AutomationProperties.Name="Minimizar" ToolTip="Minimizar">
+                  <Rectangle Width="12" Height="1.5" Fill="{DynamicResource sub}"/>
+                </Button>
+                <Button x:Name="TelaCheia" Style="{StaticResource botao}" Width="44" Padding="0" HorizontalContentAlignment="Center"
+                        Background="Transparent" AutomationProperties.Name="Tela cheia" ToolTip="Tela cheia (F11)">
+                  <Path x:Name="IconeTela" Stroke="{DynamicResource sub}" StrokeThickness="1.5" Data="M0,0 H11 V11 H0 Z"/>
+                </Button>
+                <Button x:Name="Fechar" Style="{StaticResource botao}" Width="44" Padding="0" HorizontalContentAlignment="Center"
+                        Background="Transparent" AutomationProperties.Name="Fechar" ToolTip="Fechar">
+                  <Path Data="M0,0 L11,11 M11,0 L0,11" Stroke="{DynamicResource sub}" StrokeThickness="1.5"/>
+                </Button>
+              </StackPanel>
+              <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <TextBlock x:Name="Titulo" FontSize="24" FontWeight="Bold" Foreground="{DynamicResource txt}"/>
+                <TextBlock x:Name="Sub" FontSize="12" Foreground="{DynamicResource sub}" Margin="16,8,0,0"
+                           AutomationProperties.LiveSetting="Polite"/>
+              </StackPanel>
+            </DockPanel>
+          </Border>
+          <ScrollViewer x:Name="Rolagem" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Focusable="False">
+            <StackPanel x:Name="Pagina" Margin="24,0,24,12"/>
+          </ScrollViewer>
+        </Grid>
+      </Grid>
+    </Grid>
+  </Viewbox>
+</Window>

@@ -1,0 +1,12 @@
+dist/
+dist-teste/
+*.log
+.env
+src/app/Teste.cs
+src/app/Teste.xaml
+docs/dev/
+docs/design/conceitos.figcraft
+docs/design/gen.py
+docs/design/logo/opcoes.png
+docs/design/png/
+docs/design/telas.json
