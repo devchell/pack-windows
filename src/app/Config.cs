@@ -48,7 +48,7 @@ static partial class Programa
         if (ignoradas.Count > 0) Chave(Fileira(ig), "ignoradas", "voltar", "Mostrar de novo", false, () => { ignoradas.Clear(); Mostrar(); });
 
         var build = Microsoft.Win32.Registry.GetValue(@"HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion", "CurrentBuild", "?");
-        Bloco("Sobre", "Pack Windows " + Assembly.GetExecutingAssembly().GetName().Version.ToString(2) + ". Windows build " + build + ". O único download oficial é github.com/devchell/pack-windows. É grátis para toda a comunidade e ninguém pode vender. Licença Apache 2.0 com Commons Clause, sem garantia.");
+        Bloco("Sobre", "Pack Windows " + Assembly.GetExecutingAssembly().GetName().Version.ToString(2) + ". Windows build " + build + ". O único download oficial é github.com/devchell/pack-windows. Uso gratuito. A licença (Apache 2.0 com Commons Clause) não permite vender. Sem garantia.");
     }
 
     // um cartão com título e explicação. Devolve a pilha para receber os controles.

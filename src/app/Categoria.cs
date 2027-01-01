@@ -204,7 +204,7 @@ public sealed class Sessao
             var tudo = new StringBuilder();
             foreach (var parte in new[] { "00-base.ps1", "10-tela.ps1", "20-sistema.ps1", "30-diario.ps1", "40-ponto.ps1", "50-acoes.ps1", "55-catalogo.ps1", "60-relatorio.ps1", "70-comum.ps1", Script + ".ps1", "ponte.ps1" })
                 tudo.AppendLine(Recurso(parte));
-            tudo.Replace("@@NOME@@", Script).Replace("@@TITULO@@", Titulo).Replace("@@VERSAO@@", "1.1.1").Replace("@@ALVO@@", build >= 22000 ? "win11" : "win10");
+            tudo.Replace("@@NOME@@", Script).Replace("@@TITULO@@", Titulo).Replace("@@VERSAO@@", "1.1.2").Replace("@@ALVO@@", build >= 22000 ? "win11" : "win10");
 
             Environment.SetEnvironmentVariable("PSModulePath", Path.Combine(Environment.SystemDirectory, @"WindowsPowerShell\v1.0\Modules"));
             Environment.SetEnvironmentVariable("PSExecutionPolicyPreference", "Bypass");

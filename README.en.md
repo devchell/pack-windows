@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/version-1.1.1-2b2b2b?style=flat-square" alt="Version 1.1.1">
+  <img src="https://img.shields.io/badge/version-1.1.2-2b2b2b?style=flat-square" alt="Version 1.1.2">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0%20%2B%20Commons%20Clause-2e7d32?style=flat-square" alt="Apache 2.0 license with Commons Clause"></a>
 </p>
 
@@ -18,7 +18,7 @@
 
 > **Download the program only from [github.com/devchell/pack-windows](https://github.com/devchell/pack-windows/releases).**
 > The author does not answer for files from other places.
-> The program is free and nobody may sell it. See the [license](LICENSE).
+> Free to use. The [license](LICENSE) does not allow selling the program.
 
 **The program interface is in Portuguese only.** This document shows each Portuguese label in bold, followed by its meaning in English.
 
@@ -686,7 +686,7 @@ There is no guarantee that it works on every PC. Read the [license](LICENSE).
 
 ## License
 
-Pack Windows is free forever, for the whole community. Nobody may sell it.
+The program is free to use. The license does not allow selling it.
 
 The code uses the [Apache License 2.0 with the Commons Clause condition](LICENSE). Copyright 2026 devchell. This rule applies from version 1.1.1 on.
 
