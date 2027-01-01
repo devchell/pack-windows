@@ -230,6 +230,31 @@ try {
   Confere 'Texto para compartilhar tem o código' ($c -match 'GRAVE: D3') $true
   Confere 'Linhas cabem na tela' (@(Split-LinhaPW ('palavra ' * 60) 74 | Where-Object { $_.Length -gt 74 }).Count) 0
 
+  # --- Mensagens de erro ---
+  $pc = $env:COMPUTERNAME
+  $sujo = "falha em \\$pc\x de 192.168.0.15 e fe80::1c2a:9bff:fe10:22 mac AA-BB-CC-11-22-33 sid S-1-5-21-111-222-333-1001 às 12:34:56 build 10.0.26300"
+  Confere 'Copiar erro esconde PC, IP, MAC e SID' (Hide-DadosPW $sujo) 'falha em \\(este PC)\x de (IP) e (IP) mac (MAC) sid (SID) às 12:34:56 build 10.0.26300'
+
+  function Pegar([scriptblock]$Bloco) { try { & $Bloco } catch { return $_ } }
+  $mod = Join-Path $tmp 'mods\QuebradoPW'; [void][IO.Directory]::CreateDirectory($mod)
+  Set-Content "$mod\QuebradoPW.psd1" "@{ ModuleVersion = '1.0'; RootModule = 'QuebradoPW.psm1'; FunctionsToExport = @('Get-QuebradoPW') }"
+  Set-Content "$mod\QuebradoPW.psm1" "throw 'quebrado'"
+  $caminhos = $env:PSModulePath; $env:PSModulePath = (Join-Path $tmp 'mods') + ";$caminhos"
+  $err = Pegar { Get-QuebradoPW }
+  $env:PSModulePath = $caminhos
+  Confere 'Módulo que não carrega tem código próprio' (Get-ExplicacaoPW $err).Codigo 'PW-MODULO'
+  Confere 'Causa embrulhada continua reconhecida' (Get-ExplicacaoPW (Pegar { throw (New-Object Exception('fora', $err.Exception)) })).Codigo 'PW-MODULO'
+  Confere 'Acesso negado' (Get-ExplicacaoPW (Pegar { throw (New-Object UnauthorizedAccessException) })).Codigo 'PW-ACESSO'
+  Confere 'Arquivo em uso' (Get-ExplicacaoPW (Pegar { throw (New-Object IO.IOException('x', -2147024864)) })).Codigo 'PW-EM-USO'
+  Confere 'Disco cheio' (Get-ExplicacaoPW (Pegar { throw (New-Object IO.IOException('x', -2147024784)) })).Codigo 'PW-ESPACO'
+  Confere 'Sem internet' (Get-ExplicacaoPW (Pegar { throw 'DISM falhou: 0x800f0954' })).Codigo 'PW-INTERNET'
+  Confere 'Ferramenta ausente' (Get-ExplicacaoPW (Pegar { Nao-ExisteEsteComandoPW })).Codigo 'PW-FERRAMENTA'
+  Confere 'Erro desconhecido' (Get-ExplicacaoPW (Pegar { throw 'algo novo' })).Codigo 'PW-GERAL'
+  $a = New-ErroPW 'nao-mudou' 'Não mudei: x' (Pegar { throw (New-Object UnauthorizedAccessException('negado em 10.0.0.9')) })
+  Confere 'Cartão de erro: o que fazer' ([bool]$a.Fazer) $true
+  Confere 'Cartão de erro: duas linhas' $a.Detalhes.Count 2
+  Confere 'Cartão de erro: detalhe técnico com código e sem IP' ($a.Detalhes[1] -like 'Detalhe técnico (PW-ACESSO): negado em (IP)*') $true
+
   # --- Erros do Windows, com eventos inventados ---
   . (Carregar 'Diagnostico')
   function Ev([string]$Prov, [int]$Id, [string[]]$Campos) {
@@ -540,6 +565,36 @@ try {
   $lb = @(Get-LeituraBuscaPW $sai)
   Confere 'Busca lê nome e lugares' "$($lb.Count)|$($lb[0].Nome)|$(@($lb[0].Onde).Count)" '1|Virus:DOS/Teste|2'
   Confere 'Busca sem ameaça' @(Get-LeituraBuscaPW 'Scan finished.').Count 0
+
+  # Parar. "MpCmdRun -Scan -Cancel" não vale para verificação personalizada: só encerrando o processo.
+  & {
+    $script:mortes = 0
+    function Get-DefenderPW { [pscustomobject]@{ Manda = $true } }
+    function Get-ProgramaDefenderPW { 'C:\mp.exe' }
+    function Get-PastasBuscaPW($Sid) { 'C:\a', 'C:\b' }
+    function Start-Process { }
+    function Invoke-ProgramaPW($Programa, $Argumentos, $Texto, $AoParar) {
+      $p = New-Object psobject; $p | Add-Member ScriptMethod Kill { $script:mortes++ }
+      & $AoParar $p
+      [pscustomobject]@{ Codigo = -1; Saida = ''; Parado = $true }
+    }
+    [void](Invoke-BuscaPW 'S-1-5-21-0')
+    Confere 'Parar na busca encerra o processo do Defender' $script:mortes 1
+  }
+  & {
+    $script:abriu = 0
+    function Get-AmostraPW { [pscustomobject]@{ Procs = @{} } }
+    function Start-Sleep { }
+    function Start-Process { $script:abriu++ }
+    function Get-Process { }
+    function Get-VereditoMineradorPW { }
+    function Test-TeclaPararPW { $true }
+    [void](Measure-UsoPW 5 'x' @{})
+    Confere 'Medição parada avisa quem chamou' $PW.Parou $true
+    function Measure-UsoPW { $PW.Parou = $true; , @(1..20) }
+    [void](Invoke-MineradorPW)
+    Confere 'Parar na 1a parte não abre o Gerenciador de Tarefas' $script:abriu 0
+  }
   Confere 'Códigos da ferramenta da Microsoft' ((0, 6, 7, 9, 2 | ForEach-Object { Codigos (Get-LeituraMsrtPW $_) }) -join ' ') 'msrt-ok:0 msrt-ameaca:3 msrt-ameaca:3 msrt-ameaca:3 msrt-falhou:-1'
   function Ameaca($E, $A) { [pscustomobject]@{ Id = 'x'; Nome = 'Teste'; Quando = [datetime]'2026-12-28'; Estado = $E; Ativa = $A; Onde = @('C:\t\x') } }
   Confere 'Verificação limpa' (Codigos (Get-ResultadoVerificacaoPW @() 'rápida')) 'verificacao-ok:0'
@@ -617,6 +672,12 @@ try {
   }
   function Codigos($L) { (@($L) | Where-Object { $_ } | ForEach-Object { "$($_.Codigo):$($_.Nivel)" }) -join ' ' }
   . (Carregar 'Rede'); Iniciar-Bloco 'Rede'
+
+  & {
+    $PW.PastaRelatorios = Join-Path $tmp 'rede'
+    function Get-CopiaRedePW { throw 'motivo de teste' }
+    ConfereErro 'Cópia da rede que falha diz a causa' { Save-RedePW 'S-1-5-18' } 'Causa: motivo de teste'
+  }
   function Ping([int[]]$T) { Get-ResumoPingPW $T }
   $r = Ping @(10, 20, -1, 10)
   Confere 'Resumo do ping' "$($r.Total) $($r.Perdidos) $($r.Perda) $($r.Media) $($r.Variacao) $($r.Pior)" '4 1 25 13 10 20'

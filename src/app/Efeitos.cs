@@ -72,11 +72,11 @@ static partial class Programa
         else
         {
             var limites = Limites();
-            porque = limites.Count == 0 ? "Seu PC dá conta, então ficaram completos." : "Ficaram leves porque " + string.Join(" e ", limites.ToArray()) + ".";
+            porque = limites.Count == 0 ? "Seu PC dá conta, então ficaram completos." : "Ficaram leves porque " + string.Join(Idioma.Tr(" e "), limites.ConvertAll<string>(Idioma.Tr).ToArray()) + ".";
         }
-        botao.Content = texto;
-        botao.ToolTip = porque + " Clique para trocar.";
-        System.Windows.Automation.AutomationProperties.SetName(botao, texto + ". " + porque);
+        botao.Content = Idioma.Tr(texto);
+        botao.ToolTip = Idioma.Tr(porque + " Clique para trocar.");
+        System.Windows.Automation.AutomationProperties.SetName(botao, Idioma.Tr(texto + ". " + porque));
     }
 
     static void TrocarEfeitos()

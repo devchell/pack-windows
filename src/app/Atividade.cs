@@ -216,7 +216,7 @@ static partial class Programa
         var m = Parte.Match(status);
         int parte = 0, total = 0;
         if (m.Success) { parte = int.Parse(m.Groups[1].Value); total = int.Parse(m.Groups[2].Value); }
-        vGeral.Text = total > 0 ? "Reparo inteiro: cerca de " + ((parte - 1) * 100 + Math.Max(0, pct)) / total + "%" : "";
+        vGeral.Text = Idioma.Tr(total > 0 ? "Reparo inteiro: cerca de " + ((parte - 1) * 100 + Math.Max(0, pct)) / total + "%" : "");
         vGeral.Visibility = total > 0 ? Visibility.Visible : Visibility.Collapsed;
 
         var duracao = DateTime.Now - a.Inicio;
@@ -224,7 +224,7 @@ static partial class Programa
         if (vDetalhe.Visibility != Visibility.Visible) return;
 
         vCaixa.Visibility = a.Linhas.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
-        vRegistro.Text = string.Join("\n", a.Linhas);
+        vRegistro.Text = string.Join("\n", a.Linhas.ConvertAll<string>(Idioma.Tr).ToArray());
 
         var parado = DateTime.Now - a.UltimoSinal;
         var minutos = (int)parado.TotalMinutes;
@@ -243,7 +243,7 @@ static partial class Programa
             cor = "#D9534F";
             if (!a.Avisou) { a.Avisou = true; Registro.Programa(s.Pagina + ": sem sinal do Windows há " + minutos + " min"); }
         }
-        vSinal.Text = frase;
+        vSinal.Text = Idioma.Tr(frase);
         vPonto.Fill = Cor(cor);
     }
 }

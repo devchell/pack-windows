@@ -115,7 +115,7 @@ function Test-ExclusoesPW {
   try {
     $p = Get-MpPreference -ErrorAction Stop
     foreach ($t in @(@('Pasta ou arquivo', $p.ExclusionPath), @('Programa', $p.ExclusionProcess), @('Extensão', $p.ExclusionExtension), @('Endereço de rede', $p.ExclusionIpAddress))) { foreach ($v in @($t[1])) { if ($v) { [void]$lista.Add(@($t[0], "$v")) } } }
-    if (@($lista | Where-Object { $_[1] -like 'N/A:*' }).Count) { New-ItemPW -1 'exclusoes' 'O Windows não deixou ler as exclusões' 'Abra de novo pelo arquivo .bat e aceite o aviso do Windows.'; return }
+    if (@($lista | Where-Object { $_[1] -like 'N/A:*' }).Count) { New-ItemPW -1 'exclusoes' 'O Windows não deixou ler as exclusões' (Get-ComoAbrirPW); return }
     $permitidas = @(for ($i = 0; $i -lt @($p.ThreatIDDefaultAction_Actions).Count; $i++) { if ([int]@($p.ThreatIDDefaultAction_Actions)[$i] -eq 6) { "Ameaça número $(@($p.ThreatIDDefaultAction_Ids)[$i])" } })
     if ($permitidas.Count) { New-ItemPW 2 'ameaca-permitida' 'O Defender foi mandado permitir uma ameaça' 'Veja em Segurança do Windows, Histórico de proteção, Ameaças permitidas.' $permitidas }
   } catch { New-ItemPW -1 'exclusoes' 'Não consegui ler as exclusões do Defender' '' @($_.Exception.Message); return }
@@ -522,6 +522,7 @@ function Measure-UsoPW([int]$Segundos, [string]$Texto, [hashtable]$Fichas) {
     } while ($t.Elapsed.TotalSeconds -lt $prox -and $t.Elapsed.TotalSeconds -lt $Segundos)
   }
   Write-PW ''
+  $PW.Parou = $parar
   , $l.ToArray()
 }
 
@@ -537,7 +538,7 @@ function Invoke-MineradorPW([int]$Fechado = 600, [int]$Aberto = 180) {
   Start-Sleep -Seconds 2
   $f = Measure-UsoPW $Fechado 'Gerenciador fechado' $fichas
   $a = @()
-  if ($f.Count -ge 12) {
+  if ($f.Count -ge 12 -and -not $PW.Parou) {
     Start-Process (Join-Path $PW.Sis 'Taskmgr.exe')
     $t = [Diagnostics.Stopwatch]::StartNew(); $tm = $null
     while (-not $tm -and $t.Elapsed.TotalSeconds -lt 10) { Start-Sleep -Milliseconds 500; $tm = @(Get-Process -Name Taskmgr -ErrorAction SilentlyContinue) | Where-Object { $_ } }
@@ -596,7 +597,8 @@ function Invoke-BuscaPW([string]$Sid) {
   Write-ParagrafoPW "$(Get-ComoPararPW) para parar antes e ver o que já foi visto." 'Fraco'
   foreach ($c in $l) {
     $i++; Write-PW ''; Write-ParagrafoPW "$i de $($l.Count): $(Hide-NomePW $c)"
-    $r = Invoke-ProgramaPW $mp "-Scan -ScanType 3 -File `"$c`" -DisableRemediation" 'Verificando' { Start-Process $mp -ArgumentList '-Scan -Cancel' -WindowStyle Hidden }
+    # "-Scan -Cancel" só vale para verificação rápida ou completa. Aqui, encerrar o processo é o que para a busca.
+    $r = Invoke-ProgramaPW $mp "-Scan -ScanType 3 -File `"$c`" -DisableRemediation" 'Verificando' { param($p) try { $p.Kill() } catch { Write-LogPW $_.Exception.Message } }
     $t = @(Get-LeituraBuscaPW $r.Saida)
     Write-LogPW "Busca $i de $($l.Count): código $($r.Codigo), $($t.Count) ameaças."
     foreach ($x in $t) { $achou[$x.Nome] = @($achou[$x.Nome]) + $x.Onde }
@@ -922,7 +924,7 @@ function Invoke-FilaSegurancaPW($Escolhidos, [string]$Sid) {
     try { $achados += @(Invoke-OpcaoPW $i $Sid | Where-Object { $_ }) }
     catch {
       Write-LogPW "Erro na opção $($i.Id): $($_.Exception.Message)"
-      $achados += New-ItemPW 2 "erro-$($i.Id)" "Não terminou: $($i.Titulo)" 'Mande esta tela em github.com/devchell/pack-windows/issues.' @("Por quê: $($_.Exception.Message)")
+      $achados += New-ErroPW "erro-$($i.Id)" "Não terminou: $($i.Titulo)" $_
     }
     $feitos++
   }
@@ -933,12 +935,12 @@ function Invoke-FilaSegurancaPW($Escolhidos, [string]$Sid) {
 
 function Invoke-PrincipalPW([string]$Pasta, [string]$Sid) {
   Initialize-TelaPW @('Conferir o Windows', 'Escolher', 'Executar'); Show-TopoPW 1
-  if (-not (Test-AdminPW)) { Show-FalhaPW 'Falta a permissão de administrador.' 'Sem ela, o Windows esconde parte do que precisa ser olhado.' 'Abra pelo arquivo .bat e aceite o aviso do Windows.'; Wait-EnterPW 'Enter para fechar'; return }
+  if (-not (Test-AdminPW)) { Show-FalhaPW 'Falta a permissão de administrador.' 'Sem ela, o Windows esconde parte do que precisa ser olhado.' (Get-ComoAbrirPW); Wait-EnterPW 'Enter para fechar'; return }
   $s = Get-SistemaPW
   $motivos = @(Test-ConferenciaPW $s (Read-ColetaPW $Pasta))
   if ($motivos.Count) { Show-FalhaPW 'Parei na conferência.' ($motivos -join ' ') ''; Wait-EnterPW 'Enter para fechar'; return }
   try {
-    if ($Sid -notmatch '^S-1-(5-21|12-1)-[\d-]+$') { throw 'Não consegui saber qual conta do Windows está em uso. Abra pelo arquivo .bat.' }
+    if ($Sid -notmatch '^S-1-(5-21|12-1)-[\d-]+$') { throw "Não consegui saber qual conta do Windows está em uso. $(Get-ComoAbrirPW)" }
     Initialize-PastaSeguraPW; $PW.Log = Join-Path $PW.PastaSegura 'pack.log'; Restore-FrequenciaPW; Initialize-ContaPW $Sid
   } catch { Show-FalhaPW 'Parei antes de começar.' $_.Exception.Message ''; Wait-EnterPW 'Enter para fechar'; return }
   Write-LogPW "Início. $(Get-NomeWindowsPW $s)"

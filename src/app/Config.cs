@@ -29,6 +29,11 @@ static partial class Programa
         Chave(linha, "menu", "recolhido", "Menu recolhido", recolhida, () => { if (!recolhida) Recolher(); });
         Chave(linha, "tela", "cheia", "Alternar tela cheia", false, TelaCheia);
 
+        var lingua = Bloco("Idioma", "Muda o texto do programa na hora.");
+        linha = Fileira(lingua);
+        Chave(linha, "idioma", "pt", "Português", !Idioma.Ingles, () => EscolherIdioma(false));
+        Chave(linha, "idioma", "en", "English", Idioma.Ingles, () => EscolherIdioma(true));
+
         var rel = Bloco("Relatórios e registros", "O programa anota sozinho tudo o que você clica e tudo o que ele faz. Os registros ficam guardados por 30 dias.");
         rel.Children.Add(Pos(T("O pacote junta relatórios e registros num arquivo .zip. Ele leva o nome do PC e caminhos com o seu usuário. Confira antes de mandar para alguém.", 13, "sub"), 0, 0, 0, 10));
         rel.Children.Add(Pos(T("Salvar em: " + PastaExportar(), 13, "txt", FontWeights.SemiBold), 0, 0, 0, 10));
@@ -48,7 +53,7 @@ static partial class Programa
         if (ignoradas.Count > 0) Chave(Fileira(ig), "ignoradas", "voltar", "Mostrar de novo", false, () => { ignoradas.Clear(); Mostrar(); });
 
         var build = Microsoft.Win32.Registry.GetValue(@"HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion", "CurrentBuild", "?");
-        Bloco("Sobre", "Pack Windows " + Assembly.GetExecutingAssembly().GetName().Version.ToString(2) + ". Windows build " + build + ". O único download oficial é github.com/devchell/pack-windows. Uso gratuito. A licença (Apache 2.0 com Commons Clause) não permite vender. Sem garantia.");
+        Bloco("Sobre", "Pack Windows " + Assembly.GetExecutingAssembly().GetName().Version.ToString(3) + ". Windows build " + build + ". O único download oficial é github.com/devchell/pack-windows. Ao abrir, o programa pergunta ao GitHub se saiu versão nova e só baixa se você aceitar. Uso gratuito. A licença (Apache 2.0 com Commons Clause) não permite vender. Sem garantia.");
     }
 
     // um cartão com título e explicação. Devolve a pilha para receber os controles.
@@ -74,7 +79,7 @@ static partial class Programa
         b.Tag = "cfg:" + grupo + ":" + valor;
         b.Margin = new Thickness(0, 0, 8, 8);
         b.Padding = new Thickness(16, 0, 16, 0);
-        System.Windows.Automation.AutomationProperties.SetName(b, marcado && grupo != "rel" ? texto + ", selecionado" : texto);
+        System.Windows.Automation.AutomationProperties.SetName(b, Idioma.Tr(marcado && grupo != "rel" ? texto + ", selecionado" : texto));
         linha.Children.Add(b);
     }
 
@@ -101,7 +106,7 @@ static partial class Programa
 
     static void EscolherPasta()
     {
-        using (var d = new System.Windows.Forms.FolderBrowserDialog { Description = "Onde salvar o pacote de relatórios", SelectedPath = PastaExportar() })
+        using (var d = new System.Windows.Forms.FolderBrowserDialog { Description = Idioma.Tr("Onde salvar o pacote de relatórios"), SelectedPath = PastaExportar() })
         {
             var dono = new Dono { Handle = new System.Windows.Interop.WindowInteropHelper(janela).Handle };
             if (d.ShowDialog(dono) != System.Windows.Forms.DialogResult.OK) return;

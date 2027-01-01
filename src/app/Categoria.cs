@@ -37,7 +37,7 @@ public sealed class Sessao
     internal readonly List<string> Juntas = new List<string>();
 
     readonly AutoResetEvent respondeu = new AutoResetEvent(false);
-    bool abertaLinha, parar, cancelada, consultada;
+    bool abertaLinha, parar, parando, cancelada, consultada;
     int consultouEm;
     string resposta = "";
     Runspace runspace;
@@ -81,7 +81,7 @@ public sealed class Sessao
     {
         lock (Trava)
         {
-            Linhas.Clear(); Dicas.Clear(); Juntas.Clear(); consultada = false;
+            Linhas.Clear(); Dicas.Clear(); Juntas.Clear(); consultada = parando = false;
             Marco = 0; Versao++; abertaLinha = false; Status = ""; Pct = -1;
             Etapa = total > 0 ? "Etapa " + etapa + " de " + total + ": " + nome : "";
         }
@@ -101,8 +101,10 @@ public sealed class Sessao
     public bool SimNao(string pergunta) { return Aguardar(Espera.SimNao, pergunta) == "s"; }
     public void Esperar(string texto) { Aguardar(Espera.Enter, texto); }
     public bool Parar() { lock (Trava) { var p = parar; parar = false; consultada = true; consultouEm = Environment.TickCount; return p; } }
-    // Só mostra "Parar" enquanto a tarefa atual está perguntando por ele.
-    internal bool PodeParar { get { return consultada && Environment.TickCount - consultouEm < 5000; } }
+    // Só mostra "Parar" enquanto a tarefa atual está perguntando por ele. Pedida a parada, o botão
+    // continua na tela até a tarefa terminar, mesmo que ela não pergunte mais.
+    internal bool Parando { get { return parando; } }
+    internal bool PodeParar { get { return parando || (consultada && Environment.TickCount - consultouEm < 5000); } }
     public void Abrir(string pasta) { AbrirPagina(pasta); }
 
     // Respostas que o botão Executar do Início já deu aos menus. Sim/Não continua com a pessoa.
@@ -118,7 +120,7 @@ public sealed class Sessao
             {
                 pronta = Fila.Dequeue();
                 Registro.Usuario(Pagina + ": Executar respondeu \"" + pronta + "\"");
-                parar = consultada = false; Dicas.Clear(); Juntas.Clear();
+                parar = parando = consultada = false; Dicas.Clear(); Juntas.Clear();
                 Atividade = new Atividade();
                 Marco = Linhas.Count;
             }
@@ -143,11 +145,11 @@ public sealed class Sessao
         lock (Trava)
         {
             if (Espera == Espera.Nada || Espera == Espera.Fim) return;
-            resposta = texto;
+            resposta = Idioma.Digitado(texto);
             // Recusou uma confirmação: o resto da fila não vale mais.
             if (Espera == Espera.SimNao && texto != "s") Fila.Clear();
             Registro.Usuario(Pagina + ": respondeu \"" + (mostrar.Length > 0 ? mostrar : texto) + "\"");
-            Espera = Espera.Nada; parar = consultada = false; Dicas.Clear(); Juntas.Clear();
+            Espera = Espera.Nada; parar = parando = consultada = false; Dicas.Clear(); Juntas.Clear();
             Atividade = new Atividade();
             if (mostrar.Length > 0) Linhas.Add(new List<Trecho> { new Trecho { Texto = "> " + mostrar, Cor = "Fraco" } });
             Marco = Linhas.Count;
@@ -174,7 +176,7 @@ public sealed class Sessao
         Mudou();
     }
 
-    internal void PedirParada() { Registro.Usuario(Pagina + ": pediu para parar"); lock (Trava) parar = true; }
+    internal void PedirParada() { Registro.Usuario(Pagina + ": pediu para parar"); lock (Trava) parar = parando = true; Mudou(); }
 
     internal void Cancelar()
     {
@@ -204,7 +206,7 @@ public sealed class Sessao
             var tudo = new StringBuilder();
             foreach (var parte in new[] { "00-base.ps1", "10-tela.ps1", "20-sistema.ps1", "30-diario.ps1", "40-ponto.ps1", "50-acoes.ps1", "55-catalogo.ps1", "60-relatorio.ps1", "70-comum.ps1", Script + ".ps1", "ponte.ps1" })
                 tudo.AppendLine(Recurso(parte));
-            tudo.Replace("@@NOME@@", Script).Replace("@@TITULO@@", Titulo).Replace("@@VERSAO@@", "1.1.2").Replace("@@ALVO@@", build >= 22000 ? "win11" : "win10");
+            tudo.Replace("@@NOME@@", Script).Replace("@@TITULO@@", Titulo).Replace("@@VERSAO@@", "1.2.0").Replace("@@ALVO@@", build >= 22000 ? "win11" : "win10");
 
             Environment.SetEnvironmentVariable("PSModulePath", Path.Combine(Environment.SystemDirectory, @"WindowsPowerShell\v1.0\Modules"));
             Environment.SetEnvironmentVariable("PSExecutionPolicyPreference", "Bypass");
@@ -227,7 +229,7 @@ public sealed class Sessao
         catch (Exception e)
         {
             Registro.Erro(Pagina + ": " + e.Message);
-            if (!cancelada) Escrever("Algo deu errado: " + e.Message, "Ruim", false);
+            if (!cancelada) Escrever("Esta tela parou por um erro. Reinicie o PC e tente de novo.\nDetalhe técnico (PW-APP): " + e.Message, "Ruim", false);
         }
         lock (Trava) { Espera = Espera.Fim; Status = ""; Pct = -1; }
         Mudou();
@@ -367,10 +369,12 @@ static partial class Programa
             }
             vistaUltima = vistaLinhas > 0 ? TextoDe(s.Linhas[vistaLinhas - 1]) : null;
 
-            vEtapa.Text = s.Etapa.Length > 0 ? s.Etapa : "Abrindo...";
+            vEtapa.Text = Idioma.Tr(s.Etapa.Length > 0 ? s.Etapa : "Abrindo...");
             vAndamento.Visibility = s.Espera == Espera.Nada ? Visibility.Visible : Visibility.Collapsed;
             vParar.Visibility = s.PodeParar ? Visibility.Visible : Visibility.Collapsed;
-            vStatus.Text = s.Status.Length > 0 ? s.Status : "Trabalhando...";
+            vParar.IsEnabled = !s.Parando;
+            ((Button)vParar).Content = Idioma.Tr(s.Parando ? "Parando..." : "Parar");
+            vStatus.Text = Idioma.Tr(s.Status.Length > 0 ? s.Status : "Trabalhando...");
             vBarra.IsIndeterminate = s.Pct < 0 && SystemParameters.ClientAreaAnimation;
             double pct = Math.Max(0, s.Pct);
             if (Movimento) vBarra.BeginAnimation(System.Windows.Controls.Primitives.RangeBase.ValueProperty, new System.Windows.Media.Animation.DoubleAnimation(pct, TimeSpan.FromMilliseconds(400)));
@@ -553,7 +557,7 @@ static partial class Programa
                             if ((string)marca.Tag == num)
                             {
                                 marca.Uid = marca.IsChecked == true ? (++posicao).ToString() : "";
-                                System.Windows.Automation.AutomationProperties.SetItemStatus(marca, marca.Uid == "" ? "" : "Posição " + marca.Uid + " na fila");
+                                System.Windows.Automation.AutomationProperties.SetItemStatus(marca, marca.Uid == "" ? "" : Idioma.Tr("Posição " + marca.Uid + " na fila"));
                             }
                     confirmar.IsEnabled = posicao > 0;
                     confirmar.Opacity = posicao > 0 ? 1 : 0.45;
@@ -585,7 +589,7 @@ static partial class Programa
         campo.SetResourceReference(Control.BackgroundProperty, "card");
         campo.SetResourceReference(Control.ForegroundProperty, "txt");
         campo.SetResourceReference(Control.BorderBrushProperty, "linha");
-        System.Windows.Automation.AutomationProperties.SetName(campo, "Resposta");
+        System.Windows.Automation.AutomationProperties.SetName(campo, Idioma.Tr("Resposta"));
         Action enviar = () => s.Responder(campo.Text, campo.Text);
         campo.KeyDown += (o, e) => { if (e.Key == Key.Enter) enviar(); };
         linhaCampo.Children.Add(campo);
@@ -607,9 +611,9 @@ static partial class Programa
         marca.VerticalAlignment = VerticalAlignment.Top;
         area.Children.Add(marca);
         bloco.Content = area;
-        bloco.ToolTip = new TextBlock { Text = ajuda, TextWrapping = TextWrapping.Wrap, MaxWidth = 360 };
+        bloco.ToolTip = new TextBlock { Text = Idioma.Tr(ajuda), TextWrapping = TextWrapping.Wrap, MaxWidth = 360 };
         ToolTipService.SetShowDuration(bloco, 60000);
-        System.Windows.Automation.AutomationProperties.SetHelpText(bloco, ajuda);
+        System.Windows.Automation.AutomationProperties.SetHelpText(bloco, Idioma.Tr(ajuda));
     }
 
     static Button Esquerda(Button b) { b.HorizontalAlignment = HorizontalAlignment.Left; return b; }
@@ -631,6 +635,7 @@ static partial class Programa
 
     static void Rotular(FrameworkElement e, string nome)
     {
+        nome = Idioma.Tr(nome);
         System.Windows.Automation.AutomationProperties.SetName(e, nome);
         e.ToolTip = nome;
     }
@@ -647,8 +652,9 @@ static partial class Programa
     static StackPanel Miolo(string nome, string cor, string corDetalhe)
     {
         // "Nome   (detalhe)", "Nome (detalhe)" e "Nome: detalhe" viram título e linha menor.
-        var partes = Regex.Match(nome, @"^(.+?)(?:\s{2,}|\s+(?=\()|:\s+)(.+)$");
-        var titulo = partes.Success ? partes.Groups[1].Value : nome;
+        var visto = Idioma.Tr(nome);
+        var partes = Regex.Match(visto, @"^(.+?)(?:\s{2,}|\s+(?=\()|:\s+)(.+)$");
+        var titulo = partes.Success ? partes.Groups[1].Value : visto;
         var detalhe = partes.Success ? partes.Groups[2].Value.Trim().Trim('(', ')') : "";
 
         var miolo = new StackPanel { Width = 140, Height = 98 };

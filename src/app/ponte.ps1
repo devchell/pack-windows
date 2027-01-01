@@ -1,4 +1,4 @@
-# Liga os scripts do pack à janela do programa. É carregado depois do script da
+﻿# Liga os scripts do pack à janela do programa. É carregado depois do script da
 # categoria, então as funções daqui substituem as do console.
 function Initialize-TelaPW([string[]]$Etapas) { $PW.Etapas = $Etapas; $PW.Vt = $false }
 
@@ -27,6 +27,7 @@ function Show-EsperaPW([string]$Texto, [Diagnostics.Stopwatch]$Relogio, [int]$Pc
 
 function Test-TeclaPararPW { $PackHost.Parar() }
 function Get-ComoPararPW { 'Clique em Parar' }
+function Get-ComoAbrirPW { 'Feche o Pack Windows, abra de novo e aceite o aviso do Windows.' }
 
 function Set-AjudaPW([int]$Numero, $Opcao) {
   $PackHost.Dica("$Numero", "O que faz: $($Opcao.Faz)`nImpacto: $($Opcao.Impacto)`nPrós: $($Opcao.Pros)`nContras: $($Opcao.Contras)`nRisco: $($Opcao.Risco)`nTem volta? $($Opcao.Volta)")

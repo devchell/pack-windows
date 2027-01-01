@@ -2,7 +2,7 @@
 # Carregado depois de 00-base, 20-sistema, 30-diario e 40-ponto. Cada função devolve um texto JSON.
 # Não lê número de série, MAC, IP, rede Wi-Fi nem chave do Windows.
 $PW.Nome = 'Programa'
-$PW.Versao = '1.1.2'
+$PW.Versao = '1.2.0'
 
 function Write-PW { param($Texto, $Cor, [switch]$MesmaLinha) Write-LogPW "$Texto".Trim() }
 

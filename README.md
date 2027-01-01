@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square" alt="Windows 10 e 11">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-1.1.2-2b2b2b?style=flat-square" alt="Versão 1.1.2">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-1.2.0-2b2b2b?style=flat-square" alt="Versão 1.2.0">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-Apache%202.0%20%2B%20Commons%20Clause-2e7d32?style=flat-square" alt="Licença Apache 2.0 com Commons Clause"></a>
 </p>
 
@@ -19,6 +19,8 @@
 > **Baixe o programa somente em [github.com/devchell/pack-windows](https://github.com/devchell/pack-windows/releases).**
 > O autor não responde por arquivos de outros lugares.
 > Uso gratuito. A [licença](LICENSE) não permite vender o programa.
+
+Apareceu um erro? Veja [Erros e soluções](docs/FAQ.md).
 
 ## Sumário
 
@@ -39,6 +41,7 @@
   - [FPS](#fps)
   - [Debloat](#debloat)
   - [Configurações](#configurações)
+- [Erros e soluções](docs/FAQ.md)
 - [Arquivos que o programa cria](#arquivos-que-o-programa-cria)
 - [Privacidade e uso da rede](#privacidade-e-uso-da-rede)
 - [Como o código está organizado](#como-o-código-está-organizado)
@@ -102,6 +105,8 @@ O arquivo não tem assinatura digital. Por isso o Windows mostra dois avisos.
 - **Controle de Conta de Usuário** diz que o fornecedor é desconhecido. Clique em **Sim** para abrir.
 
 O programa pede administrador porque reparos e resets mudam o Windows.
+
+Da versão 1.2.0 em diante, o programa avisa quando sai uma versão nova. Ele pergunta antes de baixar.
 
 ## Antes de usar
 
@@ -568,6 +573,7 @@ Código: [src/scripts/Debloat/principal.ps1](src/scripts/Debloat/principal.ps1)
 | Tema | Claro, escuro ou igual ao Windows |
 | Efeitos | Automático, completos, leves ou desligados |
 | Janela | Tela cheia e menu aberto ou recolhido |
+| Idioma | Português ou inglês. A troca é na hora |
 | Relatórios e registros | Exportar pacote, escolher a pasta, abrir registros e abrir relatórios |
 | Pendências ignoradas | Mostrar de novo |
 | Sobre | Versão do programa, versão do Windows e endereço oficial |
@@ -587,6 +593,7 @@ Código: [src/app/Config.cs](src/app/Config.cs)
 | `C:\ProgramData\PackWindows\diario.jsonl` | Valor anterior de cada mudança, usado para desfazer |
 | `C:\ProgramData\PackWindows\reparo.json` | Passo de um reparo que não terminou |
 | `Documentos\PackWindows` | Pacotes `.zip` que você exportar |
+| `PackWindows.exe.old`, ao lado do programa | Versão anterior depois de uma atualização. O programa apaga na próxima abertura |
 
 **Para remover o programa:**
 
@@ -603,13 +610,18 @@ O programa não instala serviço, não cria tarefa agendada e não se abre com o
 ## Privacidade e uso da rede
 
 O programa não tem telemetria. Ele não tem conta, cadastro nem anúncio.
-Ele não procura atualização sozinho.
-Ele não baixa código da internet.
+Ao abrir, ele pergunta ao GitHub se saiu uma versão nova.
+Ele baixa a versão nova só se você aceitar.
+Antes de trocar o arquivo, ele confere a assinatura do autor. Sem a assinatura certa, nada muda.
 
-**A rede é usada só quando você escolhe uma destas ações:**
+O pedido não leva dados do seu PC. Como em qualquer acesso, o GitHub vê o seu endereço de internet (IP).
+
+**A rede é usada só nestes casos:**
 
 | Ação | Para onde vai |
 | --- | --- |
+| Abrir o programa | `api.github.com`, para ver se há versão nova |
+| Aceitar a atualização | `github.com`, para baixar o programa e a assinatura |
 | Rede, opções 1 e 3 | Testes para o seu roteador, `1.1.1.1` e `8.8.8.8` |
 | Rede, opção 2 | Consultas ao seu DNS e a `1.1.1.1`, `8.8.8.8` e `9.9.9.9` |
 | Segurança, verificações e atualização do Defender | Servidores da Microsoft |
@@ -650,6 +662,8 @@ Rodar os testes:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File testes/testar.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File testes/testar-atualizador.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File testes/testar-idioma.ps1
 ```
 
 A compilação usa o `csc.exe` do .NET Framework que vem no Windows.

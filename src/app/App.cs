@@ -19,8 +19,8 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("Pack Windows")]
 [assembly: AssemblyProduct("Pack Windows")]
-[assembly: AssemblyVersion("1.1.2.0")]
-[assembly: AssemblyFileVersion("1.1.2.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
+[assembly: AssemblyFileVersion("1.2.0.0")]
 
 static partial class Programa
 {
@@ -54,23 +54,57 @@ static partial class Programa
     static string ocupado;              // null quando nada está rodando
     static string aviso = "";           // resultado da última ação
     static DispatcherTimer relogio;
+    static Mutex unico;                 // fechado antes de abrir a versão nova
 
     [STAThread]
     static void Main(string[] args)
     {
         bool primeiro;
-        using (var unico = new Mutex(true, @"Global\PackWindows", out primeiro))
+        CarregarIdioma();
+        using (unico = new Mutex(true, @"Global\PackWindows", out primeiro))
         {
             if (!primeiro)
             {
-                MessageBox.Show("O Pack Windows já está aberto.", "Pack Windows");
+                MessageBox.Show(Idioma.Tr("O Pack Windows já está aberto."), "Pack Windows");
                 return;
             }
             Registro.Iniciar();
+            Atualizacao.LimparAntigo(Assembly.GetExecutingAssembly().Location);
             using (motor = new Motor())
                 Abrir(args);
             Registro.Programa("Pack Windows fechado.");
         }
+    }
+
+    static void CarregarIdioma()
+    {
+        using (var leitor = new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("idioma-en.txt")))
+            Idioma.Carregar(leitor.ReadToEnd());
+        Idioma.Ingles = Ler("idioma.txt") == "en";
+    }
+
+    static void EscolherIdioma(bool ingles)
+    {
+        if (Idioma.Ingles == ingles) return;
+        Idioma.Ingles = ingles;
+        Gravar("idioma.txt", ingles ? "en" : "pt");
+        TextosFixos();
+        AtualizarEfeitos();
+        AjustarBarra(false);
+        Mostrar();
+    }
+
+    // Os textos que vêm prontos no App.xaml. Partem sempre do português, para dar para voltar.
+    static void TextosFixos()
+    {
+        ((TextBlock)janela.FindName("RotuloRecolher")).Text = Idioma.Tr("Recolher menu");
+        foreach (var nome in new[] { "Minimizar", "Fechar" })
+        {
+            var b = (Button)janela.FindName(nome);
+            b.ToolTip = Idioma.Tr(nome);
+            System.Windows.Automation.AutomationProperties.SetName(b, Idioma.Tr(nome));
+        }
+        RotularTelaCheia();
     }
 
     static void Abrir(string[] args)
@@ -102,6 +136,7 @@ static partial class Programa
             if (args[i] == "--escuro") modo = "escuro";
             if (args[i] == "--claro") modo = "claro";
             if (args[i] == "--recolhida") recolhida = true;
+            if (args[i] == "--idioma" && i + 1 < args.Length) Idioma.Ingles = args[i + 1] == "en";
             if (args[i] == "--telacheia") cheia = true;
             if (args[i] == "--efeitos" && i + 1 < args.Length && Array.IndexOf(Escolhas, args[i + 1]) >= 0) efeitos = args[i + 1];
             if (args[i] == "--pagina" && i + 1 < args.Length) foreach (var m in Menu) if (m[0] == args[i + 1]) atual = m[0];
@@ -125,6 +160,7 @@ static partial class Programa
             if (e.Key == Key.F11 || (e.Key == Key.Escape && telaCheia)) { TelaCheia(); e.Handled = true; }
         };
         janela.SizeChanged += (o, e) => Ajustar();
+        TextosFixos();
         AjustarBarra(false);
         AnimarBotoes();
         PrepararJanela();
@@ -133,7 +169,7 @@ static partial class Programa
             if (ocupado == "ponto")
             {
                 e.Cancel = true;
-                MessageBox.Show(janela, "O Windows ainda está criando o ponto. Espere terminar para fechar.", "Pack Windows");
+                MessageBox.Show(janela, Idioma.Tr("O Windows ainda está criando o ponto. Espere terminar para fechar."), "Pack Windows");
             }
             else if (TarefaRodando() && !Confirmar("Tem uma tarefa mexendo no Windows. Fechar agora pode deixar o serviço pela metade. Fechar mesmo assim?")) e.Cancel = true;
             if (!e.Cancel) EncerrarSessoes();
@@ -151,6 +187,7 @@ static partial class Programa
                 ((RotateTransform)g.Children[1]).BeginAnimation(RotateTransform.AngleProperty, Passos(700, -40, 8, 0));
             }
             Iniciar();
+            ProcurarVersao();
         };
 
         Mostrar();
@@ -196,7 +233,7 @@ static partial class Programa
     static bool Confirmar(string texto)
     {
         Registro.Programa("Perguntou: " + texto);
-        var sim = MessageBox.Show(janela, texto, "Pack Windows", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes;
+        var sim = MessageBox.Show(janela, Idioma.Tr(texto), "Pack Windows", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes;
         Registro.Usuario("Respondeu " + (sim ? "Sim" : "Não"));
         return sim;
     }
@@ -217,19 +254,98 @@ static partial class Programa
         {
             relogio.Stop();
             ocupado = null;
-            if (e.Error != null) { aviso = "Algo falhou: " + e.Error.Message; Registro.Erro(nome + ": " + e.Error.Message); }
+            if (e.Error != null) { aviso = "Algo falhou. Tente de novo; se repetir, reinicie o PC. Detalhe técnico (PW-APP): " + e.Error.Message; Registro.Erro(nome + ": " + e.Error.Message); }
             else { Registro.Programa("Terminou: " + nome + " (" + (int)tempo.Elapsed.TotalSeconds + " s)"); depois(e.Result); }
             Mostrar();
         };
         fundo.RunWorkerAsync();
     }
 
+    static Version Atual() { return Assembly.GetExecutingAssembly().GetName().Version; }
+
+    // A chave só entra no programa depois que quem publica roda ferramentas\nova-chave.ps1.
+    static string ChavePublica()
+    {
+        using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream("chave-publica.xml"))
+        {
+            if (s == null) return null;
+            using (var r = new StreamReader(s)) return r.ReadToEnd().Trim();
+        }
+    }
+
+    // Pergunta ao GitHub se saiu versão nova. Sem chave, sem internet ou com erro, segue como está.
+    static void ProcurarVersao()
+    {
+        var chave = ChavePublica();
+        if (chave == null) return;
+        ThreadPool.QueueUserWorkItem(x =>
+        {
+            try
+            {
+                var json = System.Text.Encoding.UTF8.GetString(Atualizacao.Baixar("https://api.github.com/repos/devchell/pack-windows/releases/latest", 1 << 20));
+                var l = Atualizacao.Lancamento(json);
+                if (l == null || !Atualizacao.MaisNova(new Version(l[0]), Atual())) return;
+                janela.Dispatcher.BeginInvoke(new Action(() => QuandoLivre(() =>
+                {
+                    if (Confirmar("Saiu a versão " + l[0] + ". Atualizar agora?")) Atualizar(l, chave);
+                })));
+            }
+            catch (Exception e) { Registro.Erro("Procurar versão nova: " + e.Message); }
+        });
+    }
+
+    // Espera o programa ficar parado, para não perguntar nem reiniciar no meio de uma tarefa.
+    static void QuandoLivre(Action acao)
+    {
+        var espera = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+        espera.Tick += (o, e) =>
+        {
+            if (ocupado != null || TarefaRodando()) return;
+            espera.Stop();
+            acao();
+        };
+        espera.Start();
+    }
+
+    static void Atualizar(string[] l, string chave)
+    {
+        aviso = "";
+        Rodar("atualizar", () =>
+        {
+            try { return (object)new[] { Atualizacao.Baixar(l[1], 50 << 20), Atualizacao.Baixar(l[2], 4096) }; }
+            catch (Exception e) { return e; }
+        }, r =>
+        {
+            var erro = r as Exception;
+            if (erro != null) NaoAtualizou(erro);
+            else QuandoLivre(() =>
+            {
+                var arquivos = (byte[][])r;
+                try
+                {
+                    Atualizacao.Trocar(Assembly.GetExecutingAssembly().Location, arquivos[0], arquivos[1], chave, Atual(),
+                        caminho => { unico.Close(); Atualizacao.Abrir(caminho); });
+                    janela.Close();
+                }
+                catch (Exception e) { NaoAtualizou(e); }
+            });
+        });
+    }
+
+    static void NaoAtualizou(Exception e)
+    {
+        aviso = "Não deu para atualizar. Você continua na versão atual. Baixe a nova em github.com/devchell/pack-windows/releases. Detalhe técnico (PW-APP): " + e.Message;
+        Registro.Erro("Atualizar: " + e.Message);
+        Mostrar();
+    }
+
     static void Legenda(TimeSpan t)
     {
-        if (ocupado == "analise") sub.Text = "Analisando o PC, só leitura. " + t.ToString(@"mm\:ss");
-        else if (ocupado == "ponto") sub.Text = "Criando o ponto de restauração. " + t.ToString(@"mm\:ss");
-        else if (ocupado == "cache") sub.Text = "Abrindo";
-        else sub.Text = dados == null ? "" : "Atualizado em " + Txt(dados, "data").Replace(" ", " às ");
+        if (ocupado == "analise") sub.Text = Idioma.Tr("Analisando o PC, só leitura. " + t.ToString(@"mm\:ss"));
+        else if (ocupado == "ponto") sub.Text = Idioma.Tr("Criando o ponto de restauração. " + t.ToString(@"mm\:ss"));
+        else if (ocupado == "cache") sub.Text = Idioma.Tr("Abrindo");
+        else if (ocupado == "atualizar") sub.Text = Idioma.Tr("Baixando a versão nova. " + t.ToString(@"mm\:ss"));
+        else sub.Text = Idioma.Tr(dados == null ? "" : "Atualizado em " + Txt(dados, "data").Replace(" ", " às "));
     }
 
     static void Ir(string id)
@@ -305,8 +421,7 @@ static partial class Programa
         telaCheia = !telaCheia;
         if (telaCheia) antesDaTelaCheia = new Rect(janela.Left, janela.Top, janela.Width, janela.Height);
         var botao = (Button)janela.FindName("TelaCheia");
-        botao.ToolTip = telaCheia ? "Sair da tela cheia (F11)" : "Tela cheia (F11)";
-        System.Windows.Automation.AutomationProperties.SetName(botao, telaCheia ? "Sair da tela cheia" : "Tela cheia");
+        RotularTelaCheia();
         ((System.Windows.Shapes.Path)janela.FindName("IconeTela")).Data = Geometry.Parse(telaCheia ? "M0,3 H8 V11 H0 Z M3,3 V0 H11 V8 H8" : "M0,0 H11 V11 H0 Z");
         Redimensionar(telaCheia ? AreaUtil() : antesDaTelaCheia);
     }
@@ -373,9 +488,16 @@ static partial class Programa
         seta.Data = Icone(recolhida ? "arrow-left" : "arrow-right", 14, Brushes.White).Data;
 
         var botao = (Button)janela.FindName("Recolher");
-        string nome = recolhida ? "Expandir menu" : "Recolher menu";
+        string nome = Idioma.Tr(recolhida ? "Expandir menu" : "Recolher menu");
         botao.ToolTip = nome;
         System.Windows.Automation.AutomationProperties.SetName(botao, nome);
+    }
+
+    static void RotularTelaCheia()
+    {
+        var botao = (Button)janela.FindName("TelaCheia");
+        botao.ToolTip = Idioma.Tr(telaCheia ? "Sair da tela cheia (F11)" : "Tela cheia (F11)");
+        System.Windows.Automation.AutomationProperties.SetName(botao, Idioma.Tr(telaCheia ? "Sair da tela cheia" : "Tela cheia"));
     }
 
     static void Mostrar()
@@ -401,13 +523,13 @@ static partial class Programa
             string desenho = m[2];
             var icone = Icone(desenho, 16, Cor(ativo ? "#121214" : "#B9BAC0"));
             linha.Children.Add(icone);
-            linha.Children.Add(new TextBlock { Text = m[1], Margin = new Thickness(14, 0, 0, 0), Visibility = recolhida ? Visibility.Collapsed : Visibility.Visible, FontWeight = ativo ? FontWeights.Bold : FontWeights.Medium, Foreground = Cor(ativo ? "#121214" : "#D6D7DB") });
+            linha.Children.Add(new TextBlock { Text = Idioma.Tr(m[1]), Margin = new Thickness(14, 0, 0, 0), Visibility = recolhida ? Visibility.Collapsed : Visibility.Visible, FontWeight = ativo ? FontWeights.Bold : FontWeights.Medium, Foreground = Cor(ativo ? "#121214" : "#D6D7DB") });
             var b = new Button
             {
                 Style = (Style)janela.FindResource("botao"), Content = linha, Tag = id, HorizontalContentAlignment = HorizontalAlignment.Left, Margin = new Thickness(0, 0, 0, 2),
-                Background = ativo ? Cor("#F4F4F1") : Brushes.Transparent, Padding = new Thickness(18, 0, 0, 0), ToolTip = recolhida ? m[1] : null
+                Background = ativo ? Cor("#F4F4F1") : Brushes.Transparent, Padding = new Thickness(18, 0, 0, 0), ToolTip = recolhida ? Idioma.Tr(m[1]) : null
             };
-            System.Windows.Automation.AutomationProperties.SetName(b, m[1]);
+            System.Windows.Automation.AutomationProperties.SetName(b, Idioma.Tr(m[1]));
             b.Click += (o, e) => Ir(id);
             b.MouseEnter += (o, e) => Gesto(icone, desenho);
             nav.Children.Add(b);
@@ -416,8 +538,8 @@ static partial class Programa
 
         DesenharModos();
 
-        foreach (var m in Menu) if (m[0] == atual) titulo.Text = m[1];
-        if (atual == "config") titulo.Text = "Configurações";
+        foreach (var m in Menu) if (m[0] == atual) titulo.Text = Idioma.Tr(m[1]);
+        if (atual == "config") titulo.Text = Idioma.Tr("Configurações");
         Legenda(TimeSpan.Zero);
         pagina.Children.Clear();
         Desenhar(atual);
@@ -529,13 +651,13 @@ static partial class Programa
         {
             var linha = new StackPanel { Orientation = Orientation.Horizontal };
             linha.Children.Add(icone);
-            linha.Children.Add(new TextBlock { Text = Modos[pos][1], Foreground = Cor("#B9BAC0"), FontSize = 12, FontWeight = FontWeights.Normal, Margin = new Thickness(14, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center });
+            linha.Children.Add(new TextBlock { Text = Idioma.Tr(Modos[pos][1]), Foreground = Cor("#B9BAC0"), FontSize = 12, FontWeight = FontWeights.Normal, Margin = new Thickness(14, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center });
             troca.Content = linha;
             troca.Padding = new Thickness(20, 0, 0, 0);
             troca.HorizontalContentAlignment = HorizontalAlignment.Left;
         }
         else troca.Content = icone;
-        string dica = "Tema: " + Modos[pos][1] + ". Clique para usar " + seguinte[1];
+        string dica = Idioma.Tr("Tema: " + Modos[pos][1] + ". Clique para usar " + seguinte[1]);
         troca.ToolTip = dica;
         System.Windows.Automation.AutomationProperties.SetName(troca, dica);
         troca.Click += (o, e) => { EscolherModo(seguinte[0]); Focar(temas, "modo"); if (recolhida) Girar((Button)temas.Children[0]); };
@@ -543,18 +665,18 @@ static partial class Programa
 
         bool aqui = atual == "config";
         var engrenagem = Icone("gear", recolhida ? 18 : 14, Cor(aqui ? "#121214" : "#B9BAC0"));
-        var ajustes = new Button { Style = (Style)janela.FindResource("botao"), Background = aqui ? Cor("#F4F4F1") : Brushes.Transparent, Padding = new Thickness(0), Tag = "config", ToolTip = "Configurações" };
+        var ajustes = new Button { Style = (Style)janela.FindResource("botao"), Background = aqui ? Cor("#F4F4F1") : Brushes.Transparent, Padding = new Thickness(0), Tag = "config", ToolTip = Idioma.Tr("Configurações") };
         if (!recolhida)
         {
             var linha = new StackPanel { Orientation = Orientation.Horizontal };
             linha.Children.Add(engrenagem);
-            linha.Children.Add(new TextBlock { Text = "Configurações", Foreground = Cor(aqui ? "#121214" : "#B9BAC0"), FontSize = 12, FontWeight = aqui ? FontWeights.Bold : FontWeights.Normal, Margin = new Thickness(14, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center });
+            linha.Children.Add(new TextBlock { Text = Idioma.Tr("Configurações"), Foreground = Cor(aqui ? "#121214" : "#B9BAC0"), FontSize = 12, FontWeight = aqui ? FontWeights.Bold : FontWeights.Normal, Margin = new Thickness(14, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center });
             ajustes.Content = linha;
             ajustes.Padding = new Thickness(20, 0, 0, 0);
             ajustes.HorizontalContentAlignment = HorizontalAlignment.Left;
         }
         else ajustes.Content = engrenagem;
-        System.Windows.Automation.AutomationProperties.SetName(ajustes, "Configurações");
+        System.Windows.Automation.AutomationProperties.SetName(ajustes, Idioma.Tr("Configurações"));
         ajustes.Click += (o, e) => Ir("config");
         temas.Children.Add(ajustes);
     }

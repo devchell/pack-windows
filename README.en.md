@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/version-1.1.2-2b2b2b?style=flat-square" alt="Version 1.1.2">
+  <img src="https://img.shields.io/badge/version-1.2.0-2b2b2b?style=flat-square" alt="Version 1.2.0">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0%20%2B%20Commons%20Clause-2e7d32?style=flat-square" alt="Apache 2.0 license with Commons Clause"></a>
 </p>
 
@@ -20,7 +20,7 @@
 > The author does not answer for files from other places.
 > Free to use. The [license](LICENSE) does not allow selling the program.
 
-**The program interface is in Portuguese only.** This document shows each Portuguese label in bold, followed by its meaning in English.
+**The program starts in Portuguese.** To switch, open **Configurações** (Settings) and pick **English** under **Idioma** (Language). This document shows each Portuguese label in bold, followed by its meaning in English.
 
 ## Contents
 
@@ -41,6 +41,7 @@
   - [FPS](#fps)
   - [Debloat](#debloat)
   - [Settings](#settings-configurações)
+- [Errors and fixes](docs/FAQ.en.md)
 - [Files the program creates](#files-the-program-creates)
 - [Privacy and network use](#privacy-and-network-use)
 - [How the code is organized](#how-the-code-is-organized)
@@ -104,6 +105,10 @@ The file has no digital signature. So Windows shows two warnings.
 - **User Account Control** says the publisher is unknown. Click **Yes** to open.
 
 The program asks for administrator rights because repairs and resets change Windows.
+
+From version 1.2.0 on, the program tells you when a new version is out. It asks before downloading.
+
+Did you get an error? See [Errors and fixes](docs/FAQ.en.md).
 
 ## Before you use it
 
@@ -570,6 +575,7 @@ Code: [src/scripts/Debloat/principal.ps1](src/scripts/Debloat/principal.ps1)
 | **Tema** (Theme) | Light, dark or same as Windows |
 | **Efeitos** (Effects) | Automatic, full, light or off |
 | **Janela** (Window) | Full screen and menu open or collapsed |
+| **Idioma** (Language) | Portuguese or English. The change is immediate |
 | **Relatórios e registros** (Reports and logs) | Export a package, choose the folder, open logs and reports |
 | **Pendências ignoradas** (Ignored items) | Show again |
 | **Sobre** (About) | Program version, Windows version and official address |
@@ -587,6 +593,7 @@ Code: [src/app/Config.cs](src/app/Config.cs)
 | `C:\ProgramData\PackWindows\relatorios` | Reports and network copies (`rede-antes-*`) |
 | `C:\ProgramData\PackWindows\pack.log` | Usage log of the last 30 days |
 | `C:\ProgramData\PackWindows\diario.jsonl` | Previous value of each change, used to undo |
+| `PackWindows.exe.old`, next to the program | Previous version after an update. The program deletes it the next time it opens |
 | `C:\ProgramData\PackWindows\reparo.json` | Step of a repair that did not finish |
 | `Documents\PackWindows` | `.zip` packages that you export |
 
@@ -605,13 +612,18 @@ The program does not install a service, does not create a scheduled task and doe
 ## Privacy and network use
 
 The program has no telemetry. It has no account, sign-up or ads.
-It does not look for updates by itself.
-It does not download code from the internet.
+When it opens, it asks GitHub whether a new version is out.
+It downloads the new version only if you accept.
+Before replacing the file, it checks the author's signature. Without the right signature, nothing changes.
 
-**The network is used only when you choose one of these actions:**
+The request carries no data from your PC. As with any access, GitHub sees your internet address (IP).
+
+**The network is used only in these cases:**
 
 | Action | Where it goes |
 | --- | --- |
+| Opening the program | `api.github.com`, to check for a new version |
+| Accepting the update | `github.com`, to download the program and the signature |
 | Network, options 1 and 3 | Tests to your router, `1.1.1.1` and `8.8.8.8` |
 | Network, option 2 | Queries to your DNS and to `1.1.1.1`, `8.8.8.8` and `9.9.9.9` |
 | Security, Defender scans and update | Microsoft servers |
@@ -652,6 +664,8 @@ Run the tests:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File testes/testar.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File testes/testar-atualizador.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File testes/testar-idioma.ps1
 ```
 
 The build uses the `csc.exe` of the .NET Framework that comes with Windows.

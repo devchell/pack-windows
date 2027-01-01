@@ -397,7 +397,7 @@ function Invoke-PrincipalPW([string]$Pasta, [string]$Sid) {
   Initialize-TelaPW @('Conferir o Windows', 'Escolher', 'Executar')
   Show-TopoPW 1
   if (-not (Test-AdminPW)) {
-    Show-FalhaPW 'Falta a permissão de administrador.' 'Sem ela o script não limpa as pastas do Windows.' 'Abra pelo arquivo .bat e aceite o aviso do Windows.'
+    Show-FalhaPW 'Falta a permissão de administrador.' 'Sem ela o script não limpa as pastas do Windows.' (Get-ComoAbrirPW)
     Wait-EnterPW 'Enter para fechar'; return
   }
   $s = Get-SistemaPW

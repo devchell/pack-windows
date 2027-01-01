@@ -10,3 +10,4 @@ docs/design/gen.py
 docs/design/logo/opcoes.png
 docs/design/png/
 docs/design/telas.json
+*.pfx

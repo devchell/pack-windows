@@ -11,6 +11,67 @@ function Hide-NomePW([string]$Texto) {
   $Texto
 }
 
+# Tira do texto o que identifica a pessoa ou o PC, para ele poder ser copiado e enviado.
+function Hide-DadosPW([string]$Texto) {
+  if ($env:COMPUTERNAME) { $Texto = $Texto -replace "(?<![\w-])$([regex]::Escape($env:COMPUTERNAME))(?![\w-])", '(este PC)' }
+  $Texto = Hide-NomePW $Texto
+  $Texto = $Texto -replace 'S-1-5-21(-\d+){1,4}', '(SID)'
+  $Texto = $Texto -replace '\b([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}\b', '(MAC)'
+  $Texto = $Texto -replace '\b((25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(25[0-5]|2[0-4]\d|1?\d?\d)\b', '(IP)'
+  $Texto -replace '\b([0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}\b|\b([0-9A-Fa-f]{1,4}:){1,6}:([0-9A-Fa-f]{1,4}(:[0-9A-Fa-f]{1,4})*)?(%\w+)?', '(IP)'
+}
+
+# Código, o que procurar no erro, explicação simples e o que fazer. Vale a primeira linha que combina.
+$script:ErrosPW = @(
+  @('PW-MODULO', 'CouldNotAutoloadMatchingModule|could not be loaded|não foi possível carregar o módulo',
+    'O Windows não conseguiu carregar uma peça interna que este passo usa (um módulo do PowerShell).',
+    'Reinicie o PC e rode de novo.'),
+  @('PW-INTERNET', '0x800F0954|0x800F081F|0x800F0907|0x80072EE7|0x80072EFD|0x80072EE2|WebException|SocketException|HttpRequestException',
+    'O Windows tentou baixar um arquivo e não conseguiu.',
+    'Confira a internet e rode de novo. Rede de empresa ou de escola pode bloquear esse download.'),
+  @('PW-ESPACO', '0x80070070|0x80070027|not enough space|espaço insuficiente',
+    'O disco ficou sem espaço para terminar.',
+    'Libere espaço no disco do Windows e rode de novo.'),
+  @('PW-EM-USO', '0x80070020|0x80070021|being used by another process|sendo usado por outro processo',
+    'Outro programa estava usando o arquivo naquele momento.',
+    'Feche os outros programas e rode de novo. Se não resolver, reinicie o PC.'),
+  @('PW-ACESSO', 'UnauthorizedAccessException|SecurityException|0x80070005|0x80041003|PermissionDenied|Access is denied|Acesso negado',
+    'O Windows não deixou o programa mexer nesse item.',
+    'Abra o Pack Windows de novo e aceite o aviso de administrador. Um antivírus também pode estar bloqueando.'),
+  @('PW-WMI', 'CimException|ManagementException|0x800410',
+    'O serviço do Windows que informa os dados do PC não respondeu.',
+    'Reinicie o PC e rode de novo.'),
+  @('PW-SERVICO', 'ServiceCommandException|CouldNotStopService|CouldNotStartService',
+    'Um serviço do Windows não aceitou ser parado ou alterado.',
+    'Reinicie o PC e rode de novo. Se continuar, o Windows ou o antivírus protege esse serviço.'),
+  @('PW-FERRAMENTA', 'CommandNotFoundException',
+    'Falta neste Windows uma ferramenta que este passo usa.',
+    'Rode o Windows Update e reinicie. Windows "lite" ou modificado costuma apagar essas ferramentas.')
+)
+$script:ErroGeralPW = @('PW-GERAL', '',
+  'Esta parte não terminou. O detalhe técnico abaixo é a resposta do Windows.',
+  'Reinicie o PC e rode de novo. Se repetir, use Copiar erro e envie em github.com/devchell/pack-windows/issues.')
+
+function Get-ExplicacaoPW($Erro) {
+  $marcas = @("$($Erro.FullyQualifiedErrorId)", "$($Erro.CategoryInfo.Category)")
+  for ($e = $Erro.Exception; $e; $e = $e.InnerException) {
+    $marcas += $e.GetType().Name, ('0x{0:X8}' -f $e.HResult), "$($e.Message)", "$($e.ErrorRecord.FullyQualifiedErrorId)"
+  }
+  $tudo = $marcas -join ' | '
+  $r = $ErrosPW | Where-Object { $tudo -match $_[1] } | Select-Object -First 1
+  if (-not $r) { $r = $ErroGeralPW }
+  $msg = "$($Erro.Exception.Message)"
+  $id = "$($Erro.FullyQualifiedErrorId)"
+  # Num "throw" de texto o identificador é a própria frase.
+  if ($id -eq $msg -or $id.Length -gt 120) { $id = $Erro.Exception.GetType().Name }
+  [pscustomobject]@{ Codigo = $r[0]; Explica = $r[2]; Fazer = $r[3]; Tecnico = Hide-DadosPW "$($msg -replace '\s+', ' ') [$id]" }
+}
+
+function New-ErroPW([string]$Codigo, [string]$Titulo, $Erro) {
+  $x = Get-ExplicacaoPW $Erro
+  New-ItemPW 2 $Codigo $Titulo $x.Fazer @($x.Explica, "Detalhe técnico ($($x.Codigo)): $($x.Tecnico)")
+}
+
 function New-ItemPW([int]$Nivel, [string]$Codigo, [string]$Titulo, [string]$Fazer = '', [string[]]$Detalhes = @()) {
   $d = @($Detalhes | Where-Object { $_ } | ForEach-Object { Hide-NomePW $_ })
   New-AchadoPW $Nivel $Codigo (Hide-NomePW $Titulo) $Fazer $d
@@ -26,6 +87,8 @@ function Show-EsperaPW([string]$Texto, [Diagnostics.Stopwatch]$Relogio, [int]$Pc
 
 # No programa, a ponte troca por 'Clique em Parar'.
 function Get-ComoPararPW { 'Aperte F' }
+# No programa não existe .bat: a ponte troca também.
+function Get-ComoAbrirPW { 'Abra pelo arquivo .bat e aceite o aviso do Windows.' }
 
 function Test-TeclaPararPW {
   if ([Console]::IsInputRedirected) { return $false }
@@ -133,7 +196,7 @@ function Invoke-DesfazerPW([string]$Sid) {
   foreach ($n in $e) {
     $nome = Get-TituloAcaoPW $ab[$n - 1]
     try { Undo-AcaoPW $ab[$n - 1] $Sid; Write-PW "  Desfeito: $nome" 'Bom' }
-    catch { Write-PW "  Não foi desfeito: $nome" 'Ruim'; Write-ParagrafoPW $_.Exception.Message 'Texto' 4; Write-LogPW $_.Exception.Message }
+    catch { Write-LogPW $_.Exception.Message; Show-AchadosPW (New-ErroPW 'nao-desfeito' "Não foi desfeito: $nome" $_) }
   }
   Wait-EnterPW
 }
@@ -161,7 +224,7 @@ function Invoke-GrupoPW([string]$Grupo, [string]$Sid, [string[]]$Alvos = @('')) 
       New-ItemPW 0 'feito' "Feito e conferido: $($f.Titulo)" 'Para voltar atrás, use a opção Desfazer do menu.'
       Write-LogPW "Feito: $($f.Id)"
     } catch {
-      New-ItemPW 2 'nao-mudou' "Não mudei: $($f.Titulo)" 'Leia o motivo abaixo.' @("Por quê: $($_.Exception.Message)")
+      New-ErroPW 'nao-mudou' "Não mudei: $($f.Titulo)" $_
       Write-LogPW "Falhou: $($f.Id). $($_.Exception.Message)"
     }
     $n++
@@ -215,7 +278,7 @@ function Invoke-FilaPW($Fila, [string]$Sid) {
       try { $achados += @(Invoke-OpcaoPW $i $Sid | Where-Object { $_ }) }
       catch {
         Write-LogPW "Erro na opção $($i.Id): $($_.Exception.Message)"
-        $achados += New-ItemPW 2 "erro-$($i.Id)" "Não terminou: $($i.Titulo)" 'Mande esta tela em github.com/devchell/pack-windows/issues.' @("Por quê: $($_.Exception.Message)")
+        $achados += New-ErroPW "erro-$($i.Id)" "Não terminou: $($i.Titulo)" $_
       }
       $feitos++
     }
@@ -230,7 +293,7 @@ function Invoke-MenuPW([string]$Pasta, [string]$Sid, [bool]$SemAdmin = $false, [
   Initialize-TelaPW @('Conferir o Windows', 'Escolher', 'Executar')
   Show-TopoPW 1
   if (-not $SemAdmin -and -not (Test-AdminPW)) {
-    Show-FalhaPW 'Falta a permissão de administrador.' 'Este script precisa dela para mudar o Windows.' 'Abra pelo arquivo .bat e aceite o aviso do Windows.'
+    Show-FalhaPW 'Falta a permissão de administrador.' 'Este script precisa dela para mudar o Windows.' (Get-ComoAbrirPW)
     Wait-EnterPW 'Enter para fechar'; return
   }
   $s = Get-SistemaPW
@@ -245,7 +308,7 @@ function Invoke-MenuPW([string]$Pasta, [string]$Sid, [bool]$SemAdmin = $false, [
       [void][IO.Directory]::CreateDirectory($PW.PastaRelatorios)
       Initialize-ContaPW (Get-SidPW)
     } else {
-      if ($Sid -notmatch '^S-1-(5-21|12-1)-[\d-]+$') { throw 'Não consegui saber qual conta do Windows está em uso. Abra pelo arquivo .bat.' }
+      if ($Sid -notmatch '^S-1-(5-21|12-1)-[\d-]+$') { throw "Não consegui saber qual conta do Windows está em uso. $(Get-ComoAbrirPW)" }
       Initialize-PastaSeguraPW
       $PW.Log = Join-Path $PW.PastaSegura 'pack.log'
       $PW.PastaRelatorios = Join-Path $PW.PastaSegura 'relatorios'
@@ -293,7 +356,7 @@ function Invoke-MenuPW([string]$Pasta, [string]$Sid, [bool]$SemAdmin = $false, [
         $prox = Show-ResultadoPW $achados $atual
         if ($prox) { $i = $script:Itens | Where-Object { $_.Id -eq $prox } | Select-Object -First 1 }
       }
-    } catch { Write-LogPW "Erro na opção $($atual.Id): $($_.Exception.Message)"; Show-FalhaPW 'Algo deu errado nesta opção.' $_.Exception.Message 'Mande esta tela em github.com/devchell/pack-windows/issues.'; Wait-EnterPW }
+    } catch { Write-LogPW "Erro na opção $($atual.Id): $($_.Exception.Message)"; Show-AchadosPW (New-ErroPW 'erro-geral' 'Algo deu errado nesta opção.' $_); Wait-EnterPW }
     }
   }
 }

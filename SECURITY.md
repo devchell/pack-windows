@@ -8,7 +8,7 @@
 
 | Versão | Recebe correção |
 | --- | --- |
-| 1.1.x | Sim |
+| 1.2.x | Sim |
 
 ### Como relatar uma falha
 
@@ -43,13 +43,15 @@ Get-FileHash .\PackWindows.exe -Algorithm SHA256
 3. Compare com o SHA256 da página da versão.
 4. Se forem diferentes, apague o arquivo.
 
+Da versão 1.2.0 em diante, o programa pode atualizar a si mesmo. Ele só instala um arquivo com a assinatura do autor.
+
 ## English
 
 ### Supported version
 
 | Version | Gets fixes |
 | --- | --- |
-| 1.1.x | Yes |
+| 1.2.x | Yes |
 
 ### How to report a flaw
 
@@ -83,3 +85,5 @@ Get-FileHash .\PackWindows.exe -Algorithm SHA256
 
 3. Compare it with the SHA256 on the release page.
 4. If they are different, delete the file.
+
+From version 1.2.0 on, the program can update itself. It only installs a file that carries the author's signature.

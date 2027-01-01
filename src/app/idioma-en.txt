@@ -1,0 +1,2352 @@
+﻿# DicionÃ¡rio do idioma inglÃªs: portuguÃªs TAB inglÃªs. "=" quer dizer igual nos dois.
+({0} processos)	({0} processes)
+(aplicativo da Loja)	(Store app)
+(desligado: outra conta)	(off: another account)
+(este PC)	(this PC)
+(já desfeita)	(already undone)
+(recomendado, até 1 minuto)	(recommended, up to 1 minute)
+(sem janela)	(no window)
+(sistema, driver ou proteção: melhor deixar ligado)	(system, driver or protection: better left on)
+(usuário)	(user)
+, {0} de {1} sem resposta	, {0} of {1} with no reply
+, o roteador sumiu junto	, the router dropped too
+, selecionado	, selected
+. Atualizar agora?	. Update now?
+. Clique para usar	. Click to use
+. O único download oficial é github.com/devchell/pack-windows. Ao abrir, o programa pergunta ao GitHub se saiu versão nova e só baixa se você aceitar. Uso gratuito. A licença (Apache 2.0 com Commons Clause) não permite vender. Sem garantia.	. The only official download is github.com/devchell/pack-windows. When it opens, the program asks GitHub whether there is a new version and only downloads it if you accept. Free to use. The license (Apache 2.0 with Commons Clause) does not allow selling it. No warranty.
+. Windows build	=
+: Executar respondeu "	: Run answered "
+: falta reiniciar o PC.	: the PC still needs a restart.
+: pediu para parar	: asked to stop
+: perguntou:	: asked:
+: respondeu "	: answered "
+: sem sinal do Windows há	: no sign from Windows for
+: tarefa encerrada	: task closed
+\[SR\] (Repair(ing|ed)( corrupted)? file|Cannot|Could not|Unable)	=
+\[SR\] Verify complete	=
+Abrindo...	Opening...
+Etapa {0} de {1}: {2}	Step {0} of {1}: {2}
+Parando...	Stopping...
+Placa-mãe	Motherboard
+Tema: {0}. Clique para usar {1}	Theme: {0}. Click to use {1}
+Trabalhando...	Working...
+{0} (código {1})	=
+{0} (evento {1}): {2}	=
+{0} (PID {1})	=
+{0} (PID {1}) em {2}, porta {3}	=
+{0} (PID {1}). {2}	=
+{0} {1} (build {2}.{3})	=
+{0} {1} de {2}. {3}	{0} {1} of {2}. {3}
+{0} {1} terminou com código {2}	{0} {1} ended with code {2}
+{0} a internet agora.	{0} the internet now.
+{0} agora?	{0} now?
+{0} Causa: {1}	{0} Cause: {1}
+{0} Causa: netsh saiu com código {1}. {2}	{0} Cause: netsh exited with code {1}. {2}
+{0} Código: {1}.	{0} Code: {1}.
+{0} com problema de driver.	{0} with a driver problem.
+{0} de {1}	{0} of {1}
+{0} de {1} entradas têm assinatura válida ou são do Windows	{0} of {1} entries have a valid signature or belong to Windows
+{0} de {1} GB	{0} of {1} GB
+{0} de {1}: {2}	{0} of {1}: {2}
+{0} do sistema, de driver ou de proteção: melhor deixar ligado	{0} belonging to the system, a driver or protection: better left on
+{0} do Windows em {1} dias.	{0} from Windows in {1} days.
+{0} em {1} dias.	{0} in {1} days.
+{0} em média	{0} on average
+{0} está usando {1}% do processador	{0} is using {1}% of the processor
+{0} fechou ou travou {1} em {2} dias.	{0} closed or froze {1} in {2} days.
+{0} Forçar uma correção num disco falhando pode piorar a perda de arquivos.	{0} Forcing a repair on a failing disk can make file loss worse.
+{0} GB	=
+{0} itens na fila. Eles rodam um de cada vez, nesta ordem.	{0} items in the queue. They run one at a time, in this order.
+{0} junto com o Windows	{0} with Windows
+{0} KB	=
+{0} MB	=
+{0} mesmo assim?	{0} anyway?
+{0} ms	=
+{0} não fechou. Ele pode estar perguntando se você quer salvar algo: olhe a janela dele antes de responder.	{0} did not close. It may be asking whether you want to save something: look at its window before answering.
+{0} não tem janela para fechar do jeito normal.	{0} has no window to close the normal way.
+{0} O roteador continuou respondendo.	{0} The router kept answering.
+{0} O roteador sumiu junto.	{0} The router dropped too.
+{0} Os arquivos com defeito continuam como estavam.	{0} The damaged files stay as they were.
+{0} para olhar com calma. Nada grave nestes testes.	{0} worth a calm look. Nothing serious in these tests.
+{0} para olhar com calma. Suspeito não quer dizer vírus: leia o motivo antes de mexer.	{0} worth a calm look. Suspicious does not mean virus: read the reason before touching it.
+{0} para parar antes e ver o que já foi visto.	{0} to stop early and see what was already checked.
+{0} para parar antes.	{0} to stop early.
+{0} para parar antes. O que o Defender já tiver tratado continua tratado.	{0} to stop early. Whatever Defender already handled stays handled.
+{0} para terminar antes, ou feche o programa.{1}	{0} to finish early, or close the program.{1}
+{0} parou quando o Gerenciador de Tarefas abriu	{0} stopped when Task Manager opened
+{0} pelo Defender	{0} by Defender
+{0} Por isso parei aqui, sem mudar mais nada.	{0} That is why I stopped here, without changing anything else.
+{0} por sua escolha	{0} by your choice
+{0} porque mudou alguma coisa depois da busca.	{0} because something changed after the search.
+{0} porque o endereço real era outro. Isso não é normal: mande esta tela em github.com/devchell/pack-windows/issues.	{0} because the real address was different. That is not normal: send this screen to github.com/devchell/pack-windows/issues.
+{0} porque um programa está usando ou o Windows não deixou.	{0} because a program is using it or Windows did not allow it.
+{0} programas abrem junto com o Windows	{0} programs start with Windows
+{0} sair	{0} exit
+{0} usa termos de mineração	{0} uses mining terms
+{0} Use a verificação do antivírus que está ativo.	{0} Use the scan from the antivirus that is active.
+{0} usou muito o PC o tempo todo	{0} used the PC heavily the whole time
+{0}, do mais novo ao mais antigo. Página {1} de {2}.	{0}, newest to oldest. Page {1} of {2}.
+{0}. Ameaças novas: {1}. Parada: {2}. {3}	{0}. New threats: {1}. Stopped: {2}. {3}
+{0}. Comece pelo primeiro da lista.	{0}. Start with the first one on the list.
+{0}: {1} apagados, {2} bytes, {3} em uso, {4} mudaram, {5} em outro lugar, {6} pastas.	{0}: {1} deleted, {2} bytes, {3} in use, {4} changed, {5} somewhere else, {6} folders.
+{0}: {1} com {2}	{0}: {1} with {2}
+{0}: {1} s até a área de trabalho e mais {2} s até tudo assentar	{0}: {1} s until the desktop and {2} s more until everything settles
+{0}: a placa não consegue enviar e receber ao mesmo tempo.	{0}: the adapter cannot send and receive at the same time.
+{0}: já desligado	{0}: already off
+{0}: ligado	{0}: on
+{0}: média {1} ms, variação {2} ms, pior {3} ms, perda {4}% ({5} de {6})	{0}: average {1} ms, variation {2} ms, worst {3} ms, loss {4}% ({5} of {6})
+{0}: muitos pacotes chegaram com erro.	{0}: many packets arrived with errors.
+{0}: nada de errado.	{0}: nothing wrong.
+{0}: não respondeu	{0}: no reply
+{0}: o cabo está ligado a {1} Mbps.	{0}: the cable is linked at {1} Mbps.
+{0}: o driver tem mais de seis anos.	{0}: the driver is more than six years old.
+{0}: uns {1} s{2}	{0}: about {1} s{2}
+{0}{1}: {2}% do processador, {3}	{0}{1}: {2}% of the processor, {3}
+{0}A conexão está perdendo pacotes no caminho até a internet.	{0}The connection is losing packets on the way to the internet.
+{0}A resposta da internet está lenta.	{0}The internet is slow to respond.
+{0}acima do limite do script	{0}above the script limit
+{0}não olhei (outra conta)	{0}not checked (another account)
+{0}O tempo de resposta está oscilando muito.	{0}The response time is swinging a lot.
+0 KB	0 KB
+1 coisa pede atenção	1 thing needs attention
+A alteração falhou e a volta automática também. Confira no Windows. Detalhe: {0}	The change failed and so did the automatic rollback. Check it in Windows. Detail: {0}
+A alteração falhou e já voltei ao valor anterior. Detalhe: {0}	The change failed and I already restored the previous value. Detail: {0}
+A análise só lê. Ela não altera nada no computador.	The analysis only reads. It changes nothing on the computer.
+A análise só lê. Quando der para arrumar, o resultado mostra o caminho e pergunta antes.	The analysis only reads. When something can be fixed, the result shows how and asks first.
+A assinatura da versão nova não confere.	The new version's signature does not match.
+A busca não rodou	The search did not run
+A busca responde mais rápido e para de abrir o Bing.	Search answers faster and stops opening Bing.
+A chave certa é a que tem o ID começando com {0}.	The right key is the one whose ID starts with {0}.
+A conexão respondeu bem durante este teste.	The connection responded well during this test.
+A correção já está marcada. Falta só reiniciar o PC.	The repair is already scheduled. All that is left is restarting the PC.
+A correção não tem volta. Copie antes o que você não pode perder.	The repair cannot be undone. Copy what you cannot lose first.
+a economia de bateria está ligada	battery saver is on
+A ferramenta da Microsoft encontrou e tratou uma ameaça	Microsoft's tool found and handled a threat
+A ferramenta da Microsoft encontrou uma ameaça	Microsoft's tool found a threat
+A ferramenta da Microsoft não encontrou nada	Microsoft's tool found nothing
+A ferramenta da Microsoft não terminou (código {0})	Microsoft's tool did not finish (code {0})
+A Game Bar (Win+G) continua funcionando, inclusive para gravar quando você mandar.	Game Bar (Win+G) keeps working, including recording when you ask for it.
+A gravação em segundo plano está desligada	Background recording is off
+A internet cai por alguns segundos.	The internet drops for a few seconds.
+A internet cai por alguns segundos. Precisa reiniciar o PC no final.	The internet drops for a few seconds. You need to restart the PC at the end.
+A internet cai por um instante.	The internet drops for a moment.
+A internet caiu {0} durante o teste.	The internet dropped {0} during the test.
+A internet está passando por uma VPN ou placa virtual.	The internet is going through a VPN or virtual adapter.
+A lista de vírus já era a mais nova	The virus list was already the latest
+A lista seria a dela, não a sua. Entre com uma conta de administrador e abra o pack de novo.	The list would be that account's, not yours. Sign in with an administrator account and open the pack again.
+A lista só aparece com o programa aberto como administrador.	The list only shows with the program opened as administrator.
+A maior parte foi {0}, que não tem assinatura digital. Se você não reconhece esse programa, use "Busca agressiva sem apagar" e peça ajuda em github.com/devchell/pack-windows/issues antes de apagar.	Most of it was {0}, which has no digital signature. If you do not recognize this program, use "Aggressive search without deleting" and ask for help at github.com/devchell/pack-windows/issues before deleting.
+A maior parte foi {0}. {1} Não tem cara de minerador. Para deixar o PC mais leve, feche esse programa quando não estiver usando.	Most of it was {0}. {1} It does not look like a miner. To make the PC lighter, close this program when you are not using it.
+A medição foi curta demais para dizer algo.	The measurement was too short to say anything.
+A medição parou cedo demais para dizer alguma coisa	The measurement stopped too early to say anything
+A memória da placa de vídeo ficou cheia.	The graphics card memory filled up.
+A memória está {0}% cheia	Memory is {0}% full
+A memória está {0}% cheia agora	Memory is {0}% full right now
+A memória está {0}% ocupada	Memory is {0}% used
+A memória está em {0} MT/s, e o pente aceita {1}	Memory is running at {0} MT/s, and the module supports {1}
+A memória total do Windows ficou quase no limite.	Total Windows memory came close to the limit.
+A pasta {0} já existia com permissões que eu não reconheço. Parei antes de mudar qualquer coisa. Peça ajuda em github.com/devchell/pack-windows/issues e mostre esta mensagem.	The folder {0} already existed with permissions I do not recognize. I stopped before changing anything. Ask for help at github.com/devchell/pack-windows/issues and show this message.
+A permissão de administrador veio de outra conta	The administrator permission came from another account
+A permissão de administrador veio de outra conta do Windows. Para não mexer na pasta errada, esta opção fica desligada. Entre na conta de administrador e abra o script por lá.	The administrator permission came from another Windows account. To avoid touching the wrong folder, this option stays off. Sign in to the administrator account and open the script from there.
+A placa {0} da cópia não existe mais	The adapter {0} from the copy no longer exists
+A placa aceita 1000 Mbps. Troque o cabo por um Cat5e ou melhor e teste outra porta do roteador.	The adapter supports 1000 Mbps. Swap the cable for Cat5e or better and try another router port.
+A placa de vídeo está com driver próprio	The graphics card has its own driver
+A placa de vídeo foi freada por falta de energia.	The graphics card was throttled for lack of power.
+a placa de vídeo não acelera a janela	the graphics card does not accelerate the window
+A placa de vídeo não mostrou nenhum uso	The graphics card showed no usage at all
+A placa de vídeo reduziu a velocidade por calor ou proteção.	The graphics card slowed down because of heat or protection.
+A placa pode ser de 100 Mbps de fábrica.	The adapter may be 100 Mbps from the factory.
+A placa-mãe limitou a velocidade do processador nos últimos 30 dias.	The motherboard limited processor speed in the last 30 days.
+A Proteção do Sistema está desligada no disco {0}	System Protection is off on drive {0}
+A Proteção do Sistema está desligada no disco {0}.	System Protection is off on drive {0}.
+A proteção em tempo real continua ligada e pode agir por conta própria.	Real-time protection stays on and may act on its own.
+A rápida costuma levar minutos. A completa pode levar horas e deixar o PC lento.	The quick one usually takes minutes. The full one can take hours and slow the PC down.
+A rede de casa está boa.	Your home network is fine.
+A Restauração do Sistema está bloqueada por uma regra deste PC.	System Restore is blocked by a rule on this PC.
+A sua internet passa por um proxy	Your internet goes through a proxy
+A sua rede bloqueia ping para fora. Medi pelo tempo de abrir uma conexão comum.	Your network blocks outgoing ping. I measured by the time it takes to open a normal connection.
+A tela de restauração é a do próprio Windows. Ela mostra o que muda antes de você confirmar. Seus documentos ficam, mas programas instalados depois do ponto saem.	The restore screen is Windows' own. It shows what changes before you confirm. Your documents stay, but programs installed after the point are removed.
+A verificação {0} do Defender não encontrou nada	The Defender {0} scan found nothing
+A verificação leva uns 15 minutos numa tela azul e o Windows volta sozinho. Não desligue o PC. No notebook, ligue o carregador.	The check takes about 15 minutes on a blue screen and Windows comes back on its own. Do not turn off the PC. On a laptop, plug in the charger.
+A verificação pedida em {0} rodou com o Windows desligado	The scan requested at {0} ran with Windows off
+A verificação rápida leva alguns minutos.	The quick scan takes a few minutes.
+A verificação usou a lista de vírus antiga	The scan used the old virus list
+aberta	open
+aberto	open
+Aberto. Continue na outra janela.	Opened. Continue in the other window.
+Abertos agora, do que mais usa memória ao que menos usa:	Open right now, from the most memory to the least:
+Abra a pasta e veja o que está ocupando espaço. Na dúvida, mande esta tela em github.com/devchell/pack-windows/issues.	Open the folder and see what is taking up space. If unsure, send this screen to github.com/devchell/pack-windows/issues.
+Abra como administrador para ver.	Open as administrator to see it.
+Abra Configurações, Sistema, Tela, Tela avançada e escolha a taxa maior. É de graça e dá para ver na hora.	Open Settings, System, Display, Advanced display and pick the higher rate. It is free and you can see it right away.
+Abra Configurações, Windows Update e tente de novo. Uma falha isolada costuma se resolver sozinha.	Open Settings, Windows Update and try again. A single failure usually fixes itself.
+Abra o arquivo e digite os valores nas propriedades da placa.	Open the file and type the values into the adapter properties.
+Abra o Gerenciador de Tarefas (Ctrl+Shift+Esc), aba Aplicativos de inicialização.	Open Task Manager (Ctrl+Shift+Esc), Startup apps tab.
+Abra o menu Iniciar, procure "Criar ponto de restauração" e ligue por lá.	Open the Start menu, search for "Create a restore point" and turn it on there.
+Abra o Pack Windows de novo e aceite o aviso de administrador. Um antivírus também pode estar bloqueando.	Open Pack Windows again and accept the administrator prompt. An antivirus may also be blocking it.
+Abra o programa como administrador para criar o ponto.	Open the program as administrator to create the point.
+Abra pelo arquivo .bat e aceite o aviso do Windows.	Open it through the .bat file and accept the Windows prompt.
+Abra Segurança do Windows e escolha o que fazer. Se continuar, use	Open Windows Security and choose what to do. If it continues, use
+Abra Segurança do Windows e escolha o que fazer. Se ela voltar, use	Open Windows Security and choose what to do. If it comes back, use
+Abra Segurança do Windows e ligue a proteção.	Open Windows Security and turn protection on.
+Abra Segurança do Windows e siga os avisos amarelos.	Open Windows Security and follow the yellow warnings.
+Abra Segurança do Windows e veja se a proteção está ligada.	Open Windows Security and check that protection is on.
+Abra Segurança do Windows, Proteção contra vírus e ameaças, e ligue a proteção em tempo real.	Open Windows Security, Virus & threat protection, and turn on real-time protection.
+abrem com o Windows	start with Windows
+Abrem junto com o Windows:	Starting with Windows:
+Abri as Configurações da barra de tarefas. Desligue a chave Widgets.	I opened the taskbar settings. Turn off the Widgets switch.
+Abri o relatório no Bloco de Notas. Se ele não apareceu, clique no ícone dele na barra de tarefas.	I opened the report in Notepad. If it did not show up, click its icon on the taskbar.
+Abrindo	Opening
+Abrindo a restauração do Windows.	Opening Windows restore.
+Abrir {0} sempre na placa de alto desempenho?	Always open {0} on the high-performance graphics card?
+Abrir a Restauração do Sistema	Open System Restore
+Abrir a restauração do Windows	Open Windows restore
+Abrir agora?	Open now?
+Abrir o relatório completo	Open the full report
+Abrir os relatórios antigos	Open old reports
+Abrir registros	Open logs
+Abrir relatórios	Open reports
+Acaba a pesquisa na web pelo menu Iniciar. O navegador continua igual.	Ends web search from the Start menu. The browser stays the same.
+Ação fora do catálogo.	Action outside the catalog.
+Ação sem o campo {0}.	Action without the {0} field.
+acao:	=
+Acha o download ou o backup que está disputando a sua internet.	Finds the download or backup that is competing for your internet.
+Acha programa que finge ser do Windows.	Finds programs that pretend to be part of Windows.
+Achei {0}, com {1}.	I found {0}, with {1}.
+add	=
+address	=
+Adicione a exclusão de novo em Segurança do Windows.	Add the exclusion again in Windows Security.
+Agora rode "Busca agressiva sem apagar" para o Defender olhar o que estava escondido.	Now run "Aggressive search without deleting" so Defender can look at what was hidden.
+Agora: {0}	Now: {0}
+agressiva|remoção da microsoft|vírus	aggressive|Microsoft removal|virus
+Ainda trabalhando. Último sinal há	Still working. Last signal
+Ajuda a explicar tela preta, programa que fecha e travada.	Helps explain black screens, programs that close and freezes.
+Ajuda em jogo que dá engasgos curtos por causa da economia de energia.	Helps in games with short stutters caused by power saving.
+Ajuda mais em PC com processador fraco ou muita coisa aberta. Em PC folgado pode não mudar nada.	Helps more on a PC with a weak processor or lots of things open. On a PC with headroom it may change nothing.
+Ajustar o plano de energia	Adjust the power plan
+Ajustes do sistema inteiro	System-wide settings
+ajustes do tcp	TCP settings
+Ajustes do Windows para jogos	Windows settings for games
+Alcança o vírus que se esconde com o Windows aberto.	Reaches the virus that hides while Windows is open.
+alerta	alert
+Algo deu errado na fila.	Something went wrong in the queue.
+Algo deu errado nesta opção.	Something went wrong in this option.
+Algo falhou. Tente de novo; se repetir, reinicie o PC. Detalhe técnico (PW-APP):	Something failed. Try again; if it repeats, restart the PC. Technical detail (PW-APP):
+Alguém fixou um DNS que eu não conheço	Someone set a DNS that I do not know
+Algum passo respondeu com erro	A step answered with an error
+Alguns PCs não guardam esse registro. Nesse caso eu aviso.	Some PCs do not keep this record. In that case I tell you.
+Alguns programas fazem isso sem maldade. Confira se você reconhece.	Some programs do this without bad intent. Check whether you recognize it.
+Alguns programas não informam a data de instalação.	Some programs do not report the install date.
+Alguns programas usam outro tipo de conexão e podem não aparecer aqui.	Some programs use another kind of connection and may not show up here.
+Alguns roteadores não respondem ping. Nesse caso eu aviso e não chuto.	Some routers do not answer ping. In that case I tell you and do not guess.
+Allow	=
+alteração	change
+Alteração de uma versão mais nova do pack	Change from a newer version of the pack
+Alteração no Windows: {0}	Change in Windows: {0}
+alterações	changes
+Alternar tela cheia	Toggle full screen
+Alto	High
+Alvo	Target
+alvo	target
+ameaca	threat
+ameaça	threat
+Ameaça {0}	Threat {0}
+ameaça encontrada e ainda não tratada	threat found and not yet handled
+Ameaça encontrada: {0}	Threat found: {0}
+ameaça já tratada	threat already handled
+Ameaça número {0}	Threat number {0}
+ameaça sem solução	threat with no fix
+ameaças	threats
+ameaças encontradas e ainda não tratadas	threats found and not yet handled
+ameaças já tratadas	threats already handled
+ameaças sem solução	threats with no fix
+Analisando	Analyzing
+Analisando o PC, só leitura.	Analyzing the PC, read only.
+Analisar	Analyze
+Analisar a conexão	Analyze the connection
+Analisar de novo	Analyze again
+Analisar tudo	Analyze everything
+analise	analysis
+Animação de minimizar e maximizar desligada	Minimize and maximize animation off
+Animações da barra de tarefas desligadas	Taskbar animations off
+Antes de abrir um programa pesado, feche os maiores da lista.	Before opening a heavy program, close the biggest ones on the list.
+Antes de restaurar	Before restoring
+Antes: {0}	Before: {0}
+antivirus	antivirus
+Antivírus do Windows verificando	Windows antivirus scanning
+antivírus ou proteção: sem ele o PC fica exposto e alguns programas não abrem	antivirus or protection: without it the PC is exposed and some programs will not open
+Antivírus ou VPN que se encaixa na rede pode precisar ser reinstalado.	An antivirus or VPN that hooks into the network may need to be reinstalled.
+Antivírus, programas de proteção e drivers aparecem em destaque e pedem confirmação extra.	Antivirus, protection programs and drivers are highlighted and ask for extra confirmation.
+Ao todo: {0}, com {1}.	In total: {0}, with {1}.
+Apaga as tabelas ARP e NetBIOS.	Clears the ARP and NetBIOS tables.
+Apaga da pasta Temp da sua conta os arquivos criados e alterados há mais de 7 dias.	Deletes from your account's Temp folder the files created and changed more than 7 days ago.
+Apaga IP e DNS digitados à mão. Quem usa IP fixo recupera em "Devolver IP e DNS de antes", depois de reiniciar.	Deletes IP and DNS typed by hand. Anyone using a fixed IP gets it back with "Restore previous IP and DNS", after restarting.
+Apaga IP fixo e proxy. VPN ou programa de rede pode precisar ser configurado de novo.	Deletes fixed IP and proxy. A VPN or network program may need to be set up again.
+Apaga os arquivos .pf parados há mais de 7 dias. O Windows usa esses arquivos para abrir programas mais rápido.	Deletes .pf files untouched for more than 7 days. Windows uses these files to open programs faster.
+Apaga os endereços de sites que o Windows guardou.	Deletes the website addresses Windows had stored.
+Apaga os relatórios de programas que travaram há mais de 30 dias.	Deletes reports of programs that crashed more than 30 days ago.
+Apagando	Deleting
+Apagar?	Delete?
+aparelho(s) com erro no Windows	device(s) with an error in Windows
+Aparelhos com erro	Devices with errors
+Aperte F	Press F
+Aplica o IP e o DNS fixos que eu guardei antes de um reset.	Applies the fixed IP and DNS I saved before a reset.
+aplicativo	app
+Aplicativo da Loja se desliga pelo Windows: Ctrl+Shift+Esc, aba Aplicativos de inicialização.	Store apps are turned off through Windows: Ctrl+Shift+Esc, Startup apps tab.
+Aplicativo da Loja você desliga pelo próprio Windows	Store apps are turned off by you in Windows itself
+aplicativo que veio com o Windows pode	app that came with Windows can
+Aplicativo removido: {0}	App removed: {0}
+aplicativos	apps
+Aplicativos instalados sozinhos: desligado	Apps installed on their own: off
+aplicativos que vieram com o Windows podem	apps that came with Windows can
+Aponta o suspeito, mas não testa a peça.	It points to the suspect, but does not test the part.
+App	=
+Application	=
+Application Error	=
+Application Hang	=
+applicationframehost	=
+apps	=
+Aqui eu só olho. Nada é apagado.	Here I only look. Nothing is deleted.
+arpcache	=
+arquivo	file
+Arquivo ({0}): {1}	File ({0}): {1}
+Arquivo carregado dentro de todos os programas	File loaded inside every program
+Arquivo com dois donos no Windows, não é defeito: {0}	File with two owners in Windows, not a defect: {0}
+arquivo corrompido	corrupted file
+Arquivo envolvido: {0}.	File involved: {0}.
+Arquivo grande de tela azul	Large blue screen file
+Arquivo modificado depois de assinado	File modified after it was signed
+Arquivo que não consegui ler	File I could not read
+Arquivo sem assinatura dentro da pasta do Windows	Unsigned file inside the Windows folder
+arquivo sem nome no registro	file with no name in the registry
+arquivo(s) estavam em uso e ficaram de fora.	file(s) were in use and were left out.
+arquivos	files
+arquivos corrompidos	corrupted files
+arquivos do windows	Windows files
+Arquivos dos programas abertos	Files of the open programs
+Arquivos que ficaram: {0}. Estavam em uso, mudaram na hora ou apontavam para outro lugar.	Files that remain: {0}. They were in use, changed at that moment or pointed somewhere else.
+Arquivos: {0}. Originais: {1}. Com defeito: {2}	Files: {0}. Originals: {1}. Damaged: {2}
+Arrumar o Windows	Fix Windows
+às	at
+As buscas e a atualização do Defender dependem do Defender e podem não funcionar aqui.	The searches and the Defender update depend on Defender and may not work here.
+As cópias originais estão corrompidas demais. Este script não vai tentar.	The original copies are too corrupted. This script will not try.
+As cópias originais que o Windows guarda para se consertar têm defeito. O próprio Windows diz que dá para recuperar.	The original copies Windows keeps to repair itself are damaged. Windows itself says they can be recovered.
+As dicas de uso do Windows também somem.	Windows usage tips also go away.
+As janelas abrem e fecham na hora.	Windows open and close instantly.
+As opções de reparo aparecem aqui se a conferência achar defeito.	Repair options appear here if the check finds a defect.
+assets	=
+assinado	signed
+assinado, de {0}	signed, by {0}
+Assinatura em que o Windows não confia	Signature that Windows does not trust
+Atalho do Office (Microsoft 365)	Office shortcut (Microsoft 365)
+Até mais. Pode fechar a janela.	See you. You can close the window.
+Atencao	Attention
+Atenção	Attention
+Atenção com {0}. É {1}.	Careful with {0}. It is {1}.
+Atualiza o Defender e verifica o PC. Você escolhe o tipo.	Updates Defender and scans the PC. You pick the type.
+atualização	update
+Atualização da lista de vírus do Defender	Defender virus list update
+Atualização do Defender: {0}	Defender update: {0}
+atualizações	updates
+Atualizado em	Updated on
+Atualizando a lista de vírus	Updating the virus list
+atualizar	update
+Atualizar só o Defender	Update Defender only
+Atualizar:	Update:
+Atualize o driver no site da NVIDIA, AMD ou Intel. Se você usa overclock na placa, volte ao padrão.	Update the driver from the NVIDIA, AMD or Intel site. If you overclock the card, go back to the default.
+Atualize o programa. Se continuar fechando, use a opção de reparar ou verificar arquivos, ou reinstale pela loja ou pelo instalador de onde ele veio.	Update the program. If it keeps closing, use its repair or verify files option, or reinstall it from the store or installer it came from.
+ausente	missing
+auto	=
+Automático	Automatic
+Automático do Windows	Windows automatic
+Aviso	Warning
+Bahnschrift	=
+Baixa a lista de vírus mais nova pelo próprio Windows.	Downloads the newest virus list through Windows itself.
+Baixando a versão nova.	Downloading the new version.
+Baixe a qualidade gráfica no programa que você mediu.	Lower the graphics quality in the program you measured.
+Baixe a versão mais nova em github.com/devchell/pack-windows/releases.	Download the latest version at github.com/devchell/pack-windows/releases.
+Baixo	Low
+Baixo para programas comuns. Antivírus, programas de proteção e drivers aparecem com alerta: desligar pode tirar proteção, som ou touchpad.	Low for ordinary programs. Antivirus, protection programs and drivers show a warning: turning them off can remove protection, sound or touchpad.
+Baixo.	Low.
+Baixo. Arquivo em uso fica onde está.	Low. A file in use stays where it is.
+Baixo. Em PC com uma placa só, a opção avisa e não muda nada.	Low. On a PC with only one graphics card, the option tells you and changes nothing.
+Baixo. Não use se você depende do alarme do Windows.	Low. Do not use it if you rely on the Windows alarm.
+Baixo. O script não muda a rede.	Low. The script does not change the network.
+Baixo. O script não remove nenhuma.	Low. The script does not remove any.
+Baixo. Salve seus trabalhos antes.	Low. Save your work first.
+Baixo. Se o seu PC não tem esse plano, a opção avisa e não muda nada.	Low. If your PC does not have that plan, the option tells you and changes nothing.
+Baixo. Se um jogo ficar estranho, desfaça.	Low. If a game behaves strangely, undo it.
+Baixo. Vale depois de sair da conta e entrar de novo.	Low. Takes effect after you sign out and back in.
+barra	bar
+Barra	Bar
+bateria	battery
+Binary	=
+bios	=
+BitLocker: {0}	BitLocker: {0}
+Black	Black
+bloqueada	blocked
+Bloqueador de anúncio faz isso. Só importa se algum site não abre.	An ad blocker does this. It only matters if some site does not open.
+boa	good
+bolt	=
+Bom	Good
+Bom para problema que começou "do nada".	Good for a problem that started "out of nowhere".
+Boot mais leve e mais memória livre. O programa continua instalado.	Lighter boot and more free memory. The program stays installed.
+botao	button
+box	=
+brave	=
+Brilho	Brightness
+broom	=
+bug	=
+build	=
+busca	search
+Busca {0} de {1}: código {2}, {3} ameaças.	Search {0} of {1}: code {2}, {3} threats.
+busca agressiva	aggressive search
+Busca agressiva sem apagar	Aggressive search without deleting
+Bypass	=
+bytes	=
+cabo	cable
+cache	=
+cache de dns	DNS cache
+caminho	path
+Caminho	Path
+Canal: {0}	Channel: {0}
+Candy Crush	=
+card	=
+casa	home
+causa não identificada só pelo código	cause not identified by the code alone
+Cerca de {0}% do processador foi usado sem nenhum programa assumir	About {0}% of the processor was used with no program owning it
+Certo. Nada foi alterado.	Okay. Nothing was changed.
+Certo. Nada foi apagado.	Okay. Nothing was deleted.
+Certo. Nada foi feito.	Okay. Nothing was done.
+cfg:	=
+check	=
+Chegue perto do roteador, tire obstáculos ou use cabo.	Get closer to the router, clear obstacles or use a cable.
+cheia	full
+chkdsk	=
+chkdsk {0} saiu com {1}	chkdsk {0} exited with {1}
+chrome	=
+claro	light
+Claro	Light
+claude	=
+cleanmgr	=
+Clicou em "	Clicked "
+Client	=
+Clima	Weather
+Clipchamp	=
+Clique em Parar	Click Stop
+Clique para trocar.	Click to switch.
+clock	=
+Cloudflare	=
+code	=
+codigo	code
+código	code
+Código: {0}. Última: {1}	Code: {0}. Last: {1}
+coisas pedem atenção	things need attention
+Com a Inicialização Rápida, desligar não limpa tudo. Use Reiniciar uma vez por semana.	With Fast Startup, shutting down does not clear everything. Use Restart once a week.
+com aviso	with a warning
+com defeito	damaged
+Com dois pentes iguais, a memória trabalha em dupla. Em vídeo integrado a diferença costuma ser grande.	With two identical modules, memory works in pairs. With integrated graphics the difference is usually big.
+Com tão pouco espaço o reparo pode falhar no meio. Nada foi alterado.	With so little space the repair may fail halfway. Nothing was changed.
+comando	command
+Comando com termos de mineração	Command with mining terms
+Comando disfarçado ou que baixa e executa	Disguised command, or one that downloads and runs
+Comando do Windows abrindo um endereço da internet	Windows command opening an internet address
+Comando do Windows disfarçado ou escondido ({0})	Windows command disguised or hidden ({0})
+Comando que abre com a janela escondida	Command that opens with a hidden window
+Comandos dos programas abertos	Commands of the open programs
+Começar a verificação {0}?	Start the {0} scan?
+Começar de novo	Start over
+começar de novo|desfaz|atualizar	start over|undoes|update
+Começo a conferir?	Start checking?
+Começou:	Started:
+Compara os seus aplicativos com a lista fechada do pack e mostra se sugestões, widgets e busca na internet estão ligados.	Compares your apps with the pack's closed list and shows whether suggestions, widgets and web search are on.
+Comparando os seus aplicativos com a lista do pack...	Comparing your apps with the pack's list...
+Comparar servidores de DNS	Compare DNS servers
+completa	full
+completa para conferir. {0}	full to check. {0}
+completa para o Defender tratar. {0}	full for Defender to handle. {0}
+Completa: todos os arquivos. Pode levar horas e deixar o PC lento.	Full: every file. It can take hours and slow the PC down.
+completo	full
+Completos	Full
+completos	full
+Conecte e rode de novo, se quiser medir.	Connect it and run again if you want to measure.
+conexão	connection
+Conexão em porta que a mineração usa ({0})	Connection on a port that mining uses ({0})
+conexão|de rede	connection|network
+conexões	connections
+Conexões com servidores de mineração	Connections to mining servers
+Confere a velocidade do cabo, o modo de transmissão, os erros e a data do driver.	Checks the cable speed, the transmission mode, the errors and the driver date.
+Confere assinatura, pasta e nome do arquivo de cada programa aberto.	Checks the signature, folder and file name of each open program.
+Confere o plano de energia, o Modo de Jogo, a gravação em segundo plano, a taxa do monitor, a memória e o driver de vídeo.	Checks the power plan, Game Mode, background recording, monitor refresh rate, memory and video driver.
+Confere se o antivírus está ligado e atualizado, quando foi a última verificação e o que ele já encontrou.	Checks whether antivirus is on and up to date, when the last scan was and what it has already found.
+Conferindo a assinatura	Checking the signature
+Conferindo o disco.	Checking the disk.
+Conferindo os arquivos...	Checking the files...
+conferir	check
+Conferir o Windows	Check Windows
+config	=
+ConfigManagerErrorCode <> 0	=
+Configuração de rede guardada em {0}-ip.txt	Network settings saved in {0}-ip.txt
+Configurações	Settings
+Confira a internet e rode de novo. Rede de empresa ou de escola pode bloquear esse download.	Check the internet and run again. A company or school network may block this download.
+Confira a internet e tente de novo. Se continuar, abra o Windows Update.	Check the internet and try again. If it continues, open Windows Update.
+Confira a internet, use "Atualizar só o Defender" e depois repita esta.	Check the internet, use "Update Defender only" and then repeat this one.
+Confira o cabo ou o Wi-Fi e reinicie o roteador.	Check the cable or Wi-Fi and restart the router.
+Confira o cabo, o Wi-Fi e o modo avião.	Check the cable, Wi-Fi and airplane mode.
+Confira o plano de energia. Em notebook, confira também o carregador.	Check the power plan. On a laptop, check the charger too.
+Confira os cabos de energia da placa e a potência da fonte.	Check the graphics card power cables and the power supply wattage.
+Confira se o cabo do monitor está ligado na placa de vídeo.	Check that the monitor cable is plugged into the graphics card.
+Confira se você reconhece.	Check whether you recognize it.
+Confirmar marcadas	Confirm selected
+confirmar|marcadas|escolher os testes	confirm|selected|choose the tests
+Conhece só algumas famílias de vírus. Pode informar à Microsoft o que encontrar.	Only knows a few virus families. It may report to Microsoft what it finds.
+Conhecendo o seu PC	Getting to know your PC
+Consulta	Query
+ContainerInherit, ObjectInherit	=
+Contando	Counting
+Conteudo	Content
+Continua aberto: {0}	Still open: {0}
+Continua do passo em que parou.	Continues from the step where it stopped.
+Continuar	Continue
+Continuar o reparo?	Continue the repair?
+Continuar?	Continue?
+Continue	=
+Contras	Cons
+Contras: {0}	Cons: {0}
+Copiado	Copied
+Copiado. Não vai número de série, IP nem chave do Windows.	Copied. No serial number, IP or Windows key goes with it.
+Copiar erro	Copy error
+Copiar erro:	Copy error:
+Copiar tudo	Copy all
+Copie agora o que for importante para outro lugar. Depois peça ajuda em github.com/devchell/pack-windows/issues para verificar o disco.	Copy what matters somewhere else now. Then ask for help at github.com/devchell/pack-windows/issues to check the disk.
+Copie hoje os seus arquivos para outro lugar. Depois mande esta tela em github.com/devchell/pack-windows/issues.	Copy your files somewhere else today. Then send this screen to github.com/devchell/pack-windows/issues.
+Copie os seus arquivos hoje para outro lugar e planeje a troca do disco.	Copy your files somewhere else today and plan to replace the disk.
+Copie os seus arquivos hoje para outro lugar. Isso pode ser o começo do fim do disco.	Copy your files somewhere else today. This may be the start of the end for the disk.
+Copie os seus arquivos para outro lugar e mande esta tela em github.com/devchell/pack-windows/issues.	Copy your files somewhere else and send this screen to github.com/devchell/pack-windows/issues.
+Copie os seus arquivos para outro lugar e peça ajuda em github.com/devchell/pack-windows/issues antes de reinstalar.	Copy your files somewhere else and ask for help at github.com/devchell/pack-windows/issues before reinstalling.
+Copilot	=
+Correção do disco marcada para o próximo início (sem volta)	Disk repair scheduled for the next start (cannot be undone)
+Correção do disco marcada.	Disk repair scheduled.
+Correção marcada.	Repair scheduled.
+Corrige o erro encontrado na verificação do disco.	Fixes the error found in the disk check.
+Corrigir erros do disco ({0})	Fix disk errors ({0})
+Cortana	=
+Costuma ser cabo ruim ou configuração antiga. Troque o cabo primeiro.	It is usually a bad cable or an old setting. Swap the cable first.
+CouldNotAutoloadMatchingModule|could not be loaded|não foi possível carregar o módulo	=
+cpu	=
+Cpu	=
+criado por você	created by you
+Criando o ponto	Creating the point
+Criando o ponto de restauração.	Creating the restore point.
+Criando o ponto de restauração. Tempo: {0}. Costuma levar menos de 2 minutos.	Creating the restore point. Time: {0}. It usually takes less than 2 minutes.
+Criar o ponto?	Create the point?
+Criar outro agora	Create another one now
+Criar ponto agora	Create point now
+criar um ponto	create a point
+Criar um ponto agora	Create a point now
+Criar um ponto de restauração agora? Costuma levar menos de 2 minutos.	Create a restore point now? It usually takes less than 2 minutes.
+Crie outro antes de mexer no PC.	Create another one before changing the PC.
+curto	short
+Cyan	=
+Dá para desfazer?	Can it be undone?
+Dá para desligar nesta mesma página.	You can turn it off on this same page.
+Dá para melhorar em "Desligar um programa da inicialização".	You can improve it under "Turn off a startup program".
+Da quarentena quase sempre dá para recuperar em Segurança do Windows. Arquivo removido pode não voltar.	From quarantine you can almost always recover it in Windows Security. A removed file may not come back.
+data	date
+Data de ameaça ilegível no diário.	Unreadable threat date in the log.
+Data: {0}	Date: {0}
+dd/MM HH:mm	MM/dd HH:mm
+dd/MM/yyyy HH:mm	MM/dd/yyyy HH:mm
+dd/MM/yyyy HH:mm:ss	MM/dd/yyyy HH:mm:ss
+de	of
+de {0} para {1}% com o Gerenciador aberto	from {0} to {1}% with Task Manager open
+De {0}% para {1}%.	From {0}% to {1}%.
+de arquivos temporários antigos	of old temporary files
+De segundos a poucos minutos. Só o teste de uso leva 13 minutos.	From seconds to a few minutes. Only the usage test takes 13 minutes.
+de temporários antigos	of old temporary files
+Debloat	=
+debloat	=
+Debloat: não li {0}. {1}	Debloat: could not read {0}. {1}
+Debloat: não li o pacote dos Widgets. {0}	Debloat: could not read the Widgets package. {0}
+Debugger	=
+defeito	defect
+defeitos	defects
+Defender ligado	Defender on
+defrag	=
+Deixa o roteador escolher o DNS das placas de cabo e Wi-Fi.	Lets the router choose the DNS of the cable and Wi-Fi adapters.
+Deixe o programa aberto por pelo menos 1 minuto.	Leave the program open for at least 1 minute.
+Deixe rodar por pelo menos meio minuto.	Let it run for at least half a minute.
+delete	=
+Depois dele	After it
+Depois use "Verificar o disco do Windows" para confirmar que o erro sumiu.	Then use "Check the Windows disk" to confirm the error is gone.
+Descobre cabo ruim que derruba a placa para 100 Mbps.	Finds a bad cable that drops the adapter to 100 Mbps.
+Descobrir qual ponto usar	Find out which point to use
+Desfaça qualquer overclock, inclusive o da memória (XMP ou EXPO). Se continuar, leve a um técnico.	Undo any overclock, including memory (XMP or EXPO). If it continues, take it to a technician.
+Desfaz ajustes de velocidade feitos por programas "otimizadores".	Undoes speed tweaks made by "optimizer" programs.
+Desfazer {0}?	Undo {0}?
+Desfazer algo que o pack mudou	Undo something the pack changed
+Desfazer alterações	Undo changes
+desfeito	undone
+Desfeito: {0}	Undone: {0}
+Desliga a função que grava o tempo todo para você salvar "os últimos 30 segundos" pela Xbox Game Bar.	Turns off the feature that records all the time so you can save "the last 30 seconds" with Xbox Game Bar.
+Desliga a instalação automática de aplicativos patrocinados e as sugestões no menu Iniciar e nas dicas do Windows.	Turns off the automatic install of sponsored apps and the suggestions in the Start menu and Windows tips.
+Desliga e liga as placas de cabo e Wi-Fi que estão conectadas.	Turns the connected cable and Wi-Fi adapters off and on.
+Desliga o efeito de vidro das janelas, as animações da barra de tarefas e a animação de minimizar e maximizar.	Turns off the glass effect of windows, the taskbar animations and the minimize and maximize animation.
+Desliga o proxy do Windows e da sua conta.	Turns off the Windows proxy and your account's proxy.
+desligado	off
+desligado. {0}	off. {0}
+Desligados	Off
+desligados	off
+Desligar	Turn off
+Desligar {0} da inicialização?	Turn {0} off at startup?
+Desligar a gravação em segundo plano	Turn off background recording
+Desligar Notícias e Interesses	Turn off News and Interests
+Desligar os Widgets	Turn off Widgets
+Desligar sozinho nenhum script conserta. Confira a fonte, o cabo de energia e a temperatura.	No script fixes a PC that shuts off on its own. Check the power supply, the power cable and the temperature.
+Desligar sugestões e aplicativos instalados sozinhos	Turn off suggestions and apps installed on their own
+Desligar transparência e animações	Turn off transparency and animations
+Desligar um programa da inicialização	Turn off a startup program
+Destaque	Highlight
+Destrava a placa sem reiniciar o PC.	Unfreezes the graphics card without restarting the PC.
+Detalhe técnico ({0}): {1}	Technical detail ({0}): {1}
+Detalhe técnico (PW-	Technical detail (PW-
+Detalhe técnico (PW-APP):	Technical detail (PW-APP):
+Devolver IP e DNS de antes	Restore previous IP and DNS
+dia	day
+dia atrás	day ago
+diagnostico	diagnostics
+Diagnostico	Diagnostics
+Diagnóstico	Diagnostics
+dias	days
+dias atrás	days ago
+dias sem verificação de vírus	days without a virus scan
+Dicas	Tips
+Dicas do Windows: desligado	Windows tips: off
+Dicas enquanto você usa: desligado	Tips while you use it: off
+Digite o número de um item para limpar agora, ou 0 para voltar.	Type the number of an item to clean it now, or 0 to go back.
+Digite os números, por exemplo 1,3.	Type the numbers, for example 1,3.
+Digite REINICIAR para começar	Type RESTART to begin
+Digite REINICIAR para começar, ou Enter para voltar:	Type RESTART to begin, or press Enter to go back:
+Digite um dos números do menu.	Type one of the menu numbers.
+Digite um número da lista ou o caminho completo de um arquivo .exe que existe.	Type a number from the list or the full path of an .exe file that exists.
+Disabled	=
+disco	disk
+Disco	Disk
+disco ou cabo do disco	disk or disk cable
+Disco: {0}. Código {1}, saúde '{2}'. {3}	Disk: {0}. Code {1}, health '{2}'. {3}
+discord	=
+discos	disks
+Discos	Disks
+Discos: saúde, erros e espaço	Disks: health, errors and space
+disk	=
+display	=
+Display	=
+dispositivo	device
+Dispositivo sem nome	Unnamed device
+dispositivos	devices
+DNS não muda a velocidade nem o ping da internet.	DNS does not change internet speed or ping.
+dns para automático	DNS to automatic
+dnsservers	=
+do not match	=
+Download e chamada em andamento podem cair.	A download or call in progress may drop.
+Downloads	=
+Downloads e documentos ficam de fora.	Downloads and documents are left out.
+driver	=
+driver com defeito	faulty driver
+Driver de {0}	{0} driver
+drivers	=
+Drivers instalados (sem os da Microsoft)	Installed drivers (without Microsoft's)
+É a área de trabalho e as pastas do Windows.	It is the Windows desktop and folders.
+É a coleta de dados de uso do Windows. A categoria de debloat desliga essa tarefa.	It is the Windows usage data collection. The debloat category turns this task off.
+É a parte do Windows que desenha as janelas na tela.	It is the part of Windows that draws the windows on screen.
+É a sincronização de arquivos com a nuvem.	It is file syncing with the cloud.
+É a tela de um aplicativo que funciona como site, como o Teams ou os Widgets.	It is the screen of an app that works like a website, such as Teams or Widgets.
+É comum em disco externo e pendrive.	It is common on external drives and USB sticks.
+É comum em notebook. Lá, use o modo de energia em Configurações, Sistema, Energia, e deixe em Melhor desempenho.	It is common on laptops. There, use the power mode in Settings, System, Power, and leave it on Best performance.
+É do próprio Windows e só age com jogo aberto.	It is part of Windows itself and only acts with a game open.
+e mais {0}	and {0} more
+E mais {0}.	And {0} more.
+e mais {0}. A lista completa está no registro do pack.	and {0} more. The full list is in the pack's log.
+É o antivírus do Windows verificando arquivos. Ele para sozinho quando termina.	It is the Windows antivirus checking files. It stops on its own when it finishes.
+É o programa da placa de vídeo.	It is the graphics card software.
+É o seu navegador. Vídeo, anúncio e muitas abas abertas gastam assim.	It is your browser. Video, ads and many open tabs use resources like this.
+É o som do Windows.	It is Windows sound.
+É o último recurso quando os outros resets não resolvem.	It is the last resort when the other resets do not solve it.
+É o Windows instalando ou procurando atualização.	It is Windows installing or looking for updates.
+É o Windows organizando a busca de arquivos.	It is Windows organizing file search.
+É o Windows respondendo às medições, inclusive às deste teste.	It is Windows answering the measurements, including the ones from this test.
+É onde programas e instaladores mais deixam sobras.	It is where programs and installers leave the most leftovers.
+É só abrir o programa de novo.	Just open the program again.
+É um programa da Microsoft, com assinatura válida. Manutenção e atualização do Windows começam e param assim. Não precisa fazer nada.	It is a Microsoft program with a valid signature. Windows maintenance and updates start and stop like this. You do not need to do anything.
+É um programa de conversa. Chamada, vídeo e animações gastam assim.	It is a chat program. Calls, video and animations use resources like this.
+É uma foto do momento. Rode de novo quando o PC estiver travando.	It is a snapshot of the moment. Run again while the PC is lagging.
+É uma opção oficial do Windows 11.	It is an official Windows 11 option.
+É uma peça do próprio Windows.	It is a part of Windows itself.
+edicao	edition
+Edição	Edition
+Efeitos	Effects
+efeitos	effects
+Efeitos e animações	Effects and animations
+Efeitos:	Effects:
+Efeitos: auto	Effects: auto
+Ela chega pelo Windows Update, uma vez por mês. Use "Busca agressiva sem apagar" ou "Verificação rápida ou completa".	It arrives through Windows Update, once a month. Use "Aggressive search without deleting" or "Quick or full scan".
+Ela só procura as famílias de vírus mais comuns.	It only looks for the most common virus families.
+Ele segura a velocidade do processador. "Plano de energia de alto desempenho" troca, se o seu PC tiver o plano de alto desempenho.	It holds back processor speed. "High performance power plan" switches it, if your PC has the high performance plan.
+Eles também aparecem na hora de desligar, com alerta.	They also appear when shutting down, with a warning.
+Em "Desligar um programa da inicialização", tire os que você não precisa logo ao ligar o PC.	Under "Turn off a startup program", remove the ones you do not need as soon as the PC turns on.
+Em amarelo (sistema ou driver) e vermelho (proteção): melhor não fechar. Se quiser, eu pergunto de novo antes.	In yellow (system or driver) and red (protection): better not close. If you want to, I ask again first.
+Em geral não é problema.	Usually not a problem.
+Em notebook, a bateria acaba mais rápido durante esse jogo.	On a laptop, the battery runs out faster during this game.
+Em notebook, use o carregador original. Em qualquer PC, verifique calor e plano de energia.	On a laptop, use the original charger. On any PC, check heat and the power plan.
+Em parte. O que vai para a quarentena costuma ter volta. O que for removido pode não ter.	Partly. What goes to quarantine can usually be restored. What is removed may not.
+Em PC com duas placas de vídeo, manda o Windows abrir o jogo escolhido na placa de alto desempenho.	On a PC with two graphics cards, tells Windows to open the chosen game on the high-performance one.
+em quarentena	in quarantine
+em uso	in use
+Email, Calendário, Alarmes e outros da Loja param de avisar enquanto estão fechados.	Mail, Calendar, Alarms and other Store apps stop notifying while they are closed.
+en	=
+encontrada	found
+Encontrei {0} no Windows:	I found {0} in Windows:
+Encontrei erro na organização dos arquivos deste disco.	I found an error in the file system of this disk.
+endereço	address
+Endereço de rede	Network address
+endereço novo	new address
+endereços	addresses
+energia	power
+Então paro aqui. Nada foi mudado. Volte quando estiver com a chave.	So I'll stop here. Nothing was changed. Come back when you have the key.
+Enter para a próxima página	Press Enter for the next page
+Enter para a próxima página, 0 para voltar:	Press Enter for the next page, 0 to go back:
+Enter para fechar	Press Enter to close
+Enter para voltar	Press Enter to go back
+Enter repete a última escolha: {0}.	Enter repeats your last choice: {0}.
+Entrada do Windows	Windows entry
+Entrada que aponta para um arquivo que não existe mais	Entry pointing to a file that no longer exists
+Entradas	Entries
+Envia pings para 1.1.1.1 (Cloudflare) e 8.8.8.8 (Google).	Sends pings to 1.1.1.1 (Cloudflare) and 8.8.8.8 (Google).
+Envia um teste por segundo. Dá para parar antes do fim.	Sends one test per second. You can stop before the end.
+Envia umas 40 consultas de DNS. Leva menos de um minuto.	Sends about 40 DNS queries. Takes less than a minute.
+Enviar	Send
+eraser	=
+Erro em {0}: {1}	Error in {0}: {1}
+Erro na opção {0}: {1}	Error in option {0}: {1}
+erros	errors
+Erros do Windows e de programas	Windows and program errors
+Escolha o jogo aberto agora, ou arraste o .exe dele para esta janela. O atalho não serve.	Pick the game that is open now, or drag its .exe into this window. A shortcut will not work.
+Escolha o que quer limpar. Cada opção explica antes o que apaga.	Choose what you want to clean. Each option explains first what it deletes.
+Escolha uma opção	Choose an option
+Escolher	Choose
+Escolher os testes	Choose the tests
+Escolher pasta	Choose folder
+Escolheu a pasta de exportação:	Chose the export folder:
+Escolhido por você.	Chosen by you.
+escondida(s) no Início.	hidden in Start.
+Escrever	Write
+Escuro	Dark
+escuro	dark
+Esperando {0} fechar	Waiting for {0} to close
+Espere a tarefa atual terminar.	Wait for the current task to finish.
+Espere ela terminar e abra esta página de novo. Duas mexendo no Windows ao mesmo tempo pode dar problema.	Wait for it to finish and open this page again. Two tasks changing Windows at the same time can cause problems.
+Espere terminar e rode de novo. Pode levar uns 30 minutos.	Wait for it to finish and run again. It can take about 30 minutes.
+Esta alteração foi feita em outra conta do Windows. Entre naquela conta para desfazer.	This change was made in another Windows account. Sign in to that account to undo it.
+Esta alteração foi feita por uma versão mais nova do pack. Baixe a versão atual para desfazer.	This change was made by a newer version of the pack. Download the current version to undo it.
+Esta busca não olha drivers	This search does not look at drivers
+Esta opção não existe nesta versão do pack.	This option does not exist in this version of the pack.
+Esta opção serve para PC com placa integrada e placa dedicada ao mesmo tempo.	This option is for PCs that have both integrated and dedicated graphics.
+Esta opção vale por usuário, e a permissão de administrador veio de outra conta. Entre no Windows com a conta certa e tente de novo.	This option applies per user, and the administrator permission came from another account. Sign in to Windows with the right account and try again.
+Esta parte ainda não está no programa	This part is not in the program yet
+Esta parte não terminou. O detalhe técnico abaixo é a resposta do Windows.	This part did not finish. The technical detail below is what Windows answered.
+Esta tela parou por um erro. Reinicie o PC e tente de novo.	This screen stopped because of an error. Restart the PC and try again.
+Esta verificação não pode rodar neste PC agora	This check cannot run on this PC right now
+Estado da proteção	Protection status
+estado desconhecido	unknown status
+Estado informado: {0}	Reported status: {0}
+Estas rodam sozinhas	These run on their own
+Este arquivo é para outra versão do Windows. O seu PC tem o {0}.	This file is for another version of Windows. Your PC has {0}.
+Este disco não usa o formato NTFS.	This disk does not use the NTFS format.
+Este item passou de {0} ou de {1} arquivos. Isso não é comum, e pode ter algo seu no meio.	This item is over {0} or {1} files. That is unusual, and something of yours may be in there.
+Este pack atende só o Windows 10 e o Windows 11 de casa ou trabalho. Windows Server e versões antigas ficam de fora.	This pack only supports Windows 10 and Windows 11 for home or work. Windows Server and older versions are not covered.
+Este PC não tem a ferramenta da Microsoft	This PC does not have the Microsoft tool
+Este PC não tem nenhum ponto de restauração. Volte e escolha "Criar um ponto agora".	This PC has no restore point. Go back and choose "Create a point now".
+Este PC não tem uma placa de Wi-Fi ativa.	This PC has no active Wi-Fi adapter.
+Este plano de energia não existe neste PC.	This power plan does not exist on this PC.
+Este programa faz parte do Windows. Se repetir, instale as atualizações do Windows.	This program is part of Windows. If it happens again, install the Windows updates.
+Este script precisa dela para mudar o Windows.	This script needs it to change Windows.
+Este Windows limita o PowerShell (Constrained Language Mode).	This Windows limits PowerShell (Constrained Language Mode).
+Este Windows só deixa você desligar os Widgets	This Windows only lets you turn off Widgets
+Etapa	Step
+Etapa {0} de {1}	Step {0} of {1}
+ethernet	=
+exclus	=
+exclusao	=
+Exclusão em lugar que vírus costuma usar	Exclusion in a place viruses often use
+exclusão mantida	exclusion kept
+Exclusão que abre a porta para vírus	Exclusion that leaves the door open for viruses
+exclusão removida	exclusion removed
+Exclusão removida. {0}	Exclusion removed. {0}
+exclusoes	=
+Exclusões do Defender	Defender exclusions
+exclusões mantidas	exclusions kept
+exclusões removidas	exclusions removed
+Exclusões suspeitas do Defender	Suspicious Defender exclusions
+Executar	Run
+Executar marcadas	Run selected
+Exemplos: hoje, ontem, 25/12, 25/12 14:30. Se não lembra, digite n. 0 volta.	Examples: today, yesterday, 25/12, 25/12 14:30 (day/month). If you don't remember, type n. 0 goes back.
+Expandir menu	Expand menu
+Explica muita travada de quem joga no Wi-Fi.	Explains a lot of stutter when playing over Wi-Fi.
+explicacao	=
+explorer	=
+exportar	export
+Exportar pacote	Export package
+Extensão	Extension
+Extensions	=
+eye	=
+F1 M0 416L0 120c0-13.3 10.7-24 24-24s24 10.7 24 24l0 288c0 13.3 10.7 24 24 24s24-10.7 24-24L96 96c0-35.3 28.7-64 64-64l288 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64zM160 128l0 64c0 17.7 14.3 32 32 32l64 0c17.7 0 32-14.3 32-32l0-64c0-17.7-14.3-32-32-32l-64 0c-17.7 0-32 14.3-32 32zm24 240c-13.3 0-24 10.7-24 24s10.7 24 24 24l240 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-240 0zm-24-72c0 13.3 10.7 24 24 24l240 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-240 0c-13.3 0-24 10.7-24 24zM360 176c-13.3 0-24 10.7-24 24s10.7 24 24 24l64 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-64 0z	=
+F1 M0 64C0 28.7 28.7 0 64 0L213.5 0c17 0 33.3 6.7 45.3 18.7L365.3 125.3c12 12 18.7 28.3 18.7 45.3L384 448c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 64zm208-5.5l0 93.5c0 13.3 10.7 24 24 24L325.5 176 208 58.5zM120 256c-13.3 0-24 10.7-24 24s10.7 24 24 24l144 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-144 0zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24l144 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-144 0z	=
+F1 M133.8 36.3c10.9 7.6 13.5 22.6 5.9 33.4l-56 80c-4.1 5.8-10.5 9.5-17.6 10.1S52 158 47 153L7 113C-2.3 103.6-2.3 88.4 7 79S31.6 69.7 41 79l19.8 19.8 39.6-56.6c7.6-10.9 22.6-13.5 33.4-5.9zm0 160c10.9 7.6 13.5 22.6 5.9 33.4l-56 80c-4.1 5.8-10.5 9.5-17.6 10.1S52 318 47 313L7 273c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l19.8 19.8 39.6-56.6c7.6-10.9 22.6-13.5 33.4-5.9zM224 96c0-17.7 14.3-32 32-32l224 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-224 0c-17.7 0-32-14.3-32-32zm0 160c0-17.7 14.3-32 32-32l224 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-224 0c-17.7 0-32-14.3-32-32zM160 416c0-17.7 14.3-32 32-32l288 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-288 0c-17.7 0-32-14.3-32-32zM64 376a40 40 0 1 1 0 80 40 40 0 1 1 0-80z	=
+F1 M136.7 5.9L128 32 32 32C14.3 32 0 46.3 0 64S14.3 96 32 96l384 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-96 0-8.7-26.1C306.9-7.2 294.7-16 280.9-16L167.1-16c-13.8 0-26 8.8-30.4 21.9zM416 144L32 144 53.1 467.1C54.7 492.4 75.7 512 101 512L347 512c25.3 0 46.3-19.6 47.9-44.9L416 144z	=
+F1 M160 32l0 80 128 0 0-80c0-17.7-14.3-32-32-32L192 0c-17.7 0-32 14.3-32 32zm0 128c-53 0-96 43-96 96l0 208c0 26.5 21.5 48 48 48l224 0c26.5 0 48-21.5 48-48l0-208c0-53-43-96-96-96l-128 0zm64 96a80 80 0 1 1 0 160 80 80 0 1 1 0-160zM448 48c0-1.4-1-3-2.2-3.6L416 32 403.6 2.2C403 1 401.4 0 400 0s-3 1-3.6 2.2L384 32 354.2 44.4c-1.2 .6-2.2 2.2-2.2 3.6 0 1.4 1 3 2.2 3.6L384 64 396.4 93.8C397 95 398.6 96 400 96s3-1 3.6-2.2L416 64 445.8 51.6C447 51 448 49.4 448 48zm76.4 45.8C525 95 526.6 96 528 96s3-1 3.6-2.2L544 64 573.8 51.6c1.2-.6 2.2-2.2 2.2-3.6 0-1.4-1-3-2.2-3.6L544 32 531.6 2.2C531 1 529.4 0 528 0s-3 1-3.6 2.2L512 32 482.2 44.4c-1.2 .6-2.2 2.2-2.2 3.6 0 1.4 1 3 2.2 3.6L512 64 524.4 93.8zm7.2 100.4c-.6-1.2-2.2-2.2-3.6-2.2s-3 1-3.6 2.2L512 224 482.2 236.4c-1.2 .6-2.2 2.2-2.2 3.6 0 1.4 1 3 2.2 3.6L512 256 524.4 285.8c.6 1.2 2.2 2.2 3.6 2.2s3-1 3.6-2.2L544 256 573.8 243.6c1.2-.6 2.2-2.2 2.2-3.6 0-1.4-1-3-2.2-3.6L544 224 531.6 194.2zM512 144c0-1.4-1-3-2.2-3.6L480 128 467.6 98.2C467 97 465.4 96 464 96s-3 1-3.6 2.2L448 128 418.2 140.4c-1.2 .6-2.2 2.2-2.2 3.6 0 1.4 1 3 2.2 3.6L448 160 460.4 189.8c.6 1.2 2.2 2.2 3.6 2.2s3-1 3.6-2.2L480 160 509.8 147.6c1.2-.6 2.2-2.2 2.2-3.6z	=
+F1 M160 96c17.7 0 32-14.3 32-32s-14.3-32-32-32L96 32C43 32 0 75 0 128L0 384c0 53 43 96 96 96l64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0c-17.7 0-32-14.3-32-32l0-256c0-17.7 14.3-32 32-32l64 0zM502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-128-128c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 192 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l210.7 0-73.4 73.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l128-128z	=
+F1 M168.5 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l32 0 0 25.3c-108 11.9-192 103.5-192 214.7 0 119.3 96.7 216 216 216s216-96.7 216-216c0-39.8-10.8-77.1-29.6-109.2l28.2-28.2c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-23.4 23.4c-32.9-30.2-75.2-50.3-122-55.5l0-25.3 32 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-112 0zm80 184l0 104c0 13.3-10.7 24-24 24s-24-10.7-24-24l0-104c0-13.3 10.7-24 24-24s24 10.7 24 24z	=
+F1 M178.5 416l123 0 65.3-65.3-173.5-173.5-126.7 126.7 112 112zM224 480l-45.5 0c-17 0-33.3-6.7-45.3-18.7L17 345C6.1 334.1 0 319.4 0 304s6.1-30.1 17-41L263 17C273.9 6.1 288.6 0 304 0s30.1 6.1 41 17L527 199c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41l-135 135 120 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-288 0z	=
+F1 M192 96c0-53 43-96 96-96s96 43 96 96l0 3.6c0 15.7-12.7 28.4-28.4 28.4l-135.1 0c-15.7 0-28.4-12.7-28.4-28.4l0-3.6zm345.6 12.8c10.6 14.1 7.7 34.2-6.4 44.8l-97.8 73.3c5.3 8.9 9.3 18.7 11.8 29.1l98.8 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-96 0 0 32c0 2.6-.1 5.3-.2 7.9l83.4 62.5c14.1 10.6 17 30.7 6.4 44.8s-30.7 17-44.8 6.4l-63.1-47.3c-23.2 44.2-66.5 76.2-117.7 83.9L312 280c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 230.2c-51.2-7.7-94.5-39.7-117.7-83.9L83.2 473.6c-14.1 10.6-34.2 7.7-44.8-6.4s-7.7-34.2 6.4-44.8l83.4-62.5c-.1-2.6-.2-5.2-.2-7.9l0-32-96 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l98.8 0c2.5-10.4 6.5-20.2 11.8-29.1L44.8 153.6c-14.1-10.6-17-30.7-6.4-44.8s30.7-17 44.8-6.4L192 184c12.3-5.1 25.8-8 40-8l112 0c14.2 0 27.7 2.8 40 8l108.8-81.6c14.1-10.6 34.2-7.7 44.8 6.4z	=
+F1 M195.1 9.5C198.1-5.3 211.2-16 226.4-16l59.8 0c15.2 0 28.3 10.7 31.3 25.5L332 79.5c14.1 6 27.3 13.7 39.3 22.8l67.8-22.5c14.4-4.8 30.2 1.2 37.8 14.4l29.9 51.8c7.6 13.2 4.9 29.8-6.5 39.9L447 233.3c.9 7.4 1.3 15 1.3 22.7s-.5 15.3-1.3 22.7l53.4 47.5c11.4 10.1 14 26.8 6.5 39.9l-29.9 51.8c-7.6 13.1-23.4 19.2-37.8 14.4l-67.8-22.5c-12.1 9.1-25.3 16.7-39.3 22.8l-14.4 69.9c-3.1 14.9-16.2 25.5-31.3 25.5l-59.8 0c-15.2 0-28.3-10.7-31.3-25.5l-14.4-69.9c-14.1-6-27.2-13.7-39.3-22.8L73.5 432.3c-14.4 4.8-30.2-1.2-37.8-14.4L5.8 366.1c-7.6-13.2-4.9-29.8 6.5-39.9l53.4-47.5c-.9-7.4-1.3-15-1.3-22.7s.5-15.3 1.3-22.7L12.3 185.8c-11.4-10.1-14-26.8-6.5-39.9L35.7 94.1c7.6-13.2 23.4-19.2 37.8-14.4l67.8 22.5c12.1-9.1 25.3-16.7 39.3-22.8L195.1 9.5zM256.3 336a80 80 0 1 0 -.6-160 80 80 0 1 0 .6 160z	=
+F1 M256 0a256 256 0 1 1 0 512 256 256 0 1 1 0-512zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z	=
+F1 M256 0c14.7 0 28.2 8.1 35.2 21l216 400c6.7 12.4 6.4 27.4-.8 39.5S486.1 480 472 480L40 480c-14.1 0-27.2-7.4-34.4-19.5s-7.5-27.1-.8-39.5l216-400c7-12.9 20.5-21 35.2-21zm0 352a32 32 0 1 0 0 64 32 32 0 1 0 0-64zm0-192c-18.2 0-32.7 15.5-31.4 33.7l7.4 104c.9 12.5 11.4 22.3 23.9 22.3 12.6 0 23-9.7 23.9-22.3l7.4-104c1.3-18.2-13.1-33.7-31.4-33.7z	=
+F1 M263.4-27L278.2 9.8 315 24.6c3 1.2 5 4.2 5 7.4s-2 6.2-5 7.4L278.2 54.2 263.4 91c-1.2 3-4.2 5-7.4 5s-6.2-2-7.4-5L233.8 54.2 197 39.4c-3-1.2-5-4.2-5-7.4s2-6.2 5-7.4L233.8 9.8 248.6-27c1.2-3 4.2-5 7.4-5s6.2 2 7.4 5zM110.7 41.7l21.5 50.1 50.1 21.5c5.9 2.5 9.7 8.3 9.7 14.7s-3.8 12.2-9.7 14.7l-50.1 21.5-21.5 50.1c-2.5 5.9-8.3 9.7-14.7 9.7s-12.2-3.8-14.7-9.7L59.8 164.2 9.7 142.7C3.8 140.2 0 134.4 0 128s3.8-12.2 9.7-14.7L59.8 91.8 81.3 41.7C83.8 35.8 89.6 32 96 32s12.2 3.8 14.7 9.7zM464 304c6.4 0 12.2 3.8 14.7 9.7l21.5 50.1 50.1 21.5c5.9 2.5 9.7 8.3 9.7 14.7s-3.8 12.2-9.7 14.7l-50.1 21.5-21.5 50.1c-2.5 5.9-8.3 9.7-14.7 9.7s-12.2-3.8-14.7-9.7l-21.5-50.1-50.1-21.5c-5.9-2.5-9.7-8.3-9.7-14.7s3.8-12.2 9.7-14.7l50.1-21.5 21.5-50.1c2.5-5.9 8.3-9.7 14.7-9.7zM460 0c11 0 21.6 4.4 29.5 12.2l42.3 42.3C539.6 62.4 544 73 544 84s-4.4 21.6-12.2 29.5l-88.2 88.2-101.3-101.3 88.2-88.2C438.4 4.4 449 0 460 0zM44.2 398.5L308.4 134.3 409.7 235.6 145.5 499.8C137.6 507.6 127 512 116 512s-21.6-4.4-29.5-12.2L44.2 457.5C36.4 449.6 32 439 32 428s4.4-21.6 12.2-29.5z	=
+F1 M288 0c0-17.7-14.3-32-32-32S224-17.7 224 0l0 256c0 17.7 14.3 32 32 32s32-14.3 32-32L288 0zM146.3 98.4c14.5-10.1 18-30.1 7.9-44.6s-30.1-18-44.6-7.9C43.4 92.1 0 169 0 256 0 397.4 114.6 512 256 512S512 397.4 512 256c0-87-43.4-163.9-109.7-210.1-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6c49.8 34.8 82.3 92.4 82.3 157.6 0 106-86 192-192 192S64 362 64 256c0-65.2 32.5-122.9 82.3-157.6z	=
+F1 M288 32c-80.8 0-145.5 36.8-192.6 80.6-46.8 43.5-78.1 95.4-93 131.1-3.3 7.9-3.3 16.7 0 24.6 14.9 35.7 46.2 87.7 93 131.1 47.1 43.7 111.8 80.6 192.6 80.6s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1 3.3-7.9 3.3-16.7 0-24.6-14.9-35.7-46.2-87.7-93-131.1-47.1-43.7-111.8-80.6-192.6-80.6zM144 256a144 144 0 1 1 288 0 144 144 0 1 1 -288 0zm144-64c0 35.3-28.7 64-64 64-11.5 0-22.3-3-31.7-8.4-1 10.9-.1 22.1 2.9 33.2 13.7 51.2 66.4 81.6 117.6 67.9s81.6-66.4 67.9-117.6c-12.2-45.7-55.5-74.8-101.1-70.8 5.3 9.3 8.4 20.1 8.4 31.7z	=
+F1 M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z	=
+F1 M296 40c0-22.1-17.9-40-40-40s-40 17.9-40 40c0 44.1-53.3 66.1-84.5 35-15.6-15.6-40.9-15.6-56.6 0s-15.6 40.9 0 56.6c31.2 31.2 9.1 84.5-35 84.5-22.1 0-40 17.9-40 40s17.9 40 40 40c44.1 0 66.1 53.3 35 84.5-15.6 15.6-15.6 40.9 0 56.6s40.9 15.6 56.6 0c31.2-31.2 84.5-9.1 84.5 35 0 22.1 17.9 40 40 40s40-17.9 40-40c0-44.1 53.3-66.1 84.5-35 15.6 15.6 40.9 15.6 56.6 0s15.6-40.9 0-56.6c-31.2-31.2-9.1-84.5 35-84.5 22.1 0 40-17.9 40-40s-17.9-40-40-40c-44.1 0-66.1-53.3-35-84.5 15.6-15.6 15.6-40.9 0-56.6s-40.9-15.6-56.6 0C349.3 106.1 296 84.1 296 40zM160 224a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm160 32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z	=
+F1 M30.7 72.3C37.6 48.4 59.5 32 84.4 32l344 0c24.9 0 46.8 16.4 53.8 40.3l23.4 80.2c12.8 43.7-20.1 87.5-65.6 87.5-26.3 0-49.4-14.9-60.8-37.1-11.6 21.9-34.6 37.1-61.4 37.1-26.6 0-49.7-15-61.3-37-11.6 22-34.7 37-61.3 37-26.8 0-49.8-15.1-61.4-37.1-11.4 22.1-34.5 37.1-60.8 37.1-45.6 0-78.4-43.7-65.6-87.5L30.7 72.3zM96.4 352l320 0 0-66.4c7.6 1.6 15.5 2.4 23.5 2.4 14.3 0 28-2.6 40.5-7.2l0 151.2c0 26.5-21.5 48-48 48l-352 0c-26.5 0-48-21.5-48-48l0-151.2c12.5 4.6 26.1 7.2 40.5 7.2 8.1 0 15.9-.8 23.5-2.4l0 66.4z	=
+F1 M335.1 16c20.7 0 40.1 10 52.1 26.8l48.9 68.5c7.7 10.8 11.9 23.9 11.9 37.2L448 416c0 35.3-28.7 64-64 64l-320 0-6.5-.3C25.2 476.4 0 449.1 0 416L0 148.5c0-11.7 3.2-23.1 9.2-33l2.7-4.2 48.9-68.5c10.5-14.7 26.7-24.2 44.4-26.3l7.7-.5 222.1 0zM248 128l121.3 0-34.3-48-87.1 0 0 48zM78.7 128l121.3 0 0-48-87.1 0-34.3 48z	=
+F1 M351.9 280l-190.9 0c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zM160.9 232l190.9 0C349 167.5 334.7 108.1 314.4 64.6 303 40.2 290.7 22.8 279.3 12.2 268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4zm-48 0C116.4 146.4 138.5 66.9 170.8 14.7 78.7 47.3 10.9 131.2 1.5 232l111.4 0zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3L1.5 280zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3l-111.4 0zm111.4-48C501.9 131.2 434.1 47.3 342 14.7 374.3 66.9 396.4 146.4 399.9 232l111.4 0z	=
+F1 M40 48C26.7 48 16 58.7 16 72l0 48c0 13.3 10.7 24 24 24l48 0c13.3 0 24-10.7 24-24l0-48c0-13.3-10.7-24-24-24L40 48zM192 64c-17.7 0-32 14.3-32 32s14.3 32 32 32l288 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L192 64zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32l288 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-288 0zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32l288 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-288 0zM16 232l0 48c0 13.3 10.7 24 24 24l48 0c13.3 0 24-10.7 24-24l0-48c0-13.3-10.7-24-24-24l-48 0c-13.3 0-24 10.7-24 24zM40 368c-13.3 0-24 10.7-24 24l0 48c0 13.3 10.7 24 24 24l48 0c13.3 0 24-10.7 24-24l0-48c0-13.3-10.7-24-24-24l-48 0z	=
+F1 M448 64c106 0 192 86 192 192S554 448 448 448l-256 0C86 448 0 362 0 256S86 64 192 64l256 0zM192 176c-13.3 0-24 10.7-24 24l0 32-32 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l32 0 0 32c0 13.3 10.7 24 24 24s24-10.7 24-24l0-32 32 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-32 0 0-32c0-13.3-10.7-24-24-24zm240 96a32 32 0 1 0 0 64 32 32 0 1 0 0-64zm64-96a32 32 0 1 0 0 64 32 32 0 1 0 0-64z	=
+F1 M488 56c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 400c0 13.3 10.7 24 24 24s24-10.7 24-24l0-400zM360 128c-13.3 0-24 10.7-24 24l0 304c0 13.3 10.7 24 24 24s24-10.7 24-24l0-304c0-13.3-10.7-24-24-24zM280 248c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 208c0 13.3 10.7 24 24 24s24-10.7 24-24l0-208zM152 320c-13.3 0-24 10.7-24 24l0 112c0 13.3 10.7 24 24 24s24-10.7 24-24l0-112c0-13.3-10.7-24-24-24zM48 384c-13.3 0-24 10.7-24 24l0 48c0 13.3 10.7 24 24 24s24-10.7 24-24l0-48c0-13.3-10.7-24-24-24z	=
+F1 M512 96L160 96c0-35.3 28.7-64 64-64l288 0c35.3 0 64 28.7 64 64l0 192c0 35.3-28.7 64-64 64l-48 0 0-64 48 0 0-192zM0 224c0-35.3 28.7-64 64-64l288 0c35.3 0 64 28.7 64 64l0 192c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 224zm64 40c0 13.3 10.7 24 24 24l240 0c13.3 0 24-10.7 24-24s-10.7-24-24-24L88 240c-13.3 0-24 10.7-24 24z	=
+F1 M56 225.6L32.4 296.2 32.4 96c0-35.3 28.7-64 64-64l138.7 0c13.8 0 27.3 4.5 38.4 12.8l38.4 28.8c5.5 4.2 12.3 6.4 19.2 6.4l117.3 0c35.3 0 64 28.7 64 64l0 16-365.4 0c-41.3 0-78 26.4-91.1 65.6zM477.8 448L99 448c-32.8 0-55.9-32.1-45.5-63.2l48-144C108 221.2 126.4 208 147 208l378.8 0c32.8 0 55.9 32.1 45.5 63.2l-48 144c-6.5 19.6-24.9 32.8-45.5 32.8z	=
+F1 M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64L0 400c0 44.2 35.8 80 80 80l400 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 416c-8.8 0-16-7.2-16-16L64 64zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7 262.6 153.4c-12.5-12.5-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l73.4-73.4 57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z	=
+F1 M70.8-6.7c5.4-5.4 13.8-6.2 20.2-2L209.9 70.5c8.9 5.9 14.2 15.9 14.2 26.6l0 49.6 90.8 90.8c33.3-15 73.9-8.9 101.2 18.5L542.2 382.1c18.7 18.7 18.7 49.1 0 67.9l-60.1 60.1c-18.7 18.7-49.1 18.7-67.9 0L288.1 384c-27.4-27.4-33.5-67.9-18.5-101.2l-90.8-90.8-49.6 0c-10.7 0-20.7-5.3-26.6-14.2L23.4 58.9c-4.2-6.3-3.4-14.8 2-20.2L70.8-6.7zm145 303.5c-6.3 36.9 2.3 75.9 26.2 107.2l-94.9 95c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8l135.4-135.5 35.2 35.1zM384.1 0c20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1L388.8 91.3c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l56.7-56.7c7.6-7.5 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 43.2-17.2 82.3-45 111.1l-49.1-49.1c-33.1-33-78.5-45.7-121.1-38.4l-56.8-56.8 0-29.7-.2-5c-.8-12.4-4.4-24.3-10.5-34.9 29.4-35 73.4-57.2 122.7-57.3z	=
+F1 M96 64c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64L96 64zM464 336l73.5 58.8c4.2 3.4 9.4 5.2 14.8 5.2 13.1 0 23.7-10.6 23.7-23.7l0-240.6c0-13.1-10.6-23.7-23.7-23.7-5.4 0-10.6 1.8-14.8 5.2L464 176 464 336z	=
+F11 também liga e desliga a tela cheia.	F11 also turns full screen on and off.
+fabricante	manufacturer
+Facebook	=
+Faixa: {0} GHz	Band: {0} GHz
+Falha em {0}: {1}	Failure in {0}: {1}
+FALHA: {0} | {1}	FAILED: {0} | {1}
+falhou	failed
+Falhou	Failed
+Falhou: {0}. {1}	Failed: {0}. {1}
+Falta a permissão de administrador.	Administrator permission is missing.
+Falta neste Windows uma ferramenta que este passo usa.	This Windows is missing a tool that this step uses.
+Falta reiniciar o PC para terminar	Restart the PC to finish
+Falta reiniciar para terminar o reparo.	Restart to finish the repair.
+Faltou memória RAM: menos de 1 GB livre em boa parte do tempo.	RAM ran short: less than 1 GB free for much of the time.
+FAQ: https://github.com/devchell/pack-windows/blob/main/docs/FAQ.md#	FAQ: https://github.com/devchell/pack-windows/blob/main/docs/FAQ.en.md#
+Faz	Does
+Faz de uma vez os passos 8, 9, 10, 12, 13, 14 e 15.	Runs steps 8, 9, 10, 12, 13, 14 and 15 at once.
+Fecha a brecha que vírus e minerador usam para se esconder.	Closes the gap viruses and miners use to hide.
+fechado	closed
+Fechado à força: {0}	Force closed: {0}
+Fechado: {0}	Closed: {0}
+Fechar	Close
+fechar	close
+fechar programas	close programs
+Fechar programas pesados	Close heavy programs
+Fechar programas que você escolher	Close programs you choose
+Feche o navegador e outros programas que não estiver usando.	Close the browser and other programs you are not using.
+Feche o Pack Windows, abra de novo e aceite o aviso do Windows.	Close Pack Windows, open it again and accept the Windows prompt.
+Feche o que não estiver usando antes do jogo. O pacote Processos e boot mostra o que mais pesa.	Close what you are not using before the game. The Processes and boot pack shows what weighs the most.
+Feche os outros programas e rode de novo. Se não resolver, reinicie o PC.	Close the other programs and run again. If that does not help, restart the PC.
+Feche pelo próprio programa ou reinicie o PC.	Close it from the program itself or restart the PC.
+Feche programas e confira se há espaço livre no disco do Windows.	Close programs and check that there is free space on the Windows disk.
+Feito	Done
+feito	done
+Feito e conferido: {0}	Done and checked: {0}
+Feito: {0}	Done: {0}
+Ferramenta de remoção da Microsoft, só leitura	Microsoft removal tool, read-only
+Ferramenta de reparo do Windows (DismHost) trabalhando	Windows repair tool (DismHost) working
+Fica sem rede até reiniciar. O Wi-Fi pode pedir a senha de novo.	No network until you restart. Wi-Fi may ask for the password again.
+ficaram	stayed
+Ficaram leves porque	They stayed light because
+ficou	stayed
+fila	queue
+Fila de {0} itens	Queue of {0} items
+Fila de {0} opções	Queue of {0} options
+file (.+?)(;.*| from store.*)?$	=
+Filmes e TV	Movies & TV
+firefox	=
+Fixed	=
+Float	=
+forcado	=
+Forçar o fechamento? Você perde o que não foi salvo nele.	Force it to close? You lose whatever is not saved in it.
+formato	format
+forte	strong
+fps	=
+FPS: não li {0}. {1}	FPS: could not read {0}. {1}
+Fraco	Weak
+gamepad	=
+Gasta mais luz e esquenta mais. Em notebook, use só na tomada: a bateria acaba bem mais rápido.	Uses more power and runs hotter. On a laptop, use it only plugged in: the battery runs out much faster.
+Gatilho escondido do Windows que abre um programa	Hidden Windows trigger that opens a program
+Gatilho escondido do Windows que roda um script	Hidden Windows trigger that runs a script
+Gatilho WMI	WMI trigger
+gear	=
+Gerenciador aberto	Task Manager open
+Gerenciador fechado	Task Manager closed
+globe	=
+Google	=
+Gpu	=
+gpus	=
+gravação	recording
+Grave	Serious
+Gray	=
+Green	=
+grupo desconhecido	unknown group
+há {0}	{0} ago
+Há pontos criados no mesmo dia do problema. Se você lembra a hora, tente de novo com ela.	There are points created on the same day as the problem. If you remember the time, try again with it.
+hardware: processador, memória, fonte ou overclock	hardware: processor, memory, power supply or overclock
+Hashes for file member	=
+Healthy	=
+historico	=
+Histórico do Defender não lido: {0}	Defender history not read: {0}
+hoje	today
+hosts	=
+Hosts, proxy e DNS	Hosts, proxy and DNS
+house	=
+Hub de Comentários	Feedback Hub
+Id	=
+ignoradas	skipped
+Ignorar	Ignore
+Image File Execution Options	=
+Impacto	Impact
+Impacto: {0}	Impact: {0}
+Impedir aplicativos da Loja em segundo plano	Stop Store apps from running in the background
+incerto	uncertain
+inicia sozinho	starts on its own
+iniciar	start
+inicio	=
+Início	Home
+Início. {0}	Start. {0}
+Instalação de driver	Driver installation
+Instalação de programa	Program installation
+instalado	installed
+Instalado em	Installed on
+Instalador do Windows (TiWorker) trabalhando	Windows installer (TiWorker) working
+Instalador do Windows (TrustedInstaller) trabalhando	Windows installer (TrustedInstaller) working
+Instale o driver pelo Windows Update ou pelo site do fabricante. Evite programas que "atualizam todos os drivers".	Install the driver through Windows Update or the manufacturer's site. Avoid programs that "update all drivers".
+int	=
+Intel Core	=
+interface	=
+Internet	=
+Internet lenta? Feche o que estiver baixando ou enviando arquivo. Não reconhece algum? Use o pack Segurança.	Slow internet? Close whatever is downloading or uploading files. Don't recognize one? Use the Security pack.
+ip	=
+ip e dns de antes	previous ip and dns
+IP e DNS devolvidos	IP and DNS restored
+Isso combina com calor. Limpe a poeira e meça de novo.	That points to heat. Clean out the dust and measure again.
+Isso é comum e não é defeito. "Ver o que abre com o Windows" mostra o que abre junto.	That is common and not a fault. "See what opens with Windows" shows what starts with it.
+Isso é comum em PC de escola ou empresa. Também acontece depois de alguns "otimizadores". Nada foi alterado.	This is common on school or company PCs. It also happens after some "optimizers". Nothing was changed.
+Isso faz site demorar ou não abrir. Reinicie o roteador e rode de novo.	This makes sites slow or fail to open. Restart the router and run again.
+Isso não garante que o disco esteja saudável por dentro. O script de Diagnóstico mostra o que o disco informa sobre a própria saúde.	This does not guarantee the disk is healthy inside. The Diagnostics script shows what the disk reports about its own health.
+Item	=
+item	=
+item grave	serious item
+item lento	slow item
+item não pôde ser verificado	item could not be checked
+itens	items
+itens graves	serious items
+itens lentos	slow items
+Itens lentos do boot: {0}	Slow boot items: {0}
+itens não puderam ser verificados	items could not be checked
+já está desligado	is already off
+já estão desligados	are already off
+Já estava assim. Não precisei mudar nada.	It was already like that. I did not need to change anything.
+Já fechou?	Have you closed it?
+Janela	Window
+jogo	game
+jogos? em janela	=
+juntar	=
+Lê o comando que abriu cada programa e procura termos de mineração e comandos disfarçados.	Reads the command that started each program and looks for mining terms and disguised commands.
+Lê os erros que o Windows anotou nos últimos {0} dias e agrupa os repetidos.	Reads the errors Windows logged in the last {0} days and groups the repeated ones.
+Lê os tempos que o próprio Windows anotou nas últimas vezes que o PC ligou e o que ele achou lento.	Reads the times Windows itself recorded the last few times the PC started, and what it found slow.
+Lê uso, velocidade e temperatura a cada 4 segundos, por até 15 minutos, com o programa que fica lento aberto.	Reads usage, speed and temperature every 4 seconds, for up to 15 minutes, while the slow program is open.
+Lendo	Reading
+Lendo a lista do Windows...	Reading the Windows list...
+Lendo as exclusões...	Reading the exclusions...
+Lendo o seu PC. Isso leva alguns segundos.	Reading your PC. This takes a few seconds.
+Lendo os comandos...	Reading the commands...
+lento	slow
+Ler	Read
+Ler de novo	Read again
+letra	letter
+Leva 13 minutos. Deixe o PC parado.	Takes 13 minutes. Leave the PC idle.
+Leva alguns minutos.	Takes a few minutes.
+Leva até alguns minutos e usa espaço já reservado no disco.	Takes up to a few minutes and uses space already reserved on the disk.
+Leva poucos minutos e usa a internet.	Takes a few minutes and uses the internet.
+Leva segundos.	Takes seconds.
+Leva um ou dois minutos.	Takes a minute or two.
+leve	light
+Leves	Light
+leves	light
+Libera espaço no disco. Não muda o desempenho.	Frees up disk space. Does not change performance.
+Libera memória e processador na hora.	Frees up memory and processor right away.
+Libera placa de vídeo e disco durante o jogo. Só faz diferença se a gravação estava ligada.	Frees up the graphics card and disk while you play. It only matters if recording was on.
+Libera pouco espaço. Não muda o desempenho.	Frees up little space. Does not change performance.
+Libera um pouco de memória e processador.	Frees up a little memory and processor.
+Liberar espaço no disco	Free up disk space
+Libere espaço antes da próxima atualização grande do Windows.	Free up space before the next big Windows update.
+Libere espaço e tente de novo.	Free up space and try again.
+Libere espaço no disco do Windows e rode de novo.	Free up space on the Windows disk and run it again.
+Libere pelo menos 20 GB. Comece por programas e vídeos que você não usa.	Free up at least 20 GB. Start with programs and videos you do not use.
+lido	read
+Liga a "Otimização para jogos em janela" do Windows 11. Jogos DirectX 10 e 11 em janela ou janela sem borda passam a usar o modo mais novo de mostrar a imagem.	Turns on "Optimizations for windowed games" in Windows 11. DirectX 10 and 11 games in a window or borderless window start using the newer way of showing the image.
+Liga o Modo de Jogo do Windows, que dá prioridade ao jogo e segura tarefas de fundo enquanto você joga.	Turns on Windows Game Mode, which gives priority to the game and holds back background tasks while you play.
+ligacao	=
+Ligar o Modo de Jogo	Turn on Game Mode
+Ligue em Segurança do Windows. Ela impede que um vírus desligue o antivírus.	Turn it on in Windows Security. It stops a virus from turning off the antivirus.
+Ligue na tomada antes de jogar. Na bateria, processador e placa de vídeo andam mais devagar.	Plug it in before playing. On battery, the processor and graphics card run slower.
+Ligue o carregador e tente de novo.	Connect the charger and try again.
+Lim	=
+Limite médio: {0}%.	Average limit: {0}%.
+limpa	clean
+Limpando	Cleaning
+Limpar as tabelas da rede local	Clear the local network tables
+Limpar o cache de DNS	Clear the DNS cache
+Limpar: {0}{1}	Clean: {0}{1}
+Limpe a poeira e confira se as ventoinhas giram. Em notebook, veja também a pasta térmica.	Clean off the dust and check that the fans spin. On a laptop, check the thermal paste too.
+Limpe a poeira e melhore a entrada de ar do gabinete.	Clean off the dust and improve the airflow into the case.
+Limpeza	Cleanup
+limpeza	cleanup
+Limpeza de disco do Windows trabalhando	Windows Disk Cleanup working
+Limpeza: {0} (sem volta)	Cleanup: {0} (cannot be undone)
+limpo	clean
+linha	line
+Linha ilegível no diário, ignorada.	Unreadable line in the log, skipped.
+list	=
+lista	list
+Lista as pastas, os arquivos e os programas que o Defender foi mandado ignorar.	Lists the folders, files and programs Defender was told to ignore.
+Lista de vírus atualizada	Virus list updated
+Lista de vírus atualizada ({0})	Virus list updated ({0})
+Lista de vírus com {0} dias	Virus list is {0} days old
+Lista o que o antivírus foi mandado ignorar.	Lists what the antivirus was told to ignore.
+Lista os programas abertos na sua conta. Você marca quais fechar, e eu peço a cada um que feche do jeito normal, como clicar no X.	Lists the programs open in your account. You tick which ones to close, and I ask each one to close the normal way, as if you clicked the X.
+Lista os programas com conexão aberta e quantas cada um tem.	Lists the programs with an open connection and how many each one has.
+Lista os programas que abrem quando você entra na conta e mostra quais já estão desligados.	Lists the programs that open when you sign in and shows which ones are already turned off.
+Lista programas e atualizações dos últimos {0} dias.	Lists programs and updates from the last {0} days.
+livre	free
+livres	free
+livres de	free of
+local	=
+Logo	=
+logs	=
+loja	store
+Low	=
+lugar	place
+lugares	places
+M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM256 416c35.3 0 64-28.7 64-64 0-16.2-6-31.1-16-42.3l69.5-138.9c5.9-11.9 1.1-26.3-10.7-32.2s-26.3-1.1-32.2 10.7L261.1 288.2c-1.7-.1-3.4-.2-5.1-.2-35.3 0-64 28.7-64 64s28.7 64 64 64zM176 144a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM96 288a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm352-32a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z	=
+M128 320L24.5 320c-24.9 0-40.2-27.1-27.4-48.5L50 183.3C58.7 168.8 74.3 160 91.2 160l95 0c76.1-128.9 189.6-135.4 265.5-124.3 12.8 1.9 22.8 11.9 24.6 24.6 11.1 75.9 4.6 189.4-124.3 265.5l0 95c0 16.9-8.8 32.5-23.3 41.2l-88.2 52.9c-21.3 12.8-48.5-2.6-48.5-27.4L192 384c0-35.3-28.7-64-64-64l-.1 0zM400 160a48 48 0 1 0 -96 0 48 48 0 1 0 96 0z	=
+M176 24c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 40c-35.3 0-64 28.7-64 64l-40 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l40 0 0 56-40 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l40 0 0 56-40 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l40 0c0 35.3 28.7 64 64 64l0 40c0 13.3 10.7 24 24 24s24-10.7 24-24l0-40 56 0 0 40c0 13.3 10.7 24 24 24s24-10.7 24-24l0-40 56 0 0 40c0 13.3 10.7 24 24 24s24-10.7 24-24l0-40c35.3 0 64-28.7 64-64l40 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-40 0 0-56 40 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-40 0 0-56 40 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-40 0c0-35.3-28.7-64-64-64l0-40c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 40-56 0 0-40c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 40-56 0 0-40zM160 128l192 0c17.7 0 32 14.3 32 32l0 192c0 17.7-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32l0-192c0-17.7 14.3-32 32-32zm16 48l0 160 160 0 0-160-160 0z	=
+M248 88l80 0 0 48-80 0 0-48zm-8-56c-26.5 0-48 21.5-48 48l0 64c0 26.5 21.5 48 48 48l16 0 0 32-224 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0 0 32-16 0c-26.5 0-48 21.5-48 48l0 64c0 26.5 21.5 48 48 48l96 0c26.5 0 48-21.5 48-48l0-64c0-26.5-21.5-48-48-48l-16 0 0-32 192 0 0 32-16 0c-26.5 0-48 21.5-48 48l0 64c0 26.5 21.5 48 48 48l96 0c26.5 0 48-21.5 48-48l0-64c0-26.5-21.5-48-48-48l-16 0 0-32 96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-224 0 0-32 16 0c26.5 0 48-21.5 48-48l0-64c0-26.5-21.5-48-48-48l-96 0zM448 376l8 0 0 48-80 0 0-48 72 0zm-256 0l8 0 0 48-80 0 0-48 72 0z	=
+M256 0c4.6 0 9.2 1 13.4 2.9L457.8 82.8c22 9.3 38.4 31 38.3 57.2-.5 99.2-41.3 280.7-213.6 363.2-16.7 8-36.1 8-52.8 0-172.4-82.5-213.1-264-213.6-363.2-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.9 1 251.4 0 256 0zm0 66.8l0 378.1c138-66.8 175.1-214.8 176-303.4l-176-74.6 0 0z	=
+M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z	=
+M288 64c106 0 192 86 192 192S394 448 288 448c-65.2 0-122.9-32.5-157.6-82.3-10.1-14.5-30.1-18-44.6-7.9s-18 30.1-7.9 44.6C124.1 468.6 201 512 288 512 429.4 512 544 397.4 544 256S429.4 0 288 0C202.3 0 126.5 42.1 80 106.7L80 80c0-17.7-14.3-32-32-32S16 62.3 16 80l0 112c0 17.7 14.3 32 32 32l24.6 0c.5 0 1 0 1.5 0l86 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-38.3 0C154.9 102.6 217 64 288 64zm24 88c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 104c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65 0-94.1z	=
+M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z	=
+M32 48C32 21.5 53.5 0 80 0l48 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-32 0 0 128c0 53 43 96 96 96s96-43 96-96l0-128-32 0c-17.7 0-32-14.3-32-32S238.3 0 256 0l48 0c26.5 0 48 21.5 48 48l0 144c0 77.4-55 142-128 156.8l0 19.2c0 61.9 50.1 112 112 112s112-50.1 112-112l0-85.5c-37.3-13.2-64-48.7-64-90.5 0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 85.5c0 97.2-78.8 176-176 176S160 465.2 160 368l0-19.2C87 334 32 269.4 32 192L32 48zM480 224a32 32 0 1 0 0-64 32 32 0 1 0 0 64z	=
+M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z	=
+M448 96l0 256-384 0 0-256 384 0zM64 32C28.7 32 0 60.7 0 96L0 352c0 35.3 28.7 64 64 64l144 0-16 48-72 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l272 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-72 0-16-48 144 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64L64 32z	=
+M560.3 237.2c10.4 11.8 28.3 14.4 41.8 5.5 14.7-9.8 18.7-29.7 8.9-44.4l-48-72c-2.8-4.2-6.6-7.7-11.1-10.2L351.4 4.7c-19.3-10.7-42.8-10.7-62.2 0L88.8 116c-5.4 3-9.7 7.4-12.6 12.8L27.7 218.7c-12.6 23.4-3.8 52.5 19.6 65.1l33 17.7 0 53.3c0 23 12.4 44.3 32.4 55.7l176 99.7c19.6 11.1 43.5 11.1 63.1 0l176-99.7c20.1-11.4 32.4-32.6 32.4-55.7l0-117.5zm-240-9.8L170.2 144 320.3 60.6 470.4 144 320.3 227.4zm-41.5 50.2l-21.3 46.2-165.8-88.8 25.4-47.2 161.7 89.8z	=
+M566.6 54.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192-34.7-34.7c-4.2-4.2-10-6.6-16-6.6-12.5 0-22.6 10.1-22.6 22.6l0 29.1 108.3 108.3 29.1 0c12.5 0 22.6-10.1 22.6-22.6 0-6-2.4-11.8-6.6-16l-34.7-34.7 192-192zM341.1 353.4L222.6 234.9c-42.7-3.7-85.2 11.7-115.8 42.3l-8 8c-22.3 22.3-34.8 52.5-34.8 84 0 6.8 7.1 11.2 13.2 8.2l51.1-25.5c5-2.5 9.5 4.1 5.4 7.9L7.3 473.4C2.7 477.6 0 483.6 0 489.9 0 502.1 9.9 512 22.1 512l173.3 0c38.8 0 75.9-15.4 103.4-42.8 30.6-30.6 45.9-73.1 42.3-115.8z	=
+M64 32C28.7 32 0 60.7 0 96L0 260.1C18.1 247.4 40.2 240 64 240l320 0c23.8 0 45.9 7.4 64 20.1L448 96c0-35.3-28.7-64-64-64L64 32zM448 352c0-35.3-28.7-64-64-64L64 288c-35.3 0-64 28.7-64 64l0 64c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-64zM224 384a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm128-32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z	=
+M64 64C28.7 64 0 92.7 0 128l0 7.4C0 142.2 4.4 148 10.1 151.7 23.3 160.3 32 175.1 32 192s-8.7 31.7-21.9 40.3C4.4 236 0 241.8 0 248.6l0 55.4 512 0 0-55.4c0-6.8-4.4-12.6-10.1-16.3-13.2-8.6-21.9-23.4-21.9-40.3s8.7-31.7 21.9-40.3c5.7-3.7 10.1-9.5 10.1-16.3l0-7.4c0-35.3-28.7-64-64-64L64 64zM512 416l0-64-512 0 0 64c0 17.7 14.3 32 32 32l64 0 0-24c0-13.3 10.7-24 24-24s24 10.7 24 24l0 24 88 0 0-24c0-13.3 10.7-24 24-24s24 10.7 24 24l0 24 88 0 0-24c0-13.3 10.7-24 24-24s24 10.7 24 24l0 24 64 0c17.7 0 32-14.3 32-32zM160 160l0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32s32 14.3 32 32zm128 0l0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32s32 14.3 32 32zm128 0l0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32s32 14.3 32 32z	=
+Manda o Defender verificar Downloads, AppData, Temp, ProgramData e os suspeitos de "O que inicia sozinho". Ele ignora as exclusões de arquivo, abre arquivos compactados e só avisa.	Tells Defender to scan Downloads, AppData, Temp, ProgramData and the suspects from "What starts on its own". It ignores file exclusions, opens compressed files and only reports.
+Mande esta tela em github.com/devchell/pack-windows/issues.	Post this screen at github.com/devchell/pack-windows/issues.
+Mande o código em github.com/devchell/pack-windows/issues. Ele ajuda a achar a causa.	Post the code at github.com/devchell/pack-windows/issues. It helps find the cause.
+Mapas	Maps
+Marca	=
+Marca a correção do disco para a próxima vez que o PC ligar.	Schedules the disk repair for the next time the PC starts.
+Marcando a correção.	Scheduling the repair.
+Marcar a correção?	Schedule the repair?
+Marque o que quiser e clique em Executar marcadas. Elas rodam uma de cada vez, na ordem dos números. As sem caixa rodam sozinhas, com um clique.	Tick what you want and click Run selected. They run one at a time, in number order. The ones without a box run on their own, with one click.
+Marque um ou mais	Tick one or more
+mbox	=
+Mede o tempo de resposta e a perda até o seu roteador e até a internet, ao mesmo tempo, por uns 30 segundos.	Measures response time and packet loss to your router and to the internet at the same time, for about 30 seconds.
+Mede por 5 segundos quanto cada programa usa de processador e de memória e lista os maiores.	Measures for 5 seconds how much processor and memory each program uses and lists the biggest ones.
+Mede processador e placa de vídeo com o Gerenciador de Tarefas fechado e depois aberto.	Measures the processor and graphics card with Task Manager closed and then open.
+Médias da medição	Measurement averages
+Medindo	Measuring
+Medindo os programas	Measuring the programs
+Medindo.	Measuring.
+Médio	Medium
+Médio, se você apagar algo só por causa do alerta. O script não apaga nada.	Medium, if you delete something only because of the alert. The script deletes nothing.
+Médio.	Medium.
+Médio. Confira se você não usa o aplicativo antes de confirmar.	Medium. Check that you do not use the app before confirming.
+Médio. Tire só o que você não reconhece.	Medium. Remove only what you do not recognize.
+Medir (envia testes curtos para fora)	Measure (sends short tests out to the internet)
+Medir a estabilidade por 5 minutos	Measure stability for 5 minutes
+medir a estabilidade|pesados	=
+Medir o PC durante o uso	Measure the PC while in use
+Medir o tempo de inicialização	Measure startup time
+Melhor não desligar. É {0}.	Better not turn it off. It is {0}.
+memoria	=
+Memoria	=
+Memória	Memory
+memória	memory
+Memória liberada: {0}	Memory freed: {0}
+Memória privada não lida; usei a total.	Private memory not read; I used the total.
+memória RAM ou driver	RAM or driver
+memory	=
+Menos atraso entre o mouse e a tela em jogos sem borda. Em tela cheia exclusiva não muda nada.	Less delay between mouse and screen in borderless games. In exclusive full screen it changes nothing.
+menos de 0,1	less than 0.1
+Menos processos do Edge em segundo plano e menos memória usada.	Fewer Edge processes in the background and less memory used.
+menu	=
+Menu aberto	Menu open
+Menu Iniciar mais limpo, um pouco de espaço livre e menos coisa em segundo plano. Não aumenta FPS por si só.	A cleaner Start menu, a bit more free space and less running in the background. It does not raise FPS by itself.
+Menu recolhido	Menu collapsed
+Meu PC	My PC
+meupc	=
+mhz	=
+microchip	=
+Microsoft	=
+Microsoft Family	=
+Microsoft To Do	=
+min	=
+min, parece que o Windows parou. Não desligue o PC agora: mande uma foto desta tela em github.com/devchell/pack-windows/issues.	min, Windows seems to have stopped. Do not turn off the PC now: post a photo of this screen at github.com/devchell/pack-windows/issues.
+min. Ainda pode ser normal: espere mais um pouco e não feche a janela.	min. This can still be normal: wait a bit longer and do not close the window.
+min. Isso é comum, pode deixar rodando.	min. This is common, you can leave it running.
+min. Pode deixar rodando.	min. You can leave it running.
+minerador	miner
+Minerador costuma criar uma exclusão para se esconder.	Miners often create an exclusion to hide.
+Minerador costuma criar uma exclusão para se esconder. Aqui ela aparece.	Miners often create an exclusion to hide. Here it shows up.
+Minerador escondido	Hidden miner
+Minerador precisa voltar depois que o PC reinicia.	A miner needs to come back after the PC restarts.
+Minerador que usa a porta 443 passa despercebido.	A miner that uses port 443 goes unnoticed.
+Minerador: {0} leituras com o Gerenciador fechado, {1} com ele aberto.	Miner: {0} readings with Task Manager closed, {1} with it open.
+Minimizar	Minimize
+minuto	minute
+minutos	minutes
+modelo	model
+modo	mode
+modo de jogo|jogos? em janela	=
+modos do monitor	monitor modes
+Modules	=
+moon	=
+Mostra a força do sinal e se você está na faixa de 2,4 ou de 5 GHz.	Shows the signal strength and whether you are on the 2.4 or 5 GHz band.
+Mostra cada exclusão e pergunta se você quer tirar. Só sai o que você confirmar.	Shows each exclusion and asks whether you want to remove it. Only what you confirm is removed.
+Mostra de onde cada programa vem.	Shows where each program comes from.
+Mostra na hora se o PC está desprotegido.	Shows right away whether the PC is unprotected.
+Mostra o programa que está falando com o servidor.	Shows the program that is talking to the server.
+Mostra o que está segurando o PC: calor, memória, disco ou outro programa.	Shows what is holding the PC back: heat, memory, disk or another program.
+Mostra os aplicativos de uma lista fechada que estão no seu PC e remove os que você escolher, só da sua conta.	Shows the apps from a fixed list that are on your PC and removes the ones you choose, only from your account.
+Mostra os programas que abrem junto com o Windows e desliga os que você escolher. É a mesma chave da aba Inicializar do Gerenciador de Tarefas.	Shows the programs that open with Windows and turns off the ones you choose. It is the same switch as the Startup apps tab in Task Manager.
+Mostra primeiro o que costuma pesar de verdade, como monitor de 144 Hz rodando em 60.	Shows first what usually matters most, like a 144 Hz monitor running at 60.
+Mostra qual programa ou serviço vem falhando.	Shows which program or service keeps failing.
+Mostra se algo está mandando a sua internet para outro lugar.	Shows whether something is sending your internet somewhere else.
+Mostra se existe erro para corrigir.	Shows whether there is an error to fix.
+Mostra se o problema está dentro de casa ou depois do roteador.	Shows whether the problem is inside your home or past the router.
+Mostrar de novo	Show again
+Mostre este relatório ao provedor.	Show this report to your internet provider.
+MRT: código {0}.	MRT: code {0}.
+msedge	=
+msub	=
+Muda muito se o jogo estava abrindo na placa integrada. Se já abria na certa, não muda nada.	It changes a lot if the game was opening on the integrated graphics. If it already opened on the right one, it changes nothing.
+Mudança de configuração	Configuration change
+Mude uma coisa por vez e jogue um pouco. Assim você sabe o que ajudou.	Change one thing at a time and play for a while. That way you know what helped.
+mudou	changed
+Muito baixo.	Very low.
+na fila	in queue
+Na janela nova:	In the new window:
+Na outra página:	On the other page:
+Nada encontrado nestes testes.	Nothing found in these tests.
+Nada encontrado nestes testes. Isso não garante que o PC esteja sem vírus.	Nothing found in these tests. That does not guarantee the PC is free of viruses.
+Nada fecha e nada é desligado sem você escolher na lista.	Nothing closes and nothing is turned off unless you pick it from the list.
+Nada foi alterado. Para reparar agora, responda Sim logo abaixo.	Nothing was changed. To repair now, answer Yes just below.
+Nada foi alterado. Se o PC é da escola ou da empresa, fale com o suporte de TI.	Nothing was changed. If this is a school or company PC, talk to IT support.
+Nada foi apagado. Rode	Nothing was deleted. Run
+Nada mais foi alterado.	Nothing else was changed.
+Nada para desfazer.	Nothing to undo.
+Nada para desfazer: esta opção só lê.	Nothing to undo: this option only reads.
+Nada pedindo atenção	Nothing needs attention
+Nada por aqui. Pode fechar o programa.	Nothing here. You can close the program.
+Nada preocupante encontrado nestes testes.	Nothing worrying found in these tests.
+Nada sai sem você escolher. Loja, Xbox, Edge e atualizações ficam como estão.	Nothing is removed unless you choose it. Store, Xbox, Edge and updates stay as they are.
+name	=
+Name LIKE 'pid[_]{0}[_]%'	=
+Name='explorer.exe' AND SessionId={0}	=
+Não	No
+Não abri o arquivo. Rode "Busca agressiva sem apagar" e peça ajuda em github.com/devchell/pack-windows/issues.	I did not open the file. Run "Aggressive search without deleting" and ask for help at github.com/devchell/pack-windows/issues.
+Não abrir com o Windows: {0}	Do not open with Windows: {0}
+Não achei a pasta {0} junto deste script. Extraia o zip inteiro e abra o Diagnóstico de novo.	I did not find the folder {0} next to this script. Extract the whole zip and open Diagnostics again.
+Não achei esse jogo	I did not find that game
+Não achei nada antigo aqui.	I found nothing old here.
+Não achei nada antigo aqui. Não precisa fazer nada.	I found nothing old here. You do not need to do anything.
+Não achei nenhum programa ligado que eu possa desligar	I found no enabled program that I can turn off
+Não achei nenhum programa seu aberto que dê para fechar	I found no open program of yours that can be closed
+Não achei nenhuma conexão ligada para ver o DNS	I found no active connection to check the DNS
+Não achei os dados que o arquivo .bat salva. Abra o script pelo .bat, não pelo .ps1.	I did not find the data the .bat file saves. Open the script through the .bat, not the .ps1.
+Não achei um programa aberto. Abra o programa que fica lento e volte aqui.	I did not find an open program. Open the program that gets slow and come back here.
+Não apague. Rode "Busca agressiva sem apagar", que já inclui esses arquivos. Se não souber o que é, peça ajuda em github.com/devchell/pack-windows/issues.	Do not delete it. Run "Aggressive search without deleting", which already includes these files. If you do not know what it is, ask for help at github.com/devchell/pack-windows/issues.
+Não clique dentro desta janela: o clique pausa a medição.	Do not click inside this window: a click pauses the measurement.
+Não conheço esse programa pelo nome. A pasta do arquivo costuma dizer de quem ele é.	I do not know this program by name. The file's folder usually tells you whose it is.
+Não consegui abrir:	I could not open:
+Não consegui atualizar a lista de vírus. A verificação vai usar a que já está no PC.	I could not update the virus list. The scan will use the one already on the PC.
+Não consegui conferir a saúde do disco: {0}	I could not check the disk health: {0}
+Não consegui conferir os arquivos em uso. Pode ter mais defeito do que aparece aqui.	I could not check the files in use. There may be more damage than what shows here.
+Não consegui continuar o reparo.	I could not continue the repair.
+Não consegui copiar. Tente de novo.	I could not copy it. Try again.
+Não consegui descobrir qual DNS o seu PC usa.	I could not find out which DNS your PC uses.
+Não consegui fechar: {0}	I could not close: {0}
+Não consegui guardar a configuração atual. Nada foi mudado.	I could not save the current configuration. Nothing was changed.
+Não consegui ler a placa de vídeo	I could not read the graphics card
+Não consegui ler a taxa do monitor	I could not read the monitor refresh rate
+Não consegui ler as conexões	I could not read the connections
+Não consegui ler as exclusões do Defender	I could not read the Defender exclusions
+Não consegui ler esta parte: {0}	I could not read this part: {0}
+Não consegui ler o histórico do Defender	I could not read the Defender history
+Não consegui ler o plano de energia	I could not read the power plan
+Não consegui ler o plano de energia.	I could not read the power plan.
+Não consegui ler o proxy da sua conta	I could not read your account's proxy
+Não consegui ler os pentes de memória	I could not read the memory modules
+Não consegui ler: {0}	I could not read: {0}
+Não consegui ligar a Proteção do Sistema.	I could not turn on System Protection.
+Não consegui ligar a Proteção do Sistema. No menu Iniciar, procure "Criar ponto de restauração" e ligue por lá.	I could not turn on System Protection. In the Start menu, search for "Create a restore point" and turn it on there.
+Não consegui listar os programas abertos	I could not list the open programs
+Não consegui reiniciar:	I could not restart:
+Não consegui saber qual conta do Windows está em uso. {0}	I could not tell which Windows account is in use. {0}
+Não consegui saber se o disco tem BitLocker. Sem essa resposta eu não reinicio o PC.	I could not tell whether the disk has BitLocker. Without that answer I will not restart the PC.
+Não consegui terminar a conferência.	I could not finish the check.
+Não consegui terminar a verificação do disco.	I could not finish checking the disk.
+Não consegui terminar: {0}.	I could not finish: {0}.
+Não dá para atualizar o Defender agora	Defender cannot be updated right now
+Não dá para separar a rede de casa do provedor. Compare com cabo e Wi-Fi.	There is no way to tell your home network apart from the provider. Compare cable and Wi-Fi.
+Não dá para usar o Defender agora	Defender cannot be used right now
+Não desligue o PC no meio. Em notebook, ligue o carregador.	Do not turn off the PC midway. On a laptop, connect the charger.
+Não deu para atualizar. Você continua na versão atual. Baixe a nova em github.com/devchell/pack-windows/releases. Detalhe técnico (PW-APP):	The update failed. You are still on the current version. Download the new one at github.com/devchell/pack-windows/releases. Technical detail (PW-APP):
+Não deu para comparar com o Gerenciador de Tarefas aberto	Could not compare with Task Manager open
+Não deu para comparar os donos de {0}: {1}	Could not compare the owners of {0}: {1}
+Não deu para copiar	Could not copy
+Não deu para salvar o pacote:	Could not save the package:
+Não é o normal. Rode "Busca agressiva sem apagar" e peça ajuda em github.com/devchell/pack-windows/issues.	This is not normal. Run "Aggressive search without deleting" and ask for help at github.com/devchell/pack-windows/issues.
+Não encontra defeito em programas nem em drivers de outras empresas.	It does not find faults in programs or drivers from other companies.
+Não entendi a data, ou ela está no futuro.	I did not understand the date, or it is in the future.
+Não entendi. Tente de novo.	I did not understand. Try again.
+Não existe arquivo hosts, então nenhum site é desviado por ele	There is no hosts file, so no site is redirected by it
+Não existe botão de desfazer. Se você criou um ponto de restauração antes, ele volta uma parte.	There is no undo button. If you created a restore point before, it brings part of it back.
+Não existe ponto anterior a essa data. Restaurar para um ponto mais novo não resolveria o problema.	There is no restore point before that date. Restoring to a newer point would not fix the problem.
+Não feche a janela nem desligue o PC durante o reparo. A barra pode ficar parada por mais de 10 minutos, e isso é normal.	Do not close the window or turn off the PC during the repair. The bar may sit still for more than 10 minutes, and that is normal.
+Não foi desfeito: {0}	Not undone: {0}
+Não há exclusão para remover.	There is no exclusion to remove.
+Não há IP nem DNS fixo guardado	There is no saved fixed IP or DNS
+Não há o que desligar.	There is nothing to turn off.
+Não mede a velocidade de cada um. Alguns programas usam outro tipo de conexão e podem não aparecer.	It does not measure the speed of each one. Some programs use another kind of connection and may not show up.
+Não mede FPS. Para comparar antes e depois, use o contador do próprio jogo.	It does not measure FPS. To compare before and after, use the game's own counter.
+Não mexa no PC durante o teste. A janela do Gerenciador de Tarefas vai abrir sozinha na segunda parte. {0} para terminar antes.	Do not touch the PC during the test. The Task Manager window will open on its own in the second part. {0} to finish early.
+Não muda nada em quem usa IP fixo.	Changes nothing for anyone using a fixed IP.
+Não mudei: {0}	I did not change: {0}
+Não precisa reiniciar para medir.	No need to restart to measure.
+Não precisa, nada é alterado.	Not needed, nothing is changed.
+Não precisa, nada é removido.	Not needed, nothing is removed.
+Não precisa, o script não apaga nada.	Not needed, the script deletes nothing.
+Não precisa, porque nada é alterado.	Not needed, because nothing is changed.
+Não precisa.	Not needed.
+Não precisa. O ponto não muda o funcionamento do PC.	Not needed. The restore point does not change how the PC works.
+Não precisa. O script só confere.	Not needed. The script only checks.
+Não procura vírus. Só lê o que o Windows já sabe.	It does not look for viruses. It only reads what Windows already knows.
+Não prova que o disco está saudável por dentro. Se achar um erro, o Windows guarda essa anotação e pode corrigir sozinho quando o PC reiniciar.	It does not prove the disk is healthy inside. If it finds an error, Windows keeps a note of it and may fix it on its own when the PC restarts.
+Não removi a exclusão {0}: {1}	I did not remove the exclusion {0}: {1}
+não respondeu	did not respond
+Não terminou: {0}	Did not finish: {0}
+Não terminou: {0}. {1}	Did not finish: {0}. {1}
+Não testado	Not tested
+Não testei a verificação em outro formato, então parei aqui.	I have not tested the scan in another format, so I stopped here.
+Não verifica o PC. Com a lista nova, o Defender pode agir sobre algo que antes não conhecia.	It does not scan the PC. With the new list, Defender may act on something it did not know before.
+NÃO VERIFICADO	NOT VERIFIED
+Não vou marcar a correção.	I will not schedule the repair.
+Não. Correção de disco não tem como desfazer.	No. A disk repair cannot be undone.
+Não. O arquivo apagado não volta.	No. A deleted file does not come back.
+Nas cópias que eu tenho, tudo já era automático.	In the copies I have, everything was already automatic.
+Nav	=
+Nele o Windows não cria pontos de restauração. Nada foi alterado.	Windows does not create restore points in it. Nothing was changed.
+Nem o roteador nem a internet responderam.	Neither the router nor the internet responded.
+Nem todo programa informa a data, então pode faltar algum.	Not every program records the date, so some may be missing.
+nenhum	none
+Nenhum	None
+Nenhum antivírus ativo foi encontrado	No active antivirus was found
+Nenhum aplicativo da lista está na sua conta	No app from the list is in your account
+Nenhum arquivo corrompido encontrado nestes testes.	No corrupted file found in these tests.
+Nenhum arquivo saiu.	No file was removed.
+Nenhum erro de hardware anotado em 30 dias.	No hardware error logged in 30 days.
+Nenhum erro de leitura dos discos em 30 dias.	No disk read error in 30 days.
+Nenhum erro de organização encontrado neste disco.	No file system error found on this disk.
+Nenhum gargalo claro durante a medição.	No clear bottleneck during the measurement.
+Nenhum para arquivos e programas.	None for files and programs.
+Nenhum para arquivos e programas. Uma atualização grande do Windows pode ligar de novo.	None for files and programs. A big Windows update may turn it back on.
+Nenhum ponto ainda.	No restore points yet.
+Nenhum ponto ainda. Crie o primeiro no botão ao lado.	No restore points yet. Create the first one with the button next to this.
+Nenhum ponto de restauração	No restore point
+Nenhum programa aberto com comando de mineração	No open program with a mining command
+Nenhum programa com conexão aberta agora.	No program with an open connection right now.
+Nenhum programa com data de instalação nos últimos {0} dias.	No program with an install date in the last {0} days.
+Nenhum programa comum abre com o Windows	No common program opens with Windows
+Nenhum programa está pesando no processador (uso total: {0}%)	No program is weighing on the processor (total usage: {0}%)
+Nenhum programa parou quando o Gerenciador de Tarefas abriu	No program stopped when Task Manager opened
+Nenhum programa sozinho responde por essa queda. O mais provável são tarefas curtas do Windows que acabaram antes da segunda parte. Nenhum programa para remover.	No single program explains this drop. It was most likely short Windows tasks that finished before the second part. No program to remove.
+Nenhum proxy ligado	No proxy turned on
+Nenhum relevante.	None worth mentioning.
+Nenhum servidor de DNS respondeu.	No DNS server responded.
+Nenhum sinal há	No signal for
+Nenhum.	None.
+Nenhum. Eu não fecho nada.	None. I do not close anything.
+Nenhum. Eu não troco o seu DNS.	None. I do not change your DNS.
+Nenhum. Leva segundos.	None. Takes seconds.
+Nenhum. Leva uns 10 segundos.	None. Takes about 10 seconds.
+Nenhum. Não muda nada.	None. Changes nothing.
+Nenhum. O nome da rede não entra no relatório.	None. The network name does not go into the report.
+Nenhum. Só lê e leva alguns segundos.	None. It only reads and takes a few seconds.
+Nenhum. Só lê, não toca no programa.	None. It only reads and does not touch the program.
+Nenhum. Só lê.	None. It only reads.
+Nenhum. Só leitura.	None. Read only.
+Nenhum: só lê.	None: it only reads.
+Nenhuma ameaça no histórico do Defender	No threat in the Defender history
+Nenhuma conexão nas portas comuns de mineração	No connection on the common mining ports
+Nenhuma falha do driver de vídeo em 30 dias.	No graphics driver failure in 30 days.
+Nenhuma pendência ignorada.	No pending item skipped.
+Nenhuma placa de rede conectada.	No network adapter connected.
+Nenhuma tela azul ou desligamento repentino em 30 dias.	No blue screen or sudden shutdown in 30 days.
+Netflix	=
+newspaper	=
+No automático, o programa escolhe conforme o PC.	On automatic, the program chooses based on the PC.
+No dia a dia	Day to day
+no Gerenciador de Dispositivos	in Device Manager
+No modo de segurança o Windows não cria pontos. Reinicie o PC normalmente.	Windows does not create restore points in Safe Mode. Restart the PC normally.
+No Windows 11, isso depende da permissão de localização, em Configurações, Privacidade e segurança.	On Windows 11 this depends on the location permission, under Settings, Privacy & security.
+Nome	Name
+nome	name
+Nome da conta não lido.	Account name not read.
+Nome de programa do Windows fora da pasta do Windows	Windows program name outside the Windows folder
+None	=
+Normal	=
+Notícias	News
+Notícias e Interesses na barra de tarefas	News and interests on the taskbar
+Novo	New
+Ntfs	=
+nucleos	=
+Núcleos e threads	Cores and threads
+núcleos,	cores,
+Número ou caminho do .exe:	Number or path of the .exe:
+Número:	Number:
+nvlddmkm	=
+O .bat e o .ps1 são de versões diferentes. Baixe o .zip de novo e extraia em uma pasta nova.	The .bat and the .ps1 are from different versions. Download the .zip again and extract it into a new folder.
+O {0} avisa que está com problema.	The {0} reports a problem.
+O {0} diz que está saudável.	The {0} says it is healthy.
+O {0} não informa a própria saúde.	The {0} does not report its own health.
+O agendamento de GPU por hardware está ligado	Hardware-accelerated GPU scheduling is on
+O alvo desta alteração não é válido. Não mexi em nada.	The target of this change is not valid. I did not change anything.
+O ambiente de recuperação do Windows está desligado. Sem ele, o PC só reinicia e a verificação não roda.	The Windows recovery environment is off. Without it, the PC just restarts and the scan does not run.
+O antivírus volta a olhar o que você tirar da lista.	The antivirus goes back to checking whatever you remove from the list.
+O aplicativo volta: na hora se os arquivos ainda estão no disco, ou pela Microsoft Store. Os dados dele não voltam.	The app comes back: right away if the files are still on disk, or through the Microsoft Store. Its data does not come back.
+O arquivo {0} tem permissões que eu não reconheço. Parei antes de mudar qualquer coisa.	The file {0} has permissions that I do not recognize. I stopped before changing anything.
+O arquivo baixado é grande demais.	The downloaded file is too big.
+O arquivo baixado não é mais novo que este.	The downloaded file is not newer than this one.
+O arquivo hosts bloqueia {0}	The hosts file blocks {0}
+O arquivo hosts manda {0} para outro endereço	The hosts file sends {0} to another address
+O arquivo hosts mexe com sites de antivírus ou de atualização	The hosts file interferes with antivirus or update sites
+O arquivo hosts não manda nenhum site para fora da sua rede	The hosts file sends no site outside your network
+O arquivo MRT.exe deste PC não tem a assinatura da Microsoft	The MRT.exe file on this PC does not have the Microsoft signature
+O cabo costuma oscilar menos.	A cable usually fluctuates less.
+O conserto depende de cada aparelho.	The fix depends on each device.
+O Defender ainda não fez nenhuma verificação	Defender has not run any scan yet
+O Defender encontra e já isola a ameaça.	Defender finds and immediately isolates the threat.
+O Defender encontrou e tratou {0}	Defender found and handled {0}
+O Defender encontrou uma ameaça em {0}. Um ponto anterior a isso pode trazer o vírus de volta.	Defender found a threat on {0}. A restore point from before that may bring the virus back.
+O Defender está sem a lista de vírus	Defender has no virus list
+O Defender foi mandado permitir uma ameaça	Defender was told to allow a threat
+O Defender já está fazendo uma verificação	Defender is already running a scan
+O Defender não aceitou o pedido	Defender did not accept the request
+O Defender não conseguiu atualizar a lista de vírus	Defender could not update the virus list
+o Defender não conseguiu resolver	Defender could not resolve it
+O Defender não está ligado neste PC.	Defender is not active on this PC.
+O Defender não reconheceu nada em {0}	Defender did not detect anything in {0}
+O Defender não respondeu	Defender did not respond
+O Defender não tem nenhuma exclusão	Defender has no exclusions
+O Defender não terminou a verificação	Defender did not finish the scan
+O Defender não terminou em {0}	Defender did not finish in {0}
+O Defender passa a conhecer as ameaças recentes.	Defender learns about recent threats.
+O Defender pode agir	Defender may act
+O Defender pode remover o que encontrar. Depois, abra o Pack de novo e use "Estado da proteção" para ver o resultado.	Defender may remove what it finds. Afterwards, open Pack again and use "Protection status" to see the result.
+O Defender reconheceu: {0}	Defender detected: {0}
+O disco {0} do Windows tem {1} GB livres.	The Windows disk {0} has {1} GB free.
+O disco {0} do Windows tem só {1} GB livres.	The Windows disk {0} has only {1} GB free.
+O disco {0} está quase cheio: {1} GB livres.	Disk {0} is almost full: {1} GB free.
+O disco {0} tem {1} GB livres ({2}%).	Disk {0} has {1} GB free ({2}%).
+O disco {0} tem menos de 3 GB livres.	Disk {0} has less than 3 GB free.
+O disco {0} tem menos de 3 GB livres. Libere espaço e tente de novo.	Disk {0} has less than 3 GB free. Free up space and try again.
+O disco continua como estava.	The disk stays as it was.
+O disco deste PC tem BitLocker. Ao reiniciar, o Windows pode pedir a chave de recuperação, de 48 números. Sem ela você não entra no PC.	The disk on this PC has BitLocker. On restart, Windows may ask for the 48-digit recovery key. Without it you cannot get into the PC.
+O disco ficou sem espaço para terminar.	The disk ran out of space before finishing.
+O disco tem {0} livres agora.	The disk now has {0} free.
+O disco trabalha bastante por alguns minutos. Não reinicia o PC.	The disk works hard for a few minutes. It does not restart the PC.
+O DNS {0} respondeu mais rápido que o seu.	DNS {0} responded faster than yours.
+O DNS é automático ou de um serviço conhecido	The DNS is automatic or from a known service
+O driver da NVIDIA anotou {0} erros em 30 dias.	The NVIDIA driver logged {0} errors in 30 days.
+O driver de vídeo parou e voltou {0} em 30 dias.	The graphics driver stopped and recovered {0} in 30 days.
+O erro passou pelo vídeo. Atualize o driver pelo site da NVIDIA, AMD ou Intel.	The error went through the graphics side. Update the driver from the NVIDIA, AMD or Intel site.
+O Gerenciador de Tarefas está aberto. Feche a janela dele para começar.	Task Manager is open. Close its window to begin.
+O histórico do Defender ainda tem {0}	The Defender history still has {0}
+O lado ruim: {0}	The downside: {0}
+O mais comum é ser um driver, como o de rede, de som ou da placa de vídeo. Atualize os drivers. Para descartar algo escondido, use "Verificação com o Windows desligado".	Most often it is a driver, such as the network, sound or graphics card driver. Update the drivers. To rule out something hidden, use "Offline scan".
+O menu Iniciar passa a procurar só no seu PC: programas, arquivos e configurações.	The Start menu now searches only your PC: programs, files and settings.
+O Modo de Jogo está desligado	Game Mode is off
+O Modo de Jogo está ligado	Game Mode is on
+O monitor principal está em {0} Hz, e aceita {1} Hz	The main monitor is at {0} Hz and supports {1} Hz
+O monitor principal está na taxa máxima desta resolução ({0} Hz)	The main monitor is at the highest refresh rate for this resolution ({0} Hz)
+O navegador passa a sair direto para a internet.	The browser now connects straight to the internet.
+O notebook está na bateria	The laptop is on battery
+O notebook está na bateria agora, e assim ele perde desempenho.	The laptop is on battery now, which lowers performance.
+O notebook está na bateria.	The laptop is on battery.
+O pack não anotou nenhuma mudança depois deste ponto.	The pack has not logged any change after this point.
+O pack não tem nenhuma alteração para desfazer neste PC.	The pack has no change to undo on this PC.
+O Pack Windows já está aberto.	Pack Windows is already open.
+O pacote junta relatórios e registros num arquivo .zip. Ele leva o nome do PC e caminhos com o seu usuário. Confira antes de mandar para alguém.	The package gathers reports and logs into a .zip file. It contains the PC name and paths with your user name. Check it before sending it to anyone.
+O PC ainda não reiniciou	The PC has not restarted yet
+O PC corrigiu sozinho {0} erros de hardware em 30 dias.	The PC fixed {0} hardware errors on its own in 30 days.
+O PC desligou ou reiniciou sem aviso {0} em 30 dias.	The PC shut down or restarted without warning {0} in 30 days.
+O PC desligou por calor {0} em 30 dias.	The PC shut down because of heat {0} in 30 days.
+o PC está em acesso remoto	the PC is being accessed remotely
+O PC liga com menos coisa aberta. Vale a partir da próxima vez que você entrar.	The PC starts with fewer things open. It applies from the next time you sign in.
+O PC não vai reiniciar por causa deste script. Use "Verificação rápida ou completa".	The PC will not restart because of this script. Use "Quick or full scan".
+O PC pode ficar lento enquanto isso. Costuma levar de 5 a 20 minutos.	The PC may be slow in the meantime. It usually takes 5 to 20 minutes.
+O PC reinicia assim que você confirmar. Salve tudo e feche os programas antes: o que não estiver salvo se perde.	The PC restarts as soon as you confirm. Save everything and close programs first: anything unsaved is lost.
+o PC tem pouca memória	the PC has little memory
+O PC teve tela azul {0} em 30 dias. Suspeito: {1}.	The PC had a blue screen {0} in 30 days. Suspect: {1}.
+O PC vai reiniciar	The PC will restart
+O plano de energia não é o de economia	The power plan is not the power saver one
+O ponto de restauração não foi confirmado.	The restore point was not confirmed.
+O ponto não foi confirmado. {0}	The restore point was not confirmed. {0}
+O ponto só é criado quando você clica. O programa nunca apaga pontos.	A restore point is only created when you click. The program never deletes restore points.
+O PowerShell não respondeu.	PowerShell did not respond.
+O primeiro acesso a cada site fica um instante mais lento.	The first visit to each site is a moment slower.
+O problema começa dentro de casa, entre o PC e o roteador.	The problem starts inside your home, between the PC and the router.
+O problema está depois do roteador. Mostre este relatório ao provedor.	The problem is past the router. Show this report to your internet provider.
+O problema está no cabo, na porta ou no roteador. Troque o cabo primeiro.	The problem is in the cable, the port or the router. Replace the cable first.
+O problema está no Wi-Fi ou no roteador. Teste com cabo.	The problem is in the Wi-Fi or the router. Test with a cable.
+O processador demora menos para acelerar. Em desktop moderno o ganho costuma ser pequeno.	The processor takes less time to speed up. On a modern desktop the gain is usually small.
+O processador foi perdendo velocidade ao longo da medição.	The processor kept losing speed during the measurement.
+O processador rodou abaixo da velocidade normal durante a medição.	The processor ran below normal speed during the measurement.
+o processador tem 4 núcleos ou menos	the processor has 4 cores or fewer
+O programa "{0}" usou {1}% do processador durante a medição.	The program "{0}" used {1}% of the processor during the measurement.
+O programa anota sozinho tudo o que você clica e tudo o que ele faz. Os registros ficam guardados por 30 dias.	The program records on its own everything you click and everything it does. The logs are kept for 30 days.
+O programa caiu:	The program crashed:
+O programa parece usar o vídeo integrado, e não a placa NVIDIA.	The program seems to use the integrated graphics, not the NVIDIA card.
+O programa parou de responder em {0} delas.	The program stopped responding in {0} of them.
+O programa parou de responder.	The program stopped responding.
+O próprio disco avisa que está com problema.	The disk itself reports that it has a problem.
+O próprio Windows anotou {0} ao ligar	Windows itself logged {0} at startup
+O próximo início pode demorar. Não desligue o PC no meio.	The next startup may take a while. Do not turn off the PC midway.
+O que abre com o Windows	What opens with Windows
+O que desfazer? Pode juntar, como 1,3:	What do you want to undo? You can combine them, like 1,3:
+O que é: {0}	What it is: {0}
+O que eles guardaram neste PC sai junto e não volta.	What they saved on this PC goes with them and does not come back.
+O que está aberto agora	What is open now
+O que está acontecendo	What is happening
+O que faz	What it does
+O que faz: {0}	What it does: {0}
+O que fazer	What to do
+O que fazer:	What to do:
+O que fazer: {0}	What to do: {0}
+O que foi feito: {0}	What was done: {0}
+O que inicia sozinho	What starts on its own
+O que melhora	What improves
+O que muda para você: {0}	What changes for you: {0}
+O que mudou há pouco tempo	What changed recently
+O que não estiver salvo se perde. Com BitLocker, o PC pode pedir a chave de recuperação.	Anything unsaved is lost. With BitLocker, the PC may ask for the recovery key.
+O que o .bat leu não bate com o que eu li agora. Abra o .bat de novo.	What the .bat read does not match what I read now. Open the .bat again.
+O que o aplicativo guardou neste PC é apagado junto, como o progresso do Solitaire ou o login. Isso não volta.	What the app saved on this PC is erased with it, such as Solitaire progress or the sign-in. It does not come back.
+O que sair daqui não tem volta.	Whatever leaves this way cannot be brought back.
+O que você digita no menu Iniciar deixa de ir para a internet.	What you type in the Start menu stops going to the internet.
+O que você já tem instalado continua como está.	What you already have installed stays as it is.
+O reparo não resolveu tudo.	The repair did not fix everything.
+O reparo parou na primeira parte.	The repair stopped in the first part.
+O reparo parou no meio.	The repair stopped midway.
+O reparo terminou, mas não consegui confirmar o resultado.	The repair finished, but I could not confirm the result.
+O reparo trocou os arquivos e só falta conferir o resultado.	The repair replaced the files and only the result is left to check.
+O reset não se desfaz sozinho. Antes dele eu guardo a configuração atual, e o botão "Devolver IP e DNS de antes" recupera IP e DNS fixos.	The reset does not undo itself. Before it I save the current settings, and the "Restore previous IP and DNS" button brings back a fixed IP and DNS.
+O resto já estava assim	The rest was already like this
+O resultado ficou incompleto, então não dá para dizer que está tudo certo. {0}	The result was incomplete, so I cannot say everything is fine. {0}
+O resultado ficou incompleto, então não dá para dizer que está tudo certo. Código do Windows: {0}. {1}	The result was incomplete, so I cannot say everything is fine. Windows code: {0}. {1}
+O resultado vale só para essa parte.	The result applies only to that part.
+O roteador não responde ao teste, então não sei em qual lado foi. Repita com cabo.	The router does not answer the test, so I do not know which side it was on. Try again with a cable.
+O roteador não respondeu ao teste. Isso é comum.	The router did not answer the test. This is common.
+O roteador responde, mas a internet não.	The router responds, but the internet does not.
+O script não corrigiu nada. Para marcar a correção, responda Sim logo abaixo.	The script did not fix anything. To mark it for fixing, answer Yes just below.
+O serviço "{0}" falhou {1} em {2} dias.	The service "{0}" failed {1} in {2} days.
+O serviço do Windows que informa os dados do PC não respondeu.	The Windows service that reports the PC data did not respond.
+O seu ({0})	Yours ({0})
+O seu DNS atual deixou perguntas sem resposta.	Your current DNS left questions unanswered.
+O seu DNS atual não respondeu.	Your current DNS did not respond.
+O seu DNS está respondendo bem. Trocar não traria diferença que você perceba.	Your current DNS is responding well. Changing it would make no difference you could notice.
+O seu PC tem uma placa de vídeo só, então não há o que escolher	Your PC has only one graphics card, so there is nothing to choose
+O seu Windows não oferece o plano de alto desempenho	Your Windows does not offer the high performance plan
+O sinal do Wi-Fi está bom.	The Wi-Fi signal is good.
+O sinal do Wi-Fi está fraco.	The Wi-Fi signal is weak.
+O sinal do Wi-Fi está razoável.	The Wi-Fi signal is fair.
+O teste foi curto demais para dizer alguma coisa.	The test was too short to tell anything.
+O último reparo parou enquanto recuperava os arquivos originais. Essa parte começa de novo.	The last repair stopped while recovering the original files. That part starts over.
+O último reparo parou enquanto trocava os arquivos. Os originais já foram recuperados, então continuo da troca.	The last repair stopped while replacing the files. The originals were already recovered, so I continue from the replacement.
+O uso de {0} caiu de {1}% para {2}% quando o Gerenciador abriu	The usage of {0} dropped from {1}% to {2}% when Task Manager opened
+O valor antigo anotado no diário não é válido para esta opção. Não mexi em nada.	The old value recorded in the log is not valid for this option. I did not change anything.
+O valor atual não é um dos que eu conheço. Deixei como estava.	The current value is not one I know. I left it as it was.
+O vídeo está com o driver básico do Windows	The display is using the basic Windows driver
+O visual fica mais seco. A animação das janelas só some depois de sair da conta e entrar de novo.	The look gets plainer. Window animation only goes away after you sign out and back in.
+O Wi-Fi não está conectado agora.	Wi-Fi is not connected right now.
+O Windows 11 pode pedir a permissão de localização para mostrar isso.	Windows 11 may ask for the location permission to show this.
+O Windows achou erro na organização dos arquivos do disco ({0}).	Windows found an error in how the files on the disk are organized ({0}).
+O Windows ainda aponta defeito nestes arquivos:	Windows still reports a fault in these files:
+O Windows ainda está criando o ponto. Espere terminar para fechar.	Windows is still creating the point. Wait for it to finish before closing.
+O Windows ainda não registrou o ponto. Tentando de novo ({0} de {1}).	Windows has not recorded the point yet. Trying again ({0} of {1}).
+O Windows anotou mais {0} erros que eu não sei explicar.	Windows recorded {0} more errors that I do not know how to explain.
+O Windows disse que criou o ponto, mas ele não apareceu na lista.	Windows said it created the point, but it did not appear in the list.
+O Windows diz que não consegue mais se consertar sozinho.	Windows says it can no longer repair itself.
+O Windows está com as animações desligadas, então ficaram desligados.	Windows has animations turned off, so they stayed off.
+O Windows está em um HD comum	Windows is on a regular hard drive
+O Windows está escrevendo no registro dele	Windows is writing to its registry
+O Windows está esperando reiniciar	Windows is waiting for a restart
+O Windows está esperando um reinício.	Windows is waiting for a restart.
+O Windows está ligado há mais de {0} dias. Por segurança, só entra o que é de antes de {1}. Reinicie o PC se quiser liberar mais.	Windows has been running for more than {0} days. To be safe, only items from before {1} go in. Restart the PC if you want to clear more.
+O Windows está no modo de segurança.	Windows is in Safe Mode.
+O Windows está no plano de economia de energia	Windows is on the power saver plan
+O Windows grava os seus jogos o tempo todo, em segundo plano	Windows records your games all the time, in the background
+O Windows lê o arquivo hosts de outra pasta	Windows reads the hosts file from another folder
+O Windows leva uns {0} segundos até a área de trabalho	Windows takes about {0} seconds to reach the desktop
+O Windows liga rápido: uns {0} segundos até a área de trabalho	Windows starts quickly: about {0} seconds to reach the desktop
+O Windows manteve a exclusão.	Windows kept the exclusion.
+O Windows monta as tabelas de novo sozinho.	Windows rebuilds the tables on its own.
+O Windows não aceitou a cópia	Windows did not accept the copy
+O Windows não aceitou marcar a correção.	Windows did not allow marking the fix.
+O Windows não aponta erro em nenhum aparelho.	Windows reports no error in any device.
+O Windows não conseguiu baixar os arquivos originais. Confira a internet e se o Windows Update está ligado.	Windows could not download the original files. Check the internet and whether Windows Update is on.
+O Windows não conseguiu carregar uma peça interna que este passo usa (um módulo do PowerShell).	Windows could not load an internal part that this step uses (a PowerShell module).
+O Windows não conseguiu recuperar os arquivos originais.	Windows could not recover the original files.
+O Windows não deixou ler as exclusões	Windows did not allow reading the exclusions
+O Windows não deixou ler os dados do Wi-Fi.	Windows did not allow reading the Wi-Fi data.
+O Windows não deixou o programa mexer nesse item.	Windows did not allow the program to change this item.
+O Windows não deixou tirar tudo	Windows did not allow removing everything
+O Windows não encontrou os arquivos originais, nem no PC nem na internet.	Windows did not find the original files, either on the PC or on the internet.
+O Windows não guardou o tempo de inicialização neste PC	Windows did not keep the startup time on this PC
+O Windows não guardou o valor.	Windows did not save the value.
+O Windows não informou o estado do disco.	Windows did not report the disk status.
+O Windows não oferece esta verificação em PC com processador ARM.	Windows does not offer this scan on a PC with an ARM processor.
+O Windows não reinicia de verdade há {0} dias	Windows has not truly restarted for {0} days
+O Windows não tem um caminho para a internet agora.	Windows has no route to the internet right now.
+O Windows ou a placa-mãe limitou o processador durante a medição.	Windows or the motherboard limited the processor during the measurement.
+O Windows para de instalar aplicativos e mostrar propaganda no seu PC sem pedir.	Windows stops installing apps and showing ads on your PC without asking.
+O Windows recusou a criação do ponto. Código: {0} (0x{1}).	Windows refused to create the point. Code: {0} (0x{1}).
+O Windows recusou a troca do plano (código {0}).	Windows refused to change the plan (code {0}).
+O Windows registrou trecho ilegível no disco nos últimos 30 dias.	Windows recorded an unreadable area on the disk in the last 30 days.
+O Windows responde mais rápido em PC com vídeo integrado ou pouca memória. Dentro do jogo quase não muda.	Windows responds faster on a PC with integrated graphics or little memory. Inside a game it changes almost nothing.
+O Windows respondeu: {0}	Windows answered: {0}
+O Windows também estranhou {0}, mas isso não é defeito. Duas partes do próprio Windows trazem versões diferentes e assinadas do mesmo arquivo, e só uma cabe na pasta.	Windows also flagged {0}, but that is not a fault. Two parts of Windows itself bring different signed versions of the same file, and only one fits in the folder.
+O Windows tentou baixar um arquivo e não conseguiu.	Windows tried to download a file and could not.
+O Windows Update falhou {0} em {1} dias.	Windows Update failed {0} in {1} days.
+O=Microsoft Corporation	=
+offline	=
+ok	=
+Olha chaves de início, pasta Inicializar, tarefas, serviços e gatilhos WMI.	Checks startup keys, the Startup folder, tasks, services and WMI triggers.
+Olha onde o vírus costuma ficar, mesmo se ele criou uma exclusão.	Checks where viruses usually stay, even if one created an exclusion.
+Olha programas, tarefas, serviços e gatilhos que abrem com o Windows, e confere a assinatura e a pasta de cada um.	Checks programs, tasks, services and triggers that open with Windows, and verifies the signature and folder of each one.
+Olha se algum programa está conectado nas portas mais usadas por mineração.	Checks whether any program is connected on the ports most used for mining.
+Olhando as conexões...	Looking at the connections...
+Olhando energia, vídeo, monitor e memória...	Looking at power, graphics, monitor and memory...
+Olhando o que está aberto...	Looking at what is open...
+Olhando o que inicia sozinho...	Looking at what starts on its own...
+Olhar o seu PC (nada sai daqui)	Check your PC (nothing leaves it)
+Onde salvar o pacote de relatórios	Where to save the report package
+OneNote da Loja	OneNote from the Store
+ontem	yesterday
+Opção {0} (fila).	Option {0} (queue).
+Opção {0}.	Option {0}.
+Opção {0}: {1}	Option {0}: {1}
+Open	=
+opera	=
+Operação cancelada	Operation canceled
+Origem	Source
+originais	originals
+Os arquivos apagados não voltam. O Windows cria outros quando você usa os programas.	Deleted files do not come back. Windows creates new ones as you use your programs.
+Os arquivos deste aplicativo já saíram do disco. Abri a página dele na Microsoft Store: clique em Instalar. Depois escolha desfazer de novo, e eu confiro.	The files of this app already left the disk. I opened its page in the Microsoft Store: click Install. Then choose undo again, and I will check.
+Os arquivos pequenos de cada tela azul ficam guardados. Quase sempre eles bastam para achar a causa.	The small files of each blue screen are kept. They are almost always enough to find the cause.
+Os botões de "Medir" e de "Olhar o seu PC" não mudam nada. Só os de "Medir" enviam testes curtos para fora; nenhum dado seu vai junto. Os resets pedem confirmação e guardam a configuração atual antes.	The "Measure" and "Check your PC" buttons change nothing. Only the "Measure" ones send short tests out; none of your data goes with them. The resets ask for confirmation and save the current settings first.
+Os pentes de memória não mostram problema	The memory modules show no problem
+Os programas abertos passaram na conferência ({0} arquivos)	The open programs passed the check ({0} files)
+Os programas do próprio Windows não entram: fechar um deles trava o PC.	Programs that belong to Windows are left out: closing one of them freezes the PC.
+Os relatórios recentes ficam. São eles que ajudam a achar um problema de agora.	Recent reports are kept. They are what helps find a current problem.
+Os serviços do Windows passam por um proxy	Windows services go through a proxy
+Os Widgets não estão instalados neste PC	Widgets are not installed on this PC
+Otimizador de disco do Windows trabalhando	Windows disk optimizer working
+Otimizar jogos em janela	Optimize windowed games
+outra	other
+Outra tarefa ainda está rodando	Another task is still running
+Outras exclusões	Other exclusions
+outro	other
+Outro antivírus ativo: {0}	Another antivirus is active: {0}
+Outro programa estava usando o arquivo naquele momento.	Another program was using the file at that moment.
+Outro programa mudou este valor depois. Não mexi em nada.	Another program changed this value later. I did not change anything.
+Outros {0} programas também fecharam ou travaram, com menos frequência.	{0} other programs also closed or froze, less often.
+Outros programas também usam essas portas. Confira se você reconhece.	Other programs also use these ports. Check that you recognize it.
+Pack Windows	=
+PACK WINDOWS	=
+Pack Windows {0}: {1}	=
+Pack Windows aberto. Windows build	Pack Windows opened. Windows build
+Pack Windows fechado.	Pack Windows closed.
+Pack Windows, leitura de	Pack Windows, reading from
+Pack Windows: {0}	=
+Pack Windows: {0} [{1}]	=
+Pacote salvo em	Package saved to
+Pacotes com erro: {0}	Packages with errors: {0}
+Pagina	Page
+Painel	Panel
+Para isso, use "Verificação com o Windows desligado".	For that, use "Offline scan".
+Para resolver	How to fix it
+Para ter o desempenho completo, ligue o carregador.	For full performance, connect the charger.
+Para usar, volte ao menu, abra a Restauração do Sistema e escolha o ponto com essa data e esse nome.	To use it, go back to the menu, open System Restore and pick the point with this date and name.
+Para voltar atrás, use a opção Desfazer do menu.	To go back, use the Undo option in the menu.
+parado	stopped
+param($Dado) $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'; {0}	=
+param($e) $e.Existe -and $e.Valor -match '^{0}$'	=
+Parar	Stop
+Parei antes de começar.	I stopped before starting.
+Parei aqui para não trocar um arquivo ruim por outro.	I stopped here so I would not swap one bad file for another.
+Parei na conferência.	I stopped at the check.
+Parte {0} de {1}: conferir de novo	Part {0} of {1}: check again
+Parte {0} de {1}: trocar arquivos	Part {0} of {1}: replace files
+Parte 1 de 2: cópias originais	Part 1 of 2: original copies
+Parte 1 de 3: recuperar originais	Part 1 of 3: recover originals
+Parte 2 de 2: arquivos em uso	Part 2 of 2: files in use
+Parte da proteção do Defender está desligada	Part of Defender protection is turned off
+Passo do reparo não foi salvo: {0}	A repair step was not saved: {0}
+pasta	folder
+Pasta Inicializar	Startup folder
+Pasta ou arquivo	Folder or file
+Paths	=
+Pause downloads e rode de novo. Se continuar, fale com o provedor.	Pause downloads and run it again. If it continues, contact your provider.
+Pause downloads, streaming e backup. Rode de novo para comparar.	Pause downloads, streaming and backup. Run it again to compare.
+pc	=
+Pede ao Windows para guardar o estado atual do sistema e confere se o ponto apareceu na lista.	Asks Windows to save the current system state and checks that the point appeared in the list.
+pedido	request
+Pega a queda rápida que o teste curto não vê.	Catches the quick drop that the short test misses.
+Pega o minerador que para quando você vai olhar.	Catches the miner that stops when you go to look.
+Pega o minerador que se esconde com outro nome.	Catches the miner that hides under another name.
+Pegar um endereço novo no roteador	Get a new address from the router
+Pendências ignoradas	Pending items skipped
+pentes	modules
+PercentProcessorTime>0 AND IDProcess>0	=
+perda	loss
+Perde ajuste que você tenha feito de propósito.	You lose any setting you changed on purpose.
+Perde o DNS que você escolheu.	You lose the DNS you chose.
+Pergunta a cada disco se ele está saudável, vê o espaço livre e procura falhas de leitura.	Asks each disk whether it is healthy, shows the free space and looks for read failures.
+Pergunta o endereço de cinco sites conhecidos ao seu DNS atual e a três públicos, e compara o tempo.	Asks your current DNS and three public ones for the address of five well-known sites, and compares the time.
+Perguntou:	Asked:
+permitida por alguém	allowed by someone
+Pessoas	People
+PhysicalAdapter = TRUE	=
+placa	card
+placa de rede	network adapter
+Placa de rede e cabo	Network adapter and cable
+placa de vídeo	graphics card
+Placa de vídeo	Graphics card
+Placa de vídeo forte: {0}	Powerful graphics card: {0}
+placa de vídeo ou driver de vídeo	graphics card or graphics driver
+placa de vídeo|drivers	=
+Placas de vídeo:	Graphics cards:
+Plano	Plan
+Plano de energia de alto desempenho	High performance power plan
+play	=
+plus	=
+Pode ajudar a abrir sites. Não muda o ping. Troque só se você souber voltar.	It may help open sites. It does not change ping. Change it only if you know how to go back.
+Pode avisar antes de você perder arquivos.	It can warn you before you lose files.
+Pode demorar bastante e deixar o PC lento. Dá para parar com F.	It can take a long time and slow the PC down. You can stop with F.
+Pode falhar se o Windows não encontrar os originais. Um arquivo do sistema que você trocou de propósito volta ao original.	It can fail if Windows cannot find the originals. A system file you replaced on purpose goes back to the original.
+Pode isolar crack, cheat ou até um programa legítimo.	It may isolate a crack, a cheat or even a legitimate program.
+Pode juntar numa fila: {0}	You can combine into a queue: {0}
+Pode juntar: 1,3 ou 2-4. 0 volta.	You can combine: 1,3 or 2-4. 0 goes back.
+Pode juntar: 1,3 ou 2-4. Digite ? e o número para ler sobre um teste, por exemplo ?2. 0 volta.	You can combine: 1,3 or 2-4. Type ? and the number to read about a test, for example ?2. 0 goes back.
+Pode liberar alguns GB. Muitos PCs não têm esse arquivo.	It can free a few GB. Many PCs do not have this file.
+Pode marcar várias	You can select several
+Pode passar de 30 minutos. Pode usar a internet e pedir para reiniciar.	It can take more than 30 minutes. It may use the internet and ask for a restart.
+Pode resolver erro e travamento causado por arquivo corrompido, sem formatar.	It can fix errors and freezes caused by a corrupted file, without reinstalling Windows.
+Pode ser uma regra de empresa ou a Proteção contra adulteração. Mande esta tela em github.com/devchell/pack-windows/issues.	It may be a company policy or Tamper Protection. Send this screen to github.com/devchell/pack-windows/issues.
+Pode usar o PC normalmente. {0} para terminar antes.	You can use the PC normally. {0} to finish early.
+ponto	point
+Ponto criado e confirmado na lista do Windows: {0}.	Point created and confirmed in the Windows list: {0}.
+Ponto criado e confirmado: {0}	Point created and confirmed: {0}
+Ponto de atenção	Point to watch
+Ponto de restauração	Restore point
+Ponto de restauração:	Restore point:
+pontos	points
+Pontos neste PC	Points on this PC
+Posição	Position
+Posso ligar?	Can I turn it on?
+Power Automate	=
+Precisa que você use o PC durante a medição. A temperatura só aparece em placa NVIDIA.	You need to use the PC during the measurement. Temperature only shows on NVIDIA cards.
+Precisa reiniciar o PC.	The PC needs to restart.
+prefetch	=
+Prefetch antigo	Old prefetch
+Prime Video	=
+Primeiro, olhe	First, look
+Print 3D	=
+Processador	Processor
+processador	processor
+Processador e placa	Processor and graphics card
+Processador parado: {0}% em média.	Processor idle: {0}% on average.
+Processador: {0}%	Processor: {0}%
+Processes	=
+processo {0}	process {0}
+Processor	=
+processos	processes
+Processos e boot	Processes and boot
+Procura arquivos do Windows corrompidos e explica o resultado. Não conserta nada.	Looks for corrupted Windows files and explains the result. It repairs nothing.
+Procura desvios de sites e de internet nas configurações de rede.	Looks for site and internet redirects in the network settings.
+Procura erros na organização dos arquivos do disco, com o Windows aberto.	Looks for errors in how the files on the disk are organized, with Windows running.
+Procura o minerador por vários caminhos.	Looks for the miner in several ways.
+Procura quedas do driver de vídeo, erros de hardware e dispositivos com problema.	Looks for graphics driver crashes, hardware errors and devices with problems.
+Procura telas azuis, desligamentos repentinos e avisos de calor dos últimos 30 dias.	Looks for blue screens, sudden shutdowns and heat warnings from the last 30 days.
+Procurando em {0}: {1}	Searching in {0}: {1}
+Procurar versão nova:	Check for a new version:
+Procure em account.microsoft.com/devices/recoverykey, usando o celular. Anote no papel ou deixe aberta no celular.	Look at account.microsoft.com/devices/recoverykey using your phone. Write it on paper or keep it open on the phone.
+Programa	Program
+programa	program
+Programa aberto com comando de mineração ({0})	Open program with a mining command ({0})
+Programa aberto muito suspeito ({0})	Very suspicious open program ({0})
+Programa aberto para conferir ({0})	Open program to check ({0})
+programa abre	program opens
+Programa assinado, mas em pasta temporária	Signed program, but in a temporary folder
+Programa de fabricante, como antivírus de teste, não entra. Esse você remove em Configurações, Aplicativos.	Manufacturer programs, such as trial antivirus, are left out. Remove those in Settings, Apps.
+programa está usando	program is using
+Programa extra que abre junto com o login	Extra program that opens when you sign in
+programa instalado ou atualizado	program installed or updated
+Programa legítimo sem assinatura também aparece.	Legitimate programs without a signature also show up.
+Programa legítimo também cria exclusão.	Legitimate programs also create exclusions.
+Programa legítimo também cria exclusão. Confira antes de remover.	Legitimate programs also create exclusions. Check before removing.
+Programa pequeno e legítimo pode não ter assinatura e entrar na lista.	A small, legitimate program may have no signature and make the list.
+Programa pequeno e legítimo pode não ter assinatura.	A small, legitimate program may have no signature.
+programa que já fechou	program that has already closed
+Programa sem assinatura	Unsigned program
+Programa sem assinatura em pasta de usuário	Unsigned program in a user folder
+Programa sem assinatura em pasta temporária	Unsigned program in a temporary folder
+Programa suspeito conectado em porta de mineração ({0})	Suspicious program connected on a mining port ({0})
+programas	programs
+programas abrem	programs open
+programas abrem com o Windows	programs open with Windows
+Programas de VPN e de DNS fazem isso. Se você não colocou, volte o DNS para automático nas configurações de rede.	VPN and DNS programs do this. If you did not set it, switch DNS back to automatic in the network settings.
+Programas do próprio Pack Windows, fora da busca ({0})	Pack Windows own programs, left out of the search ({0})
+programas estão usando	programs are using
+programas instalados ou atualizados	programs installed or updated
+Programas usando a internet agora	Programs using the internet now
+Programas, drivers e atualizações instalados depois do ponto podem sumir. Seus documentos, fotos e downloads ficam.	Programs, drivers and updates installed after the point may disappear. Your documents, photos and downloads stay.
+Pronto	Done
+Pronto. {0} {1}, com {2}.	Done. {0} {1}, with {2}.
+Pronto. Agora você tem para onde voltar.	Done. Now you have somewhere to go back to.
+Pronto. Arquivos apagados: {0}, com {1}.	Done. Files deleted: {0}, with {1}.
+Pros	=
+Prós	Pros
+Prós: {0}	Pros: {0}
+Proteção contra violações desligada	Tamper protection off
+Proteção em tempo real desligada	Real-time protection off
+Proteção em tempo real ligada	Real-time protection on
+Proteção ligada.	Protection on.
+Protegido	Protected
+Próxima página	Next page
+proxy	=
+Proxy da conta: ligado={0} servidor={1} script={2}	Account proxy: enabled={0} server={1} script={2}
+Pulei {0} porque ela aponta para outro lugar.	I skipped {0} because it points somewhere else.
+Quais desligar? Pode juntar, como 1,3:	Which ones to turn off? You can combine, like 1,3:
+Quais fechar? Pode juntar, como 1,3:	Which ones to close? You can combine, like 1,3:
+Quais remover? Pode juntar, como 1,3 ou 2-5:	Which ones to remove? You can combine, like 1,3 or 2-5:
+Quais testes você quer?	Which tests do you want?
+qual ponto	which point
+Qual programa você quer medir?	Which program do you want to measure?
+Quando	When
+Quando ela enche, o Windows usa o disco e tudo fica lento. Feche o que não estiver usando em "Fechar programas que você escolher".	When it fills up, Windows uses the disk and everything gets slow. Close what you are not using in "Close programs you choose".
+Quando o PC voltar, abra este script mais uma vez. Ele devolve um ajuste do Windows que o ponto guardou.	When the PC is back, open this script once more. It restores a Windows setting that the point saved.
+Quando o problema começou? O melhor ponto é o último antes disso.	When did the problem start? The best point is the last one before that.
+Quando:	When:
+Quanto dá para liberar	How much can be freed
+quanto dá|liberar	=
+Quase todo vírus precisa abrir sozinho. Este é o lugar onde ele aparece.	Almost every virus needs to start on its own. This is where it shows up.
+Queda de luz aparece igual a defeito na fonte.	A power cut looks the same as a power supply fault.
+Queda de luz e botão segurado também contam. Se aconteceu com o PC trabalhando pesado, suspeite da fonte ou de calor.	Power cuts and holding the power button also count. If it happened while the PC was working hard, suspect the power supply or heat.
+quedas	drops
+Quem ajusta isso é a BIOS, na opção XMP, EXPO ou DOCP. Se nunca mexeu nela, peça ajuda a quem conhece a sua placa-mãe.	The BIOS sets this, in the XMP, EXPO or DOCP option. If you have never touched it, ask for help from someone who knows your motherboard.
+Quem mais usou o {0} durante o teste	Who used {0} the most during the test
+Quem protege este PC é o {0}. O Defender fica parado enquanto ele estiver ativo.	This PC is protected by {0}. Defender stays idle while it is active.
+Quem transmite e joga no mesmo PC às vezes vê a gravação engasgar.	People who stream and play on the same PC sometimes see the recording stutter.
+Quer medir agora?	Do you want to measure now?
+Raiz	Root
+Ram	=
+RAM livre: {0} GB	Free RAM: {0} GB
+rápida	quick
+rápida ou completa	quick or full
+Rápida: os lugares onde vírus costuma ficar. Quase sempre leva minutos.	Quick: the places where viruses usually stay. It almost always takes minutes.
+Read	=
+ReadWrite, Delete	=
+Realidade Misturada	Mixed Reality
+Recolher	Collapse
+Recolher menu	Collapse menu
+recolhida	collapsed
+recolhido	collapsed
+Recomendado	Recommended
+Recupera quem usava IP ou DNS fixo.	Restores people who used a fixed IP or DNS.
+Red	=
+Rede	Network
+rede	network
+Redefinir toda a rede do Windows	Reset the whole Windows network
+redes	networks
+Registro	Registry
+Registro de boot: {0}	Boot record: {0}
+registros	records
+Reinicia na hora. Leva uns 15 minutos.	Restarts right away. Takes about 15 minutes.
+Reinicia o PC e deixa o Defender verificar antes de o Windows abrir.	Restarts the PC and lets Defender scan before Windows opens.
+Reiniciando o computador.	Restarting the computer.
+reiniciar	restart
+reiniciar a placa	restart the adapter
+Reiniciar a placa de rede	Restart the network adapter
+Reiniciar o computador agora? Salve o que estiver aberto antes.	Restart the computer now? Save what is open first.
+Reiniciar o PC	Restart the PC
+Reinicie o PC e rode de novo.	Restart the PC and run it again.
+Reinicie o PC e rode de novo. Se continuar, o Windows ou o antivírus protege esse serviço.	Restart the PC and run it again. If it continues, Windows or the antivirus is protecting that service.
+Reinicie o PC e rode de novo. Se repetir, use Copiar erro e envie em github.com/devchell/pack-windows/issues.	Restart the PC and run it again. If it repeats, use Copy error and send it to github.com/devchell/pack-windows/issues.
+Reinicie o PC e tente de novo.	Restart the PC and try again.
+Reinicie o PC e tente de novo. Se repetir, mande esta tela em github.com/devchell/pack-windows/issues.	Restart the PC and try again. If it repeats, send this screen to github.com/devchell/pack-windows/issues.
+Reinicie o PC e teste a internet. Se continuar, mande esta tela em github.com/devchell/pack-windows/issues.	Restart the PC and test the internet. If it continues, send this screen to github.com/devchell/pack-windows/issues.
+Reinicie o PC e use "Verificar os arquivos do Windows" para ver como ficou.	Restart the PC and use "Check Windows files" to see how it turned out.
+Reinicie o PC e use "Verificar os arquivos do Windows".	Restart the PC and use "Check Windows files".
+Reinicie o PC e use "Verificar os arquivos do Windows". Se continuar, mande esta tela em github.com/devchell/pack-windows/issues.	Restart the PC and use "Check Windows files". If it continues, send this screen to github.com/devchell/pack-windows/issues.
+Reinicie o PC normalmente e abra o script de novo.	Restart the PC normally and open the script again.
+Reinicie o PC para o reset valer.	Restart the PC so the reset takes effect.
+Reinicie o PC quando puder, para os programas usarem os arquivos novos.	Restart the PC when you can, so programs use the new files.
+Reinicie o roteador e o modem. Se continuar, ligue para o provedor.	Restart the router and the modem. If it continues, call your provider.
+Reinicie o roteador e rode de novo.	Restart the router and run it again.
+rel	=
+relatório	report
+relatorios	=
+Relatórios antigos de erro	Old error reports
+Relatórios e registros	Reports and logs
+relatórios? antigos? de erro|tela azul,	=
+remoção da microsoft	=
+Remoção de programa	Program removal
+Remove e instala de novo todas as placas de rede (netcfg -d). É a "Redefinição de rede" do Windows.	Removes and reinstalls all network adapters (netcfg -d). This is the Windows "Network reset".
+Remove sobras de instalações e atualizações antigas.	Removes leftovers from old installs and updates.
+Remover {0} da sua conta?	Remove {0} from your account?
+remover aplicativos	remove apps
+Remover aplicativos que vieram com o Windows	Remove apps that came with Windows
+Remover esta exclusão? {0}	Remove this exclusion? {0}
+Remover exclusões do Defender	Remove Defender exclusions
+removida	removed
+removido	removed
+Repairable	=
+Reparar agora?	Repair now?
+Reparar os arquivos do Windows	Repair Windows files
+reparo	repair
+Reparo	Repair
+Reparo citou: {0}	Repair mentioned: {0}
+Reparo concluído. A nova conferência não achou arquivo corrompido.	Repair finished. The new check found no corrupted file.
+Reparo dos arquivos do Windows (sem botão de desfazer)	Windows file repair (no undo button)
+Reparo inteiro: cerca de	Full repair: about
+reset	=
+reset completo da internet	full internet reset
+Reset completo da internet	Full internet reset
+Reset feito	Reset done
+Resetar a rede (muda o Windows)	Reset the network (changes Windows)
+Resetar o TCP/IP	Reset TCP/IP
+Resetar o Winsock	Reset Winsock
+Resolve a maioria dos casos de "conectado, mas sem internet".	Fixes most cases of "connected, but no internet".
+Resolve configuração de rede quebrada.	Fixes a broken network setup.
+Resolve conflito de IP e conexão sem endereço.	Fixes IP conflicts and connections with no address.
+Resolve DNS digitado errado ou fora do ar.	Fixes a DNS typed wrong or offline.
+Resolve estrago deixado por vírus, VPN ou programa mal removido.	Fixes damage left by a virus, VPN or badly removed program.
+Resolve falha para achar outro aparelho na rede.	Fixes failure to find another device on the network.
+Resolve internet lenta depois de otimizador.	Fixes slow internet after an optimizer.
+Resolve navegador sem internet por proxy esquecido.	Fixes a browser with no internet because of a forgotten proxy.
+Resolve site que não abre só no seu PC.	Fixes a site that does not open only on your PC.
+Resolver	Fix
+Responda s para sim ou n para não.	Answer s for yes or n for no.
+Respondeu	Responded
+Resposta	Answer
+restauracao	=
+Restauração	Restore
+Restauração anterior	Previous restore
+restauração do sistema	system restore
+Resultados da internet na busca	Internet results in search
+Risco	Risk
+Risco: {0}	Risk: {0}
+rocket	=
+Roda a ferramenta que o Windows Update já entrega (mrt.exe) no modo que só detecta.	Runs the tool that Windows Update already delivers (mrt.exe) in detect-only mode.
+Rodada	Round
+Rodar as {0}, uma depois da outra?	Run the {0}, one after the other?
+Rodar os {0}, um depois do outro?	Run the {0}, one after the other?
+Rode	Run
+Rode "Atualizar só o Defender".	Run "Update Defender only".
+Rode "Busca agressiva sem apagar".	Run "Aggressive search without deleting".
+Rode "Verificação rápida ou completa".	Run "Quick or full scan".
+Rode a verificação de novo para conferir. {0}	Run the check again to confirm. {0}
+Rode de novo e deixe os 13 minutos passarem.	Run it again and let the 13 minutes pass.
+Rode de novo e deixe terminar.	Run it again and let it finish.
+Rode o Windows Update e reinicie. Windows "lite" ou modificado costuma apagar essas ferramentas.	Run Windows Update and restart. "Lite" or modified Windows often removes these tools.
+Rode o Windows Update e tente de novo.	Run Windows Update and try again.
+Rolagem	Scrolling
+Roteador	Router
+Ruim	Bad
+ruim	bad
+Run	=
+Sair	Exit
+sair	exit
+Sair da tela cheia	Leave full screen
+Sair da tela cheia (F11)	Leave full screen (F11)
+Saíram	Removed
+Saiu	Removed
+Saiu a versão	New version
+Salvar em:	Save to:
+Salve o que está aberto e reinicie o PC. Ao abrir o Reparo de novo, eu continuo na conferência.	Save what is open and restart the PC. When you open Repair again, I continue at the check.
+Salve o que está aberto e reinicie o PC. Ele pode demorar para ligar desta vez, então deixe terminar.	Save what is open and restart the PC. It may take a while to start this time, so let it finish.
+Salve o que está aberto, reinicie o PC e abra este script de novo.	Save what is open, restart the PC and open this script again.
+Salve o que estiver fazendo antes de continuar.	Save what you are doing before you continue.
+Salve tudo e reinicie pelo menu Iniciar. Depois use "Estado da proteção" para ver se a verificação aconteceu.	Save everything and restart from the Start menu. Then use "Protection status" to see whether the scan happened.
+saudável	healthy
+saude	health
+-Scan -Cancel	=
+-Scan -ScanType 3 -File "{0}" -DisableRemediation	=
+ScanHealth falhou: {0}	ScanHealth failed: {0}
+Script que abre sozinho	Script that starts on its own
+Script que abre sozinho de uma pasta de usuário	Script that starts on its own from a user folder
+Script que abre sozinho de uma pasta temporária	Script that starts on its own from a temporary folder
+Se a bateria acabar no meio, o Windows pode ficar com defeito. Nada foi alterado.	If the battery runs out midway, Windows may be left broken. Nothing was changed.
+Se a internet falha só às vezes, use "Medir a estabilidade por 5 minutos" na hora do problema.	If the internet fails only sometimes, use "Measure stability for 5 minutes" when the problem happens.
+Se a internet falhar, chegue mais perto do roteador.	If the internet fails, move closer to the router.
+Se a rede falha, procure um mais novo no site da marca do PC ou da placa-mãe.	If the network fails, look for a newer one on the PC or motherboard maker's site.
+Se a sua internet passa de 100 Mbps, confira o cabo e a porta do roteador.	If your internet is faster than 100 Mbps, check the cable and the router port.
+Se a sua rede exige proxy (escola ou trabalho), a internet para até você pôr de novo.	If your network requires a proxy (school or work), the internet stops until you set it again.
+Se achar algo, o Defender pode bloquear, isolar ou remover o arquivo. Isso vale também para crack, cheat e programa legítimo que ele confunda com vírus.	If it finds something, Defender may block, isolate or remove the file. That also applies to cracks, cheats and legitimate programs it mistakes for a virus.
+Se alguém ainda está investigando essa tela azul, espere antes de apagar.	If someone is still investigating that blue screen, wait before deleting.
+Se algum não fechar, eu pergunto antes de forçar. Forçar perde o que não foi salvo.	If any of them does not close, I ask before forcing it. Forcing loses whatever was not saved.
+Se algum não fizer falta ao ligar o PC, use "Desligar um programa da inicialização".	If any of them is not needed when the PC starts, use "Turn off a startup program".
+Se for um programa seu, use "Desligar um programa da inicialização". Se for do Windows, deixe.	If it is a program of yours, use "Turn off a startup program". If it belongs to Windows, leave it.
+Se há travadas, teste sem overclock e sem XMP ou EXPO.	If you get stutters, test without overclock and without XMP or EXPO.
+Se não conhece, pergunte em github.com/devchell/pack-windows/issues antes de mexer.	If you do not know it, ask at github.com/devchell/pack-windows/issues before touching it.
+Se não for algo que você está usando nem algo que você mandou fazer, feche em "Fechar programas que você escolher".	If it is not something you are using or something you told to run, close it in "Close programs you choose".
+Se não for de um programa que você instalou, use "Remover exclusões do Defender".	If it is not from a program you installed, use "Remove Defender exclusions".
+Se ninguém da casa ou da empresa fez isso, é sinal forte de vírus ou de programa que mexeu na proteção. Use "Verificação com o Windows desligado".	If nobody at home or at work did this, it is a strong sign of a virus or of a program that changed the protection. Use "Offline scan".
+Se o disco usa BitLocker, tenha a chave de recuperação à mão. Ela fica na sua conta Microsoft.	If the disk uses BitLocker, keep the recovery key at hand. It is in your Microsoft account.
+Se o espaço reservado encher, o Windows apaga os pontos mais antigos. O ponto não guarda fotos nem documentos.	If the reserved space fills up, Windows deletes the oldest points. A point does not keep photos or documents.
+Se o PC continua com problema, a causa provável é outra. O script de Diagnóstico ajuda a procurar.	If the PC still has the problem, the likely cause is something else. The Diagnostics script helps to look.
+Se o PC é seu, peça ajuda em github.com/devchell/pack-windows/issues. Se não é, fale com o suporte de TI.	If the PC is yours, ask for help at github.com/devchell/pack-windows/issues. If not, talk to IT support.
+Se o PC tem placa de vídeo, o Windows pode não ter esse contador. A parte do processador vale.	If the PC has a graphics card, Windows may not have that counter. The processor part still counts.
+Se o PC trava por alguns segundos, confira o cabo do disco. Pendrive removido sem ejetar também causa isso.	If the PC freezes for a few seconds, check the disk cable. Removing a USB stick without ejecting also causes this.
+Se o ponto não aparecer, marque "Mostrar mais pontos de restauração" na janela.	If the point does not appear, tick "Show more restore points" in the window.
+Se o problema começou em uma dessas datas, desconfie primeiro do que entrou naquele dia.	If the problem started on one of these dates, suspect first what was added that day.
+Se o problema não apareceu agora, rode de novo na hora em que a internet falhar.	If the problem did not show up now, run it again when the internet fails.
+Se o roteador tiver uma rede de 5 GHz e o sinal chegar bem, prefira ela.	If the router has a 5 GHz network and the signal is good enough, prefer it.
+Se restaurar um deles, rode a verificação completa do antivírus logo depois.	If you restore one of them, run a full antivirus scan right after.
+Se um programa fecha sozinho ou a tela pisca, reinstale o driver com a opção de instalação limpa.	If a program closes on its own or the screen flickers, reinstall the driver with the clean install option.
+Se um programa seu precisava da exclusão, o Defender pode bloquear ele.	If a program of yours needed the exclusion, Defender may block it.
+Se você conhece o programa, atualize ou reinstale. Não desligue o serviço por conta própria.	If you know the program, update or reinstall it. Do not turn off the service on your own.
+Se você guardou algo seu nessa pasta, também sai. Programa que deixou uma tarefa pela metade pode ter que recomeçar.	If you kept something of yours in this folder, it goes too. A program that left a task halfway may have to start over.
+Se você instalou, está tudo bem.	If you installed it, all is fine.
+Se você não colocou isso, peça ajuda em github.com/devchell/pack-windows/issues antes de entrar em contas nesses sites.	If you did not set this, ask for help at github.com/devchell/pack-windows/issues before signing in to accounts on these sites.
+Se você não criou, use "Remover exclusões do Defender". Depois rode "Busca agressiva sem apagar".	If you did not create it, use "Remove Defender exclusions". Then run "Aggressive search without deleting".
+Se você não estava usando esse programa, veja o que ele é.	If you were not using this program, find out what it is.
+Se você não instalou esse programa, investigue. Se instalou, mantenha atualizado.	If you did not install this program, investigate. If you did, keep it up to date.
+Se você não minera de propósito, rode "Busca agressiva sem apagar".	If you do not mine on purpose, run "Aggressive search without deleting".
+Se você não precisa dela agora, desligue e rode de novo para comparar.	If you do not need it now, turn it off and run it again to compare.
+Se você não precisa dele agora, feche.	If you do not need it now, close it.
+Se você não usa a gravação dos últimos segundos, use "Desligar a gravação em segundo plano".	If you do not use recording of the last few seconds, use "Turn off background recording".
+Se você só reiniciar o PC, o Windows pode corrigir por conta própria. Antes de reiniciar, copie para outro lugar o que você não pode perder.	If you just restart the PC, Windows may fix it on its own. Before restarting, copy elsewhere what you cannot lose.
+Segoe UI Variable Text, Segoe UI	=
+Segunda opinião da própria Microsoft, sem baixar nada.	A second opinion from Microsoft itself, with nothing to download.
+Seguranca	=
+seguranca	=
+Segurança	Security
+segurando|ver o que|analisar	=
+Sem a data eu não recomendo nenhum, porque seria chute. Veja a lista e compare com o dia em que o PC ainda estava bom.	Without the date I do not recommend any, because it would be a guess. Look at the list and compare it with the day the PC was still fine.
+sem assinatura digital	no digital signature
+sem dado	no data
+Sem ela o script não limpa as pastas do Windows.	Without it the script does not clean the Windows folders.
+Sem ela o Windows não cria pontos de restauração, e sem ponto este pack não muda nada. Ligar usa uma parte do disco. Os seus arquivos não são tocados.	Without it Windows does not create restore points, and without a point this pack changes nothing. Turning it on uses part of the disk. Your files are not touched.
+Sem ela o Windows não cria pontos. Ligar usa uma parte do disco e não toca nos seus arquivos.	Without it Windows does not create points. Turning it on uses part of the disk and does not touch your files.
+Sem ela o Windows não deixa conferir os arquivos do sistema.	Without it Windows does not allow checking the system files.
+Sem ela o Windows não mostra os pontos de restauração.	Without it Windows does not show the restore points.
+Sem ela, o Windows esconde parte do que precisa ser olhado.	Without it, Windows hides part of what needs to be looked at.
+Sem ele, não há como voltar atrás.	Without it, there is no way back.
+Sem espaço, o Windows não guarda o ponto ou apaga os antigos. Nada foi alterado.	With no space, Windows does not keep the point or deletes the older ones. Nothing was changed.
+sem informação	no information
+Sem novidade há	Nothing new for
+Sem o driver do fabricante, jogo quase não roda. Baixe no site da NVIDIA, da AMD ou da Intel.	Without the manufacturer's driver, games barely run. Download it from the NVIDIA, AMD or Intel site.
+Sem sinal novo há	No new signal for
+sem verificar vírus	without scanning for viruses
+semconserto	=
+Service Control Manager	=
+Serviço	Service
+Serviços e tarefas agendadas ficam de fora. O script Segurança lista esses.	Services and scheduled tasks are left out. The Security script lists those.
+set	=
+Seta	=
+Seu PC dá conta, então ficaram completos.	Your PC can handle it, so they stayed at full.
+sfc	=
+sfc {0} saiu com {1}	sfc {0} exited with {1}
+SFC falhou: {0}	SFC failed: {0}
+sforte	=
+Shell	=
+signal	=
+Sim	Yes
+Sim, na opção de desfazer.	Yes, in the undo option.
+Sim, na opção de desfazer. Os três itens voltam separados, se você quiser.	Yes, in the undo option. The three items come back separately, if you want.
+Sim. "Voltar o DNS para automático" desfaz o DNS. "Resetar o TCP/IP" volta o IP para automático.	Yes. "Set DNS back to automatic" undoes the DNS. "Reset TCP/IP" puts the IP back to automatic.
+Sim. Desfazer volta para o plano que você usava.	Yes. Undo goes back to the plan you were using.
+Sinal: {0}%	Signal: {0}%
+Sistema	System
+sistema	system
+Sistema acompanha o tema do Windows.	System follows the Windows theme.
+sistema ou driver: som, vídeo ou touchpad podem parar de funcionar	system or driver: sound, video or touchpad may stop working
+site	=
+sites	=
+Skype	=
+Só analisam	Only check
+Só baixo por https.	I only download over https.
+Só funciona se a placa continua com o mesmo nome. Não devolve proxy.	Only works if the adapter keeps the same name. It does not restore the proxy.
+Só há um pente de memória	There is only one memory stick
+Só mostra o que acontecer nesses minutos. Rode na hora em que a internet falhar.	Only shows what happens during these minutes. Run it when the internet fails.
+Só olha o que está aberto agora.	Only looks at what is open now.
+Só para você saber. Em alguns PCs ajuda, em outros não muda nada.	Just so you know. It helps on some PCs and changes nothing on others.
+Sobra memória: {0}% ocupada	Memory to spare: {0}% in use
+Sobre	About
+Solitaire	=
+Solta o IP atual e pede outro (release e renew).	Releases the current IP and asks for another one (release and renew).
+Som	Sound
+Som e rede	Sound and network
+Soma os processos do mesmo programa, então dá para ver o peso real de um navegador.	Adds up the processes of the same program, so you can see the real weight of a browser.
+sons	sounds
+Sozinhos eles não indicam defeito, todo PC tem alguns. Só vale investigar se o PC tiver um problema de verdade.	On their own they do not point to a fault, every PC has some. Only investigate if the PC has a real problem.
+spotify	=
+Spotify da Loja	Spotify from the Store
+Startup	=
+State	=
+steamwebhelper	=
+stethoscope	=
+Stop	=
+stopwatch	=
+storahci	=
+store	=
+stornvme	=
+String	=
+Sub	=
+sub	=
+Success	=
+sugest	=
+sugestoes	=
+Sugestões do sistema: desligado	System suggestions: off
+Sugestões e aplicativos instalados sozinhos	Suggestions and apps installed on their own
+Sugestões no menu Iniciar: desligado	Start menu suggestions: off
+sun	=
+System	=
+systemsettings	=
+tabelas da rede	network tables
+Também saem os registros antigos de instaladores. Eles só servem para investigar uma instalação que falhou.	Old installer logs go too. They only help investigate an installation that failed.
+Tarefa agendada	Scheduled task
+Taskmgr	=
+tcp	=
+Tcpip	=
+Teams	=
+Teams pessoal	Personal Teams
+Tecla de acessibilidade trocada por outro programa	Accessibility key replaced by another program
+tela	screen
+Tela azul, desligamento e calor	Blue screen, shutdowns and heat
+tela azul|temporário|relatórios antigos$	=
+Tela cheia	Full screen
+Tela cheia (F11)	Full screen (F11)
+Tela:	Screen:
+Tem coisa demais aqui. Parei sem apagar nada.	There is too much here. I stopped without deleting anything.
+Tem uma tarefa mexendo no Windows. Fechar agora pode deixar o serviço pela metade. Fechar mesmo assim?	A task is changing Windows right now. Closing now may leave the job half done. Close anyway?
+Tem volta?	Can it be undone?
+Tem volta? {0}	Can it be undone? {0}
+Tema	Theme
+tema	theme
+Tema:	Theme:
+Temas	Themes
+temp	=
+Temp	=
+Temperatura da placa de vídeo: {0} °C	Graphics card temperature: {0} °C
+Temperatura máxima: {0} °C.	Maximum temperature: {0} °C.
+tempo de inicialização|medir	=
+Tempo: {0}	Time: {0}
+temporarios	=
+temporários da sua	=
+Temporários da sua conta	Your account's temporary files
+Temporários do Windows	Windows temporary files
+temporários do windows	=
+Tentando atualizar de novo	Trying to update again
+Tente de novo mais tarde. Se repetir, mande esta tela em github.com/devchell/pack-windows/issues.	Try again later. If it repeats, send this screen to github.com/devchell/pack-windows/issues.
+Tente de novo. Se repetir, use "Verificação rápida ou completa".	Try again. If it repeats, use "Quick or full scan".
+Terminou:	Finished:
+Testa o roteador e a internet uma vez por segundo e anota cada queda com o horário.	Tests the router and the internet once a second and writes down each drop with the time.
+Teste	Test
+Teste {0}: {1}	Test {0}: {1}
+Teste a internet.	Test the internet.
+Teste com cabo. Se melhorar, o problema é o Wi-Fi: chegue mais perto do roteador ou use a rede de 5 GHz.	Test with a cable. If it gets better, the problem is the Wi-Fi: move closer to the router or use the 5 GHz network.
+TESTE: acabaram as respostas da fila.	TEST: the answer queue ran out.
+Testes:	Tests:
+textinputhost	=
+Texto	Text
+texto	text
+threads	=
+tipo	type
+Tipo	Type
+Tira o painel de notícias e clima da barra de tarefas usando a regra oficial do Windows.	Removes the news and weather panel from the taskbar using the official Windows policy.
+Tira o que sobrou de programas que você quase não abre. Os dados que o Windows usa para ligar ficam.	Removes what was left over from programs you rarely open. The data Windows uses to start them stays.
+Tirar o proxy	Remove the proxy
+tirar o proxy	remove the proxy
+Tirar ou desligar	Remove or turn off
+Tirar resultados da internet da busca	Remove internet results from search
+Titulo	=
+toda a rede	the whole network
+Todo PC tem alguns erros antigos, e nem todo erro é um problema.	Every PC has some old errors, and not every error is a problem.
+Todos os dispositivos conectados estão funcionando.	All connected devices are working.
+todos os pontos	all points
+Todos os pontos de antes do problema são mais antigos que essa ameaça, então não recomendo nenhum. Eles continuam na lista, e a escolha é sua.	Every point from before the problem is older than this threat, so I do not recommend any. They stay on the list, and the choice is yours.
+Topo	=
+Toque em "Fechar programas que você escolher". Salve seus arquivos antes.	Click "Close programs you choose". Save your files first.
+Toque em "Plano de energia de alto desempenho". Em notebook, deixe na tomada.	Click "High performance power plan". On a laptop, keep it plugged in.
+Toque em "Verificar o disco do Windows". Se achar erro, responda Sim para corrigir.	Click "Check the Windows disk". If it finds an error, answer Yes to fix it.
+Toque em "Verificar os arquivos do Windows". Se achar defeito, responda Sim para reparar.	Click "Check Windows files". If it finds a fault, answer Yes to repair it.
+Total	=
+total	=
+Total visível	Total visible
+Traduz o código da tela azul para um suspeito.	Turns the blue screen code into a suspect.
+Transparência desligada	Transparency off
+trash	=
+Troca o plano de energia do Windows para Alto desempenho. O plano que você usa hoje fica anotado.	Switches the Windows power plan to High performance. The plan you use today is written down.
+Troca o programa que abre a área de trabalho	Replaces the program that opens the desktop
+Troca os arquivos corrompidos do Windows pelos originais e depois confere de novo.	Replaces corrupted Windows files with the originals and then checks again.
+trocar	replace
+Trocar por um SSD é o que mais acelera a inicialização. Nenhum ajuste chega perto.	Switching to an SSD is what speeds up startup the most. No tweak comes close.
+Troque as suas senhas usando outro aparelho.	Change your passwords using another device.
+Troque o cabo de rede e a porta do roteador. Depois rode de novo.	Change the network cable and the router port. Then run it again.
+Troque o cabo e a porta do roteador.	Change the cable and the router port.
+Tudo certo	All good
+txt	=
+Última verificação há {0} dias	Last scan {0} days ago
+Última verificação: {0}	Last scan: {0}
+Última: {0}	Last: {0}
+Última: {0}.{1}{2}	Last: {0}.{1}{2}
+Último em	Last on
+Último ponto de restauração há	Last restore point was
+Um arquivo que já estava danificado pode se perder.	A file that was already damaged may be lost.
+Um disco demorou ou falhou ao responder {0} em 30 dias.	A disk was slow or failed to respond {0} in the last 30 days.
+Um disco ficou perto de 100% de uso.	A disk stayed close to 100% use.
+Um disco pode falhar sem avisar. Mantenha cópia do que importa.	A disk can fail without warning. Keep a copy of what matters.
+Um disco teve trecho ilegível {0} em 30 dias.	A disk had an unreadable area {0} in the last 30 days.
+Um endereço decide por onde a sua internet passa	An address decides where your internet goes through
+Um jogo antigo pode piscar ou mostrar cores estranhas.	An old game may flicker or show odd colors.
+Um problema que aparece de vez em quando pode ter ficado de fora.	A problem that appears only now and then may have been missed.
+Um programa abre no lugar de outro	A program opens in place of another
+Um programa parado há mais de uma semana pode demorar um pouco mais na primeira vez que abrir.	A program unused for more than a week may take a bit longer the first time you open it.
+Um reparo ficou pela metade	A repair was left half done
+Um serviço do Windows não aceitou ser parado ou alterado.	A Windows service refused to be stopped or changed.
+Uma atualização do Windows no meio pode confundir.	A Windows update in between can confuse things.
+Uma atualização do Windows no meio pode confundir. Um minerador também pode se esconder deste script.	A Windows update in between can confuse things. A miner can also hide from this script.
+Uma atualização ou um reparo ficou pela metade. Conferir agora pode dar um resultado errado, então parei aqui.	An update or a repair was left half done. Checking now may give a wrong result, so I stopped here.
+Uma atualização só termina depois disso.	An update only finishes after that.
+Uma peça do PC teve erro grave {0} em 30 dias.	A PC part had a serious error {0} in the last 30 days.
+Uma regra deste PC bloqueia a Restauração do Sistema. Isso é comum em PC de escola ou empresa.	A rule on this PC blocks System Restore. This is common on school or work PCs.
+Uma regra do Windows manda desligar o Defender	A Windows rule tells Defender to turn off
+Unhealthy	=
+Unidade	Drive
+Unknown	=
+Unspecified	=
+Up	=
+Usa a chave do Windows 10 que não deixa aplicativos da Microsoft Store rodarem quando estão fechados.	Uses the Windows 10 key that stops Microsoft Store apps from running when they are closed.
+usando a internet	using the internet
+Usar a placa de vídeo forte em um jogo	Use the powerful graphics card in a game
+Use	=
+Use "Analisar a conexão" para ver se há internet.	Use "Analyze the connection" to see whether there is internet.
+Use "Busca agressiva sem apagar" e depois "Verificação rápida ou completa". Peça ajuda em github.com/devchell/pack-windows/issues antes de apagar.	Use "Aggressive search without deleting" and then "Quick or full scan". Ask for help at github.com/devchell/pack-windows/issues before deleting.
+Use "Busca agressiva sem apagar" e depois "Verificação rápida ou completa". Se foi você que instalou o minerador, ignore.	Use "Aggressive search without deleting" and then "Quick or full scan". If you installed the miner yourself, ignore this.
+Use "Ligar o Modo de Jogo".	Use "Turn on Game Mode".
+Use "Medir a estabilidade por 5 minutos" na hora do problema e mostre o relatório ao provedor.	Use "Measure stability for 5 minutes" when the problem happens and show the report to your provider.
+Use "Verificação rápida ou completa".	Use "Quick or full scan".
+Use o programa normalmente por {0}. Eu só leio os medidores do Windows, sem tocar no programa.	Use the program normally for {0}. I only read the Windows meters, without touching the program.
+Userinit	=
+uso	use
+Uso da placa de vídeo: {0}%	Graphics card use: {0}%
+Uso escondido (13 minutos)	Hidden use (13 minutes)
+Uso leve do PC por alguns minutos.	Light use of the PC for a few minutes.
+Uso leve por alguns minutos.	Light use for a few minutes.
+Uso médio de {0}: {1}% com o Gerenciador fechado e {2}% com ele aberto.	Average {0} use: {1}% with Task Manager closed and {2}% with it open.
+Uso pequeno de processador durante a medição.	Little processor use during the measurement.
+usuario	=
+Vai abrir outra janela. O Windows pede permissão de administrador.	Another window will open. Windows asks for administrator permission.
+Vale na hora.	Takes effect right away.
+Vale para as próximas conexões.	Applies to the next connections.
+Vale para todas as contas do PC.	Applies to every account on the PC.
+Vale para todos os aplicativos da Loja de uma vez. Programas comuns não mudam.	Applies to all Store apps at once. Regular programs do not change.
+Vale só para o jogo que você escolher.	Applies only to the game you choose.
+Valid	=
+variacao	=
+veio instalado|vieram com	came installed|came with
+Veja a lista e escolha o que desligar.	Look at the list and choose what to turn off.
+Veja em "Desligar um programa da inicialização" o que dá para tirar.	See in "Turn off a startup program" what can be removed.
+Veja em Configurações, Sistema, Tela, Tela avançada.	Look in Settings, System, Display, Advanced display.
+Veja em Segurança do Windows, Histórico de proteção, Ameaças permitidas.	Look in Windows Security, Protection history, Allowed threats.
+Veja o Histórico de proteção na Segurança do Windows.	Look at the Protection history in Windows Security.
+Veja se é de um programa que você instalou. Na dúvida, rode "Busca agressiva sem apagar".	See whether it belongs to a program you installed. If in doubt, run "Aggressive search without deleting".
+Veja se havia download ou atualização rodando junto.	Check whether a download or update was running at the same time.
+Veja se você reconhece. Se não reconhecer, troque as suas senhas usando outro aparelho.	See whether you recognize it. If you do not, change your passwords using another device.
+Vel	=
+Velocidade do link: {0} Mbps	Link speed: {0} Mbps
+Velocidade média: {0}% da base.	Average speed: {0}% of base.
+Ver	View
+Ver mais pontos	See more points
+Ver o que abre com o Windows	See what opens with Windows
+Ver o que está segurando os jogos	See what is holding games back
+Ver o que veio instalado e pode sair	See what came installed and can go
+Ver o resultado	See the result
+Ver os programas mais pesados	See the heaviest programs
+Ver quanto dá para liberar	See how much can be freed
+Ver todos os pontos	See all points
+verificacao	=
+Verificação {0}	Check {0}
+Verificação {0} do Defender	Defender scan {0}
+Verificação com o Windows desligado	Offline scan
+Verificação de downloads: desligada	Download scanning: off
+verificação de vírus	virus scan
+Verificação do Defender com o Windows desligado	Microsoft Defender Offline scan
+Verificação offline pedida.	Offline scan requested.
+Verificação rápida ou completa	Quick or full scan
+Verificador de arquivos (sfc) trabalhando	File checker (sfc) working
+Verificador de disco (chkdsk) trabalhando	Disk checker (chkdsk) working
+Verificando	Checking
+Verificar o disco do Windows ({0})	Check the Windows disk ({0})
+Verificar os arquivos do Windows	Check Windows files
+Verifique calor, poeira e o plano de energia. Notebook precisa estar no carregador.	Check heat, dust and the power plan. A laptop needs to be plugged in.
+versao	=
+Versão {0}	Version {0}
+versão {0}	version {0}
+vez	time
+vezes	times
+video	=
+vídeo	video
+Vídeo	Video
+Vídeo, drivers e peças	Video, drivers and parts
+Vieram com o Windows e podem sair:	Came with Windows and can go:
+Vigilância de comportamento: desligada	Behavior monitoring: off
+Vincular ao Celular	Phone Link
+virtual	=
+virus	=
+Vírus faz isso para impedir a atualização. Rode "Busca agressiva sem apagar" e peça ajuda em github.com/devchell/pack-windows/issues.	Viruses do this to block updates. Run "Aggressive search without deleting" and ask for help at github.com/devchell/pack-windows/issues.
+Visualizador 3D	3D Viewer
+Você descobre se o DNS está atrasando a abertura dos sites.	You find out whether DNS is delaying how sites open.
+Você descobre se o reparo é necessário antes de mexer em algo.	You find out whether a repair is needed before touching anything.
+Você escolhe quais saem. Se usa algum, deixe.	You choose which ones go. If you use one, leave it.
+Você escolhe um por um. A Loja, o Xbox, o Edge e as peças do sistema nem aparecem na lista.	You choose one by one. The Store, Xbox, Edge and system parts do not even appear on the list.
+Você escolheu não forçar.	You chose not to force it.
+Você escolheu:	You chose:
+Você está com essa chave na mão agora?	Do you have that key in your hand right now?
+Você está na faixa de 2,4 GHz, a mais disputada pelos vizinhos.	You are on the 2.4 GHz band, the one the neighbors crowd the most.
+Você está no Wi-Fi.	You are on Wi-Fi.
+Você ganha um caminho de volta antes de mexer em algo.	You get a way back before you touch anything.
+Você ignorou o resto. "Analisar de novo" mostra tudo outra vez.	You ignored the rest. "Analyze again" shows everything once more.
+Você marca o que quer conferir: uso escondido, conexões, programas abertos, início automático e exclusões do Defender. Os programas do próprio Pack Windows ficam de fora.	You mark what you want to check: hidden use, connections, open programs, automatic startup and Defender exclusions. Pack Windows own programs are left out.
+Você parou a busca: {0} de {1} lugares vistos	You stopped the search: {0} of {1} places checked
+Você parou a ferramenta antes do fim	You stopped the tool before it finished
+Você parou a verificação antes do fim	You stopped the check before it finished
+Você passa a abrir o programa na mão. Sincronização e avisos dele só voltam quando ele abrir.	You will open the program by hand. Its syncing and notifications only come back when it opens.
+Você pediu a verificação com o Windows desligado em {0}, mas não achei prova de que ela rodou	You asked for the offline scan on {0}, but I found no proof that it ran
+Você perde o clima na barra de tarefas. Nas Configurações, a chave dos Widgets fica travada enquanto isto estiver ligado.	You lose the weather on the taskbar. In Settings, the Widgets switch stays locked while this is on.
+Você perde o histórico dos travamentos antigos.	You lose the history of old crashes.
+Você perde o replay automático da Game Bar. O replay da NVIDIA e o da AMD são outros e não mudam.	You lose the automatic replay of the Game Bar. NVIDIA and AMD replays are separate and do not change.
+Você terminou o teste antes dos 5 minutos.	You ended the test before the 5 minutes.
+Você vê o que é e o tamanho antes de confirmar.	You see what it is and its size before confirming.
+Você vê tudo antes de decidir.	You see everything before deciding.
+Volta	Undo
+Volta ao padrão a peça que os programas usam para acessar a rede.	Restores the part that programs use to reach the network to its default.
+Volta o IPv4 e o IPv6 ao padrão do Windows.	Restores IPv4 and IPv6 to the Windows default.
+Voltar	Back
+voltar	back
+Voltar ao menu	Back to menu
+Voltar o DNS para automático	Set DNS back to automatic
+Voltar o PC para antes	Take the PC back to before
+Voltar os ajustes do TCP ao padrão	Restore the TCP settings to default
+volumes	=
+Vou abrir a Restauração do Sistema do próprio Windows. Quem escolhe o ponto e confirma é você.	I will open System Restore from Windows itself. You are the one who picks the point and confirms.
+vpn	=
+VPN e placa virtual podem precisar ser reinstaladas. A placa pode mudar de nome.	VPN and virtual adapters may need to be reinstalled. The adapter may change its name.
+VPN, bloqueador de anúncio e DNS personalizado também aparecem.	VPN, ad blocker and custom DNS also show up.
+VPN, bloqueador e rede de empresa usam isso. Se você não usa nada parecido, peça ajuda em github.com/devchell/pack-windows/issues.	VPN, blocker and company networks use this. If you use nothing like that, ask for help at github.com/devchell/pack-windows/issues.
+Warning	=
+wbem	=
+White	=
+widgets	=
+Widgets na barra de tarefas	Widgets on the taskbar
+wifi	=
+Wi-Fi: sinal, canal e banda	Wi-Fi: signal, channel and band
+win	=
+windows	=
+Windows	=
+Windows 10	=
+Windows 11	=
+Windows Defender\MpCmdRun.exe	=
+Windows não atendido	Unsupported Windows
+Windows ou outro programa	Windows or another program
+Windows: {0}	=
+winhttp	=
+winsock	=
+wrench	=
+WriteData, AppendData, WriteExtendedAttributes, WriteAttributes, Delete, DeleteSubdirectoriesAndFiles, ChangePermissions, TakeOwnership	=
+xmark	=
+Yellow	=
+yyyy-MM-dd HH:mm:ss	=
+Nenhum sinal há {0} min. Ainda pode ser normal: espere mais um pouco e não feche a janela.	No signal for {0} min. This can still be normal: wait a little longer and do not close the window.
+Nenhum sinal há {0} min, parece que o Windows parou. Não desligue o PC agora: mande uma foto desta tela em github.com/devchell/pack-windows/issues.	No signal for {0} min, Windows seems to have stopped. Do not turn off the PC now: send a photo of this screen to github.com/devchell/pack-windows/issues.
+Saiu a versão {0}. Atualizar agora?	Version {0} is out. Update now?
+Sem novidade há {0} min. Pode deixar rodando.	Nothing new for {0} min. You can leave it running.
+Sem sinal novo há {0} min. Isso é comum, pode deixar rodando.	No new signal for {0} min. This is common, you can leave it running.
+Último ponto de restauração há {0} dias	Last restore point was {0} days ago
+Ficaram leves porque {0}.	They were made lighter because {0}.
+{0} aparelho(s) com erro no Windows	{0} device(s) with an error in Windows
+{0} dias sem verificação de vírus	{0} days without a virus scan
+{0} de arquivos temporários antigos	{0} of old temporary files
+{0} programas abrem com o Windows	{0} programs open with Windows
+{0} coisas pedem atenção	{0} things need attention
+{0} núcleos, {1} threads	{0} cores, {1} threads
+{0} e {1}	{0} and {1}
+{0} em uso	{0} in use
+de {0}	of {0}
+Disco {0}	Disk {0}
+{0} livres	{0} free
+{0} livres de {1}	{0} free of {1}
+Último em {0}.	Last one on {0}.
+{0} a {1} MHz. {2}	{0} at {1} MHz. {2}
+{0}, saudável	{0}, healthy
+{0}, com aviso	{0}, has a warning
+{0}, com defeito	{0}, faulty
+{0}, sem informação	{0}, health unknown
+Unidade {0}	Drive {0}
+código {0} no Gerenciador de Dispositivos	code {0} in Device Manager
+Pack Windows, leitura de {0}	Pack Windows, read on {0}
+Salvar em: {0}	Save to: {0}
+{0} escondida(s) no Início.	{0} hidden on Home.
+Pack Windows {0}. Windows build {1}. O único download oficial é github.com/devchell/pack-windows. Ao abrir, o programa pergunta ao GitHub se saiu versão nova e só baixa se você aceitar. Uso gratuito. A licença (Apache 2.0 com Commons Clause) não permite vender. Sem garantia.	Pack Windows {0}. Windows build {1}. The only official download is github.com/devchell/pack-windows. When it opens, the program asks GitHub whether there is a new version and only downloads it if you accept. Free to use. The license (Apache 2.0 with Commons Clause) does not allow selling it. No warranty.
+Pacote salvo em {0}.	Package saved to {0}.
+Pacote salvo em {0}. {1} arquivo(s) estavam em uso e ficaram de fora.	Package saved to {0}. {1} file(s) were in use and were left out.
+Não deu para salvar o pacote: {0}	Could not save the package: {0}
+{0}, selecionado	{0}, selected
+Atualizado em {0} às {1}	Updated on {0} at {1}
+Posição {0} na fila	Position {0} in the queue
+Ainda trabalhando. Último sinal há {0} s.	Still working. Last signal {0} s ago.
+Reparo inteiro: cerca de {0}%	Whole repair: about {0}%
+Você escolheu: {0}	You picked: {0}
+Efeitos: {0}	Effects: {0}
+Algo falhou. Tente de novo; se repetir, reinicie o PC. Detalhe técnico (PW-APP): {0}	Something failed. Try again; if it happens again, restart the PC. Technical detail (PW-APP): {0}
+Não consegui abrir: {0}	Could not open it: {0}
+Não consegui reiniciar: {0}	Could not restart: {0}
+Não deu para atualizar. Você continua na versão atual. Baixe a nova em github.com/devchell/pack-windows/releases. Detalhe técnico (PW-APP): {0}	The update failed. You are still on the current version. Download the new one at github.com/devchell/pack-windows/releases. Technical detail (PW-APP): {0}
+Ficaram leves porque {0}. Clique para trocar.	They were made lighter because {0}. Click to change.
+e	and
+Idioma	Language
+Muda o texto do programa na hora.	Changes the program's text right away.
+Português	=
+English	=
+idioma	=
+pt	=

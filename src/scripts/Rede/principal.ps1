@@ -314,9 +314,14 @@ function Save-RedePW([string]$Sid) {
   [void][IO.Directory]::CreateDirectory($PW.PastaRelatorios)
   $base = Join-Path $PW.PastaRelatorios ('rede-antes-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
   & "$($PW.Sis)\cmd.exe" /d /c "`"`"$($PW.Sis)\netsh.exe`" interface ipv4 dump > `"$base-ip.txt`"`""
-  if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath "$base-ip.txt")) { throw 'Não consegui guardar a configuração atual. Nada foi mudado.' }
+  $falha = 'Não consegui guardar a configuração atual. Nada foi mudado.'
+  if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath "$base-ip.txt")) {
+    # O netsh escreve o motivo no próprio arquivo de saída.
+    $motivo = Get-Content -LiteralPath "$base-ip.txt" -ErrorAction SilentlyContinue | Where-Object { $_.Trim() } | Select-Object -First 1
+    throw "$falha Causa: netsh saiu com código $LASTEXITCODE. $motivo"
+  }
   try { ConvertTo-Json -InputObject @(Get-CopiaRedePW) -Depth 4 | Set-Content -LiteralPath "$base.json" -Encoding UTF8 -ErrorAction Stop }
-  catch { throw 'Não consegui guardar a configuração atual. Nada foi mudado.' }
+  catch { throw (New-Object Exception("$falha Causa: $($_.Exception.Message)", $_.Exception)) }
   $proxy = Get-ItemProperty -LiteralPath "Registry::HKEY_USERS\$Sid\Software\Microsoft\Windows\CurrentVersion\Internet Settings" -ErrorAction SilentlyContinue
   & "$($PW.Sis)\cmd.exe" /d /c "`"`"$($PW.Sis)\ipconfig.exe`" /all > `"$base-info.txt`" && `"$($PW.Sis)\netsh.exe`" winhttp show proxy >> `"$base-info.txt`"`""
   [IO.File]::AppendAllText("$base-info.txt", "Proxy da conta: ligado=$($proxy.ProxyEnable) servidor=$($proxy.ProxyServer) script=$($proxy.AutoConfigURL)`r`n")

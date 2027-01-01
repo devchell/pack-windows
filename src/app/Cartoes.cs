@@ -100,7 +100,7 @@ static partial class Programa
         var t = new TextBlock { FontFamily = Corpo, FontSize = 14, LineHeight = 21, TextWrapping = TextWrapping.Wrap };
         foreach (var p in trechos)
         {
-            var r = new Run(p.Texto);
+            var r = new Run(Idioma.Tr(p.Texto));
             var fixa = Tinta(p.Cor);
             if (fixa != null) r.Foreground = fixa;
             else r.SetResourceReference(TextElement.ForegroundProperty, p.Cor == "Fraco" ? "sub" : p.Cor == "Destaque" ? "forte" : "txt");
@@ -189,11 +189,38 @@ static partial class Programa
             p.Children.Add(Pos(Cabeca("O que fazer", 13, "sub"), 0, 8, 0, 0));
             p.Children.Add(Texto(c[2], 14, "txt"));
         }
+        var copiar = CopiarErro(c);
+        if (copiar != null) p.Children.Add(Pos(copiar, 0, 10, 0, 0));
         var caixa = Caixa(p, "win", 0);
         caixa.BorderThickness = new Thickness(3, 0, 0, 0);
         if (tinta != null) caixa.BorderBrush = tinta;
         else caixa.SetResourceReference(Border.BorderBrushProperty, "linha");
         return caixa;
+    }
+
+    // Só cartão de erro tem o botão. O detalhe já chega do script sem usuário, PC e IP.
+    static Button CopiarErro(string[] c)
+    {
+        const string marca = "Detalhe técnico (PW-";
+        var codigo = "";
+        var texto = new StringBuilder(Idioma.Tr(c[1]));
+        for (int i = 3; i < c.Length; i++)
+        {
+            texto.AppendLine().Append(Idioma.Tr(c[i]));
+            if (c[i].StartsWith(marca)) codigo = "pw-" + c[i].Substring(marca.Length, c[i].IndexOf(')') - marca.Length).ToLowerInvariant();
+        }
+        if (codigo.Length == 0) return null;
+        texto.AppendLine().Append(Idioma.Tr("O que fazer")).Append(": ").Append(Idioma.Tr(c[2]));
+        texto.AppendLine().Append(Idioma.Tr("FAQ: https://github.com/devchell/pack-windows/blob/main/docs/FAQ.md#")).Append(codigo);
+
+        Button b = null;
+        b = Botao("Copiar erro", false, () =>
+        {
+            try { Clipboard.SetText(texto.ToString()); b.Content = Idioma.Tr("Copiado"); }
+            catch (Exception e) { b.Content = Idioma.Tr("Não deu para copiar"); Registro.Erro("Copiar erro: " + e.Message); }
+        });
+        b.HorizontalAlignment = HorizontalAlignment.Left;
+        return b;
     }
 
     // Pergunta de sim ou não e de continuar: botões lado a lado, o principal preenchido.
@@ -216,11 +243,11 @@ static partial class Programa
         icone.SetResourceReference(System.Windows.Shapes.Shape.FillProperty, cheio ? "sforte" : "txt");
         var miolo = new StackPanel { Orientation = Orientation.Horizontal };
         miolo.Children.Add(Pos(icone, 0, 0, 10, 0));
-        miolo.Children.Add(new TextBlock { Text = nome, FontFamily = Numeros, FontSize = 16, VerticalAlignment = VerticalAlignment.Center });
+        miolo.Children.Add(new TextBlock { Text = Idioma.Tr(nome), FontFamily = Numeros, FontSize = 16, VerticalAlignment = VerticalAlignment.Center });
         b.Content = miolo;
         b.MinWidth = 150; b.Height = 48;
         b.Margin = new Thickness(0, 0, 10, 8);
-        System.Windows.Automation.AutomationProperties.SetName(b, nome);
+        System.Windows.Automation.AutomationProperties.SetName(b, Idioma.Tr(nome));
         return b;
     }
 }

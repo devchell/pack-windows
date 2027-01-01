@@ -49,7 +49,7 @@ static partial class Programa
 
     static TextBlock T(string texto, double tam, string cor, FontWeight peso)
     {
-        var t = new TextBlock { Text = texto, FontSize = tam, FontWeight = peso, TextWrapping = TextWrapping.Wrap };
+        var t = new TextBlock { Text = Idioma.Tr(texto), FontSize = tam, FontWeight = peso, TextWrapping = TextWrapping.Wrap };
         t.SetResourceReference(TextBlock.ForegroundProperty, cor);
         return t;
     }
@@ -65,7 +65,7 @@ static partial class Programa
 
     static Button Botao(string texto, bool cheio, Action clique)
     {
-        var b = new Button { Style = (Style)janela.FindResource("botao"), Content = texto, HorizontalContentAlignment = HorizontalAlignment.Center, Tag = "acao:" + texto };
+        var b = new Button { Style = (Style)janela.FindResource("botao"), Content = Idioma.Tr(texto), HorizontalContentAlignment = HorizontalAlignment.Center, Tag = "acao:" + texto };
         if (cheio) { b.SetResourceReference(Control.BackgroundProperty, "forte"); b.SetResourceReference(Control.ForegroundProperty, "sforte"); }
         else
         {
@@ -174,9 +174,9 @@ static partial class Programa
         conteudo.Children.Add(lupa);
         if (ocupado == "analise") EmEspera(lupa);
         else de_novo.MouseEnter += (o, e) => Gesto(lupa, "magnifying-glass");
-        conteudo.Children.Add(Pos(new TextBlock { Text = ocupado == "analise" ? "Analisando" : "Analisar de novo" }, 10, 0, 0, 0));
+        conteudo.Children.Add(Pos(new TextBlock { Text = Idioma.Tr(ocupado == "analise" ? "Analisando" : "Analisar de novo") }, 10, 0, 0, 0));
         de_novo.Content = conteudo;
-        System.Windows.Automation.AutomationProperties.SetName(de_novo, "Analisar de novo");
+        System.Windows.Automation.AutomationProperties.SetName(de_novo, Idioma.Tr("Analisar de novo"));
         de_novo.SetResourceReference(Control.BackgroundProperty, "sforte");
         de_novo.SetResourceReference(Control.ForegroundProperty, "forte");
         de_novo.Click += (o, e) => { aviso = ""; ignoradas.Clear(); Analisar(); };
@@ -249,7 +249,7 @@ static partial class Programa
                 bt.Width = 100;
                 bt.Margin = new Thickness(bt == executar ? 0 : 8, 0, 0, 0);
                 bt.Tag = "acao:" + acao + ":" + item.Id;
-                System.Windows.Automation.AutomationProperties.SetName(bt, acao + ": " + item.Titulo);
+                System.Windows.Automation.AutomationProperties.SetName(bt, Idioma.Tr(acao) + ": " + Idioma.Tr(item.Titulo));
                 botoes.Children.Add(bt);
             }
             linha.Children.Add(botoes);
@@ -290,7 +290,7 @@ static partial class Programa
         var v = T(valor, 19, "txt", FontWeights.Bold);
         v.TextWrapping = TextWrapping.NoWrap;
         v.TextTrimming = TextTrimming.CharacterEllipsis;
-        v.ToolTip = valor;
+        v.ToolTip = Idioma.Tr(valor);
         s.Children.Add(Pos(v, 0, 10, 0, 2));
         s.Children.Add(T(detalhe, 11, "sub"));
         var cartao = Pos(Cartao(s, 20), 6, 0, 6, 0);
@@ -404,11 +404,11 @@ static partial class Programa
         var acoes = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 0, 0, 12) };
         acoes.Children.Add(Botao("Copiar tudo", true, () =>
         {
-            var t = new StringBuilder("Pack Windows, leitura de " + Txt(dados, "data") + "\r\n");
+            var t = new StringBuilder(Idioma.Tr("Pack Windows, leitura de " + Txt(dados, "data")) + "\r\n");
             foreach (var sec in secoes)
             {
-                t.Append("\r\n").Append(sec.Key).Append("\r\n");
-                foreach (var l in sec.Value) t.Append("  ").Append(l[0]).Append(": ").Append(l[1]).Append("\r\n");
+                t.Append("\r\n").Append(Idioma.Tr(sec.Key)).Append("\r\n");
+                foreach (var l in sec.Value) t.Append("  ").Append(Idioma.Tr(l[0])).Append(": ").Append(Idioma.Tr(l[1])).Append("\r\n");
             }
             try { Clipboard.SetText(t.ToString()); aviso = "Copiado. Não vai número de série, IP nem chave do Windows."; }
             catch (Exception) { aviso = "Não consegui copiar. Tente de novo."; }
